@@ -76,6 +76,7 @@ a {
 .dusk__title,
 .tonight__title,
 .match__title,
+.moment__quote,
 .wordmark {
   font-family: var(--display);
   font-weight: 800;
@@ -86,8 +87,9 @@ a {
 /* ---------- Top bar ---------- */
 
 .bar {
-  position: absolute;
+  position: fixed;
   inset: 0 0 auto;
+  transition: background-color 300ms var(--ease-out), padding 300ms var(--ease-out);
   z-index: 5;
   display: flex;
   flex-wrap: wrap;
@@ -97,10 +99,24 @@ a {
   padding: 20px clamp(18px, 4vw, 56px);
 }
 
-.wordmark {
+.bar.is-solid {
+  background: var(--night-deep);
+  padding-top: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.bar .wordmark {
   font-size: 1.5rem;
   text-decoration: none;
   line-height: 1;
+}
+
+.bar.is-solid {
+  background: var(--night-deep);
+  padding-top: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
 }
 
 .bar__nav {
@@ -175,6 +191,12 @@ a {
   border-color: var(--text);
 }
 
+.btn--big {
+  min-height: 54px;
+  padding: 0 28px;
+  font-size: 1.05rem;
+}
+
 .btn--night {
   background: var(--night-deep);
   color: var(--text);
@@ -211,15 +233,16 @@ a {
 }
 
 /* ---------- The dusk scene ----------
-   --p is scroll progress through the section (0 to 1).
-   --n is how far into night the sky is. */
+   GSAP scrubs --p (0 to 1) through the section and moves the layers;
+   CSS turns --p into colour. --n is how far into night the sky is. */
 
 .dusk {
   --p: 0;
   --n: clamp(0, (var(--p) - 0.12) / 0.6, 1);
   --pct: calc(var(--n) * 100%);
+  --dim: calc((1 - clamp(0, var(--p) / 0.45, 1)));
   position: relative;
-  height: 320vh;
+  height: 340vh;
   background: var(--night-deep);
 }
 
@@ -246,20 +269,35 @@ a {
 .sky--5 { fill: color-mix(in oklab, #1c2e5a var(--pct), #f2a66e); }
 .sky--6 { fill: color-mix(in oklab, #22365f var(--pct), #f58c55); }
 
-.stars circle {
+.star {
   fill: var(--text);
   opacity: clamp(0, (var(--p) - var(--t)) * 6, 1);
 }
 
-.sun {
-  transform: translateY(calc(var(--p) * 300px));
+.star--twinkle {
+  animation: twinkle 3.2s ease-in-out infinite;
 }
 
-.sun circle {
+@keyframes twinkle {
+  50% {
+    fill: #8d9bc4;
+  }
+}
+
+.moon__disc {
+  fill: #f6ecd6;
+}
+
+.sun__disc {
   fill: color-mix(in oklab, #ff8a4c var(--pct), #ffe6b8);
 }
 
-/* Clouds blush rose first, then go out with the light. */
+/* Hard-edged cel halo, the way a painted sun is drawn, fading as it sets. */
+.sun__halo {
+  fill: #ffcf9a;
+  opacity: calc(0.32 * var(--dim));
+}
+
 .cloud {
   --blush: calc(clamp(0, var(--p) / 0.3, 1) * 100%);
   --dark: calc(clamp(0, (var(--p) - 0.3) / 0.42, 1) * 100%);
@@ -273,20 +311,29 @@ a {
   fill: color-mix(in oklab, #1a2852 var(--dark), color-mix(in oklab, #b9707a var(--blush), #d99c8c));
 }
 
-.cloud--far {
-  translate: calc(var(--p) * -140px) 0;
+.bird {
+  fill: none;
+  stroke: color-mix(in oklab, #0b1330 var(--pct), #283559);
+  stroke-width: 2.2;
+  stroke-linecap: round;
 }
 
-.cloud--near {
-  translate: calc(var(--p) * -320px) calc(var(--p) * 30px);
+/* Three depths: the further away, the closer to the sky's colour. */
+.city--far .city__block {
+  fill: color-mix(in oklab, #141f45 var(--pct), #7486ad);
 }
 
-.cloud--small {
-  translate: calc(var(--p) * -200px) 0;
+.city--mid .city__block {
+  fill: color-mix(in oklab, #0f1838 var(--pct), #4a5c8a);
 }
 
-.city__block {
+.city--near .city__block {
   fill: color-mix(in oklab, #0b1330 var(--pct), #2e3f6a);
+}
+
+.city__rim {
+  fill: #ffc58a;
+  opacity: calc(0.85 * var(--dim));
 }
 
 .city__window {
@@ -302,11 +349,6 @@ a {
   fill: color-mix(in oklab, #04081a var(--pct), #1a2442);
 }
 
-.train {
-  --run: clamp(0, (var(--p) - 0.14) / 0.72, 1);
-  translate: calc((var(--run) * 3300 - 1600) * 1px) 0;
-}
-
 .train__body {
   fill: color-mix(in oklab, #0d1736 var(--pct), #1e2a48);
 }
@@ -320,8 +362,9 @@ a {
 }
 
 .train__pole {
+  fill: none;
   stroke: #0b1330;
-  stroke-width: 3;
+  stroke-width: 2.5;
 }
 
 .field {
@@ -339,7 +382,7 @@ a {
 }
 
 .grass {
-  fill: color-mix(in oklab, #02050e var(--pct), #1d2b47);
+  fill: color-mix(in oklab, #02050e var(--pct), #18243d);
 }
 
 /* Copy that sits in the sky */
@@ -352,17 +395,14 @@ a {
 }
 
 .dusk__copy--open {
-  top: clamp(110px, 18vh, 190px);
-  max-width: 720px;
-  opacity: calc(1 - clamp(0, (var(--p) - 0.16) / 0.14, 1));
-  translate: 0 calc(clamp(0, (var(--p) - 0.16) / 0.14, 1) * -40px);
+  top: clamp(120px, 20vh, 200px);
+  max-width: 760px;
 }
 
 .dusk__copy--close {
   top: clamp(96px, 16vh, 170px);
   max-width: 820px;
-  opacity: clamp(0, (var(--p) - 0.64) / 0.14, 1);
-  translate: 0 calc((1 - clamp(0, (var(--p) - 0.64) / 0.14, 1)) * 40px);
+  opacity: 0;
 }
 
 .dusk[data-phase='dusk'] .dusk__copy--close,
@@ -370,16 +410,40 @@ a {
   visibility: hidden;
 }
 
+.dusk__kana {
+  position: absolute;
+  left: calc(-1 * clamp(12px, 3vw, 44px));
+  top: 10px;
+  writing-mode: vertical-rl;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.3em;
+  color: rgb(255 230 184 / 0.7);
+}
+
 .dusk__title {
-  font-size: clamp(2.6rem, 6.4vw, 5.6rem);
-  line-height: 1.04;
+  font-size: clamp(2.6rem, 6.6vw, 5.8rem);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
   color: #fff6e6;
 }
 
+.dusk__line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.dusk__line > span {
+  display: inline-block;
+}
+
 .dusk__lede {
-  margin-top: 22px;
+  margin-top: 26px;
   max-width: 34em;
-  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
   color: #e8ecf6;
 }
 
@@ -387,7 +451,7 @@ a {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 32px;
+  margin-top: 34px;
 }
 
 .dusk__cue {
@@ -395,11 +459,27 @@ a {
   z-index: 2;
   left: 0;
   right: 0;
-  bottom: 22px;
+  bottom: 24px;
   text-align: center;
   font-size: 0.9rem;
   color: #cbd5ea;
-  opacity: calc(1 - clamp(0, var(--p) / 0.08, 1));
+}
+
+.dusk__cue::after {
+  content: '';
+  display: block;
+  width: 1.5px;
+  height: 34px;
+  margin: 10px auto 0;
+  background: currentColor;
+  transform-origin: top;
+  animation: cue 2.4s var(--ease-out) infinite;
+}
+
+@keyframes cue {
+  0% { transform: scaleY(0); }
+  60% { transform: scaleY(1); opacity: 1; }
+  100% { transform: scaleY(1); opacity: 0; }
 }
 
 .tonight__title {
@@ -419,22 +499,29 @@ a {
 .mood {
   min-height: 48px;
   padding: 0 20px;
-  border: 1.5px solid rgb(244 236 221 / 0.55);
+  border: 1.5px solid rgb(244 236 221 / 0.5);
   border-radius: 4px;
-  background: rgb(6 11 32 / 0.55);
+  background: rgb(6 11 32 / 0.6);
   color: var(--text);
   font: inherit;
   font-weight: 700;
   cursor: pointer;
   transition:
-    background-color 160ms var(--ease-out),
-    color 160ms var(--ease-out);
+    background-color 200ms var(--ease-out),
+    color 200ms var(--ease-out),
+    border-color 200ms var(--ease-out),
+    translate 200ms var(--ease-out);
 }
 
 .mood:hover {
   background: var(--lamp);
   border-color: var(--lamp);
   color: var(--night-deep);
+  translate: 0 -2px;
+}
+
+.mood:active {
+  translate: 0 1px;
 }
 
 .tonight__skip {
@@ -451,25 +538,28 @@ a {
   position: relative;
   height: auto;
   min-height: 100svh;
-  padding: 130px clamp(18px, 6vw, 96px) 60vh;
+  padding: 140px clamp(18px, 6vw, 96px) 60vh;
 }
 
 .dusk[data-phase='still'] .dusk__copy {
   position: relative;
   inset: auto;
   opacity: 1;
-  translate: none;
 }
 
 .dusk[data-phase='still'] .dusk__copy--close {
   margin-top: 56px;
 }
 
+.dusk[data-phase='still'] .dusk__cue {
+  display: none;
+}
+
 /* ---------- Night content ---------- */
 
 .night {
   background: var(--night);
-  padding: clamp(56px, 9vw, 120px) clamp(18px, 6vw, 96px) 40px;
+  padding: clamp(72px, 10vw, 140px) clamp(18px, 6vw, 96px) clamp(96px, 12vw, 160px);
 }
 
 .night > section {
@@ -486,7 +576,7 @@ a {
   line-height: 1.15;
 }
 
-/* The moment: a film still with its subtitle */
+/* The moment: a line of dialogue set large, like a title card */
 
 .moment__head,
 .results__head {
@@ -495,66 +585,69 @@ a {
   align-items: end;
   justify-content: space-between;
   gap: 12px 24px;
-  margin-bottom: 26px;
+  margin-bottom: 28px;
 }
 
-.frame__picture {
+.moment__panel {
   position: relative;
-  aspect-ratio: 21 / 9;
+  padding: clamp(36px, 6vw, 80px) clamp(22px, 5vw, 72px);
+  border-radius: 8px;
+  background:
+    linear-gradient(to bottom, transparent 0 calc(100% - 14px), #050915 calc(100% - 14px)),
+    linear-gradient(to top, transparent 0 calc(100% - 14px), #050915 calc(100% - 14px)),
+    var(--surface);
   overflow: hidden;
-  border-radius: 6px;
-  background: #000;
 }
 
-.frame__picture img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 72%;
+.moment__quote {
+  overflow: hidden;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(2.2rem, 6vw, 5rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #fff6e6;
+  text-wrap: balance;
 }
 
-.frame__picture::after {
-  content: '';
-  position: absolute;
-  inset: 45% 0 0;
-  background: linear-gradient(to top, rgb(0 0 0 / 0.55), transparent);
+.moment__quote > span {
+  display: inline-block;
 }
 
-.frame__subtitle {
-  position: absolute;
-  z-index: 1;
-  left: 0;
-  right: 0;
-  bottom: clamp(18px, 6%, 40px);
-  padding: 0 24px;
-  text-align: center;
+.moment__meta {
+  display: grid;
+  gap: 6px;
+  margin-top: 28px;
+  max-width: 62ch;
+}
+
+.moment__who {
+  color: var(--lamp);
   font-weight: 700;
-  font-size: clamp(1.4rem, 3.4vw, 2.5rem);
-  line-height: 1.25;
-  color: #fff;
-  -webkit-text-stroke: 5px #000;
-  paint-order: stroke fill;
 }
 
-.frame__caption {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 6px 24px;
-  margin-top: 16px;
+.moment__context {
   color: var(--muted);
 }
 
-.frame__source {
-  color: var(--text);
-  font-weight: 700;
+.moment__panel.is-spoiler .moment__quote,
+.moment__panel.is-spoiler .moment__context {
+  filter: blur(14px);
+  user-select: none;
+}
+
+.moment__reveal {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
 }
 
 .moment__links {
   display: flex;
   flex-wrap: wrap;
   gap: 10px 28px;
-  margin-top: 18px;
+  margin-top: 20px;
 }
 
 /* A match */
@@ -573,8 +666,14 @@ a {
   background: var(--surface);
 }
 
+.match__poster-wrap {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
 .match__poster {
   width: 100%;
+  box-shadow: 0 18px 40px -18px rgb(0 0 0 / 0.7);
   height: auto;
   aspect-ratio: 225 / 327;
   object-fit: cover;
@@ -709,18 +808,35 @@ a {
   border-color: var(--lamp);
 }
 
-/* Footer */
+/* Footer: the skyline once more, lights on */
 
 .footer {
-  max-width: 1100px;
-  margin: clamp(96px, 12vw, 160px) auto 0;
-  padding-top: 28px;
-  border-top: 1px solid var(--line);
+  background: var(--night);
   color: var(--muted);
   font-size: 0.92rem;
 }
 
-.footer p + p {
+.nightline {
+  display: block;
+  width: 100%;
+  height: clamp(70px, 9vw, 140px);
+}
+
+.nightline__block {
+  fill: var(--night-deep);
+}
+
+.nightline__window {
+  fill: var(--lamp);
+  opacity: 0.85;
+}
+
+.footer__inner {
+  background: var(--night-deep);
+  padding: 28px clamp(18px, 6vw, 96px) 48px;
+}
+
+.footer__inner p + p {
   margin-top: 10px;
   max-width: 70ch;
 }
@@ -766,23 +882,29 @@ a {
   }
 
   .dusk__copy--open {
-    top: 132px;
+    top: 128px;
   }
 
   .dusk__copy--close {
     top: 120px;
   }
 
+  .dusk__actions {
+    gap: 10px;
+  }
+
   .dusk__actions .btn {
-    flex: 1 1 auto;
+    flex: 0 1 auto;
+    padding: 0 16px;
+    font-size: 1rem;
   }
 
   .mood {
     padding: 0 16px;
   }
 
-  .frame__picture {
-    aspect-ratio: 4 / 3;
+  .dusk__kana {
+    display: none;
   }
 
   .match {

@@ -1,7 +1,16 @@
+import { useRef } from 'react'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { useGSAP } from '@gsap/react'
 import { DuskScene } from './components/DuskScene'
+import { Moments } from './components/Moments'
+import { NightLine } from './components/NightLine'
 import { ResultCard, type CardShow } from './components/ResultCard'
+import { useSmoothScroll } from './hooks/useSmoothScroll'
 
-// Design mockup: home page with the scroll scene, a moment, and one result card.
+gsap.registerPlugin(ScrollTrigger, useGSAP)
+
+// Design mockup: the scroll scene, a moment, one result card and the search.
 // Data is hard-coded until the catalogue and the Jikan build step exist.
 
 const steinsGate: CardShow = {
@@ -19,8 +28,36 @@ const steinsGate: CardShow = {
 const moods = ['Hype', 'Cozy', 'Emotional', 'Dark', 'Funny', 'Mind-bending', 'Romantic', 'Epic', 'Chill']
 
 export default function App() {
+  useSmoothScroll()
+  const page = useRef<HTMLDivElement>(null)
+
+  useGSAP(
+    () => {
+      // The bar turns solid once the scene has scrolled away.
+      ScrollTrigger.create({
+        trigger: '.night',
+        start: 'top 72px',
+        toggleClass: { targets: '.bar', className: 'is-solid' },
+      })
+      const mm = gsap.matchMedia()
+      mm.add('(prefers-reduced-motion: no-preference)', () => {
+        gsap.utils.toArray<HTMLElement>('.section-title').forEach((t) => {
+          gsap.from(t, {
+            y: 28,
+            opacity: 0,
+            duration: 1,
+            ease: 'expo.out',
+            scrollTrigger: { trigger: t, start: 'top 85%', once: true },
+          })
+        })
+      })
+      return () => mm.revert()
+    },
+    { scope: page },
+  )
+
   return (
-    <>
+    <div ref={page}>
       <header className="bar">
         <a className="wordmark" href="#top">
           AnimeRadar
@@ -39,16 +76,26 @@ export default function App() {
         <DuskScene
           opening={
             <>
-              <h1 className="dusk__title">Find the anime that fits tonight.</h1>
+              <p className="dusk__kana" lang="ja" aria-hidden="true">
+                今夜のアニメ
+              </p>
+              <h1 className="dusk__title">
+                <span className="dusk__line">
+                  <span>Find the anime</span>
+                </span>{' '}
+                <span className="dusk__line">
+                  <span>that fits tonight.</span>
+                </span>
+              </h1>
               <p className="dusk__lede">
                 Six quick questions about your mood and your time, then a short list picked from
                 140 series and films we chose by hand.
               </p>
               <div className="dusk__actions">
-                <a className="btn btn--sun" href="#quiz">
+                <a className="btn btn--sun btn--big" href="#quiz">
                   Take the mood quiz
                 </a>
-                <button className="btn btn--night">Surprise me</button>
+                <button className="btn btn--night btn--big">Surprise me</button>
               </div>
             </>
           }
@@ -70,39 +117,7 @@ export default function App() {
         />
 
         <div className="night">
-          <section className="moment" id="moments" aria-labelledby="moment-title">
-            <div className="moment__head">
-              <h2 className="section-title" id="moment-title">
-                A moment from the archive
-              </h2>
-              <button className="btn btn--line">Shuffle</button>
-            </div>
-            <figure className="frame">
-              <div className="frame__picture">
-                <img src={steinsGate.poster} alt="" />
-                <blockquote className="frame__subtitle">
-                  <p>El Psy Kongroo.</p>
-                </blockquote>
-              </div>
-              <figcaption className="frame__caption">
-                <span>Okabe signs off a phone call to nobody, the way he always does.</span>
-                <span className="frame__source">Rintaro Okabe in Steins;Gate, episode 1</span>
-              </figcaption>
-            </figure>
-            <div className="moment__links">
-              <a className="link" href="#steins-gate">
-                Open Steins;Gate
-              </a>
-              <a
-                className="link"
-                href="https://www.youtube.com/results?search_query=Steins%3BGate+El+Psy+Kongroo"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Find the scene on YouTube
-              </a>
-            </div>
-          </section>
+          <Moments />
 
           <section className="results" aria-labelledby="results-title">
             <div className="results__head">
@@ -132,8 +147,11 @@ export default function App() {
               </div>
             </form>
           </section>
+        </div>
 
-          <footer className="footer">
+        <footer className="footer">
+          <NightLine />
+          <div className="footer__inner">
             <p className="wordmark wordmark--small">AnimeRadar</p>
             <p>
               Scores, posters and episode counts come from{' '}
@@ -146,9 +164,9 @@ export default function App() {
               </a>
               . AnimeRadar is a fan project and isn't affiliated with either.
             </p>
-          </footer>
-        </div>
+          </div>
+        </footer>
       </main>
-    </>
+    </div>
   )
 }
