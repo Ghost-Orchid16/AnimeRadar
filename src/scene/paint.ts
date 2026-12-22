@@ -392,9 +392,9 @@ export function paintTrees(c: CanvasRenderingContext2D, x: number, groundY: numb
 
 /* ---------------- Meadow and flowers ---------------- */
 
-type Bloom = { petal: string; light: string; dark: string }
+export type Bloom = { petal: string; light: string; dark: string }
 
-const BLOOMS: Bloom[] = [
+export const BLOOMS: Bloom[] = [
   { petal: '#f2545f', light: '#ff9a8f', dark: '#b8283f' },
   { petal: '#f47c9a', light: '#ffbccb', dark: '#c9466c' },
   { petal: '#f9b0c2', light: '#ffe0e8', dark: '#dc7a97' },
@@ -402,7 +402,7 @@ const BLOOMS: Bloom[] = [
   { petal: '#ff6f61', light: '#ffb39c', dark: '#c73b3b' },
 ]
 
-function drawBloom(c: CanvasRenderingContext2D, x: number, y: number, r: number, b: Bloom, rng: Rng) {
+export function drawBloom(c: CanvasRenderingContext2D, x: number, y: number, r: number, b: Bloom, rng: Rng) {
   const petals = rng() < 0.6 ? 5 : 6
   const rot = rng() * TAU
   c.save()

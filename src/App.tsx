@@ -21,10 +21,10 @@ export default function App() {
 
   useGSAP(
     () => {
-      // The bar turns solid once the sky has scrolled away.
+      // The bar turns solid the moment the scene starts to leave, so nothing slides under it.
       ScrollTrigger.create({
         trigger: '.evening',
-        start: 'top 80px',
+        start: 'top bottom',
         toggleClass: { targets: '.bar', className: 'is-solid' },
       })
       const mm = gsap.matchMedia()
@@ -52,7 +52,7 @@ export default function App() {
           AnimeRadar
         </a>
         <nav className="bar__nav" aria-label="Main">
-          <a href="#quiz">Mood quiz</a>
+          <a href="#mood-match">Mood Match</a>
           <a href="#similar">More like this</a>
           <a href="#moments">Moments</a>
           <a href="#watchlist">
@@ -79,12 +79,12 @@ export default function App() {
                 </span>
               </h1>
               <p className="sky__lede">
-                Answer six quick questions about your mood and your time. We pick from 140 series and films
-                chosen by hand.
+                Tell us how you feel and how much time you have, and we’ll find your anime. We pick from 140
+                series and films chosen by hand.
               </p>
               <div className="sky__actions">
-                <a className="btn btn--white" href="#quiz">
-                  Take the mood quiz
+                <a className="btn btn--white" href="#mood-match">
+                  Find my anime
                 </a>
                 <button className="btn btn--ghost" type="button">
                   <SparkIcon />
@@ -94,9 +94,9 @@ export default function App() {
             </>
           }
           closing={
-            <div className="tonight" id="quiz">
+            <div className="tonight" id="mood-match">
               <h2 className="tonight__title">The sky’s turning pink. What are you in the mood for?</h2>
-              <ul className="tonight__moods" aria-label="Pick a mood to start the quiz">
+              <ul className="tonight__moods" aria-label="Pick a mood to start Mood Match">
                 {MOODS.map((m) => (
                   <li key={m.name}>
                     <button className="mood" type="button" style={{ ['--mood' as string]: m.colour }}>
@@ -108,7 +108,7 @@ export default function App() {
               <p className="tonight__skip">
                 Not sure?{' '}
                 <button className="btn btn--text" type="button">
-                  Skip this question
+                  Skip this step
                 </button>
               </p>
             </div>
