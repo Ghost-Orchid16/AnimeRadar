@@ -2,30 +2,18 @@ import { useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
-import { DuskScene } from './components/DuskScene'
-import { Moments } from './components/Moments'
-import { NightLine } from './components/NightLine'
-import { ResultCard, type CardShow } from './components/ResultCard'
+import { SkyScene } from './components/SkyScene'
+import { MomentPlayer } from './components/MomentPlayer'
+import { ShortList } from './components/ShortList'
+import { Neighbours } from './components/Neighbours'
+import { SparkIcon } from './components/Icons'
+import { MOODS } from './data/sample'
 import { useSmoothScroll } from './hooks/useSmoothScroll'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
-// Design mockup: the scroll scene, a moment, one result card and the search.
-// Data is hard-coded until the catalogue and the Jikan build step exist.
-
-const steinsGate: CardShow = {
-  title: 'Steins;Gate',
-  poster: 'https://cdn.myanimelist.net/images/anime/1935/127974.jpg',
-  year: 2011,
-  episodes: 24,
-  studio: 'White Fox',
-  score: 9.07,
-  pitch:
-    'A self-styled mad scientist turns a microwave into a way to text the past, and every message he sends costs more than he planned.',
-  moods: ['Mind-bending', 'Emotional', 'Dark'],
-}
-
-const moods = ['Hype', 'Cozy', 'Emotional', 'Dark', 'Funny', 'Mind-bending', 'Romantic', 'Epic', 'Chill']
+// Design mockup: the scroll scene and one example of each section.
+// Content is sample data until the catalogue and the Jikan build step exist.
 
 export default function App() {
   useSmoothScroll()
@@ -33,21 +21,22 @@ export default function App() {
 
   useGSAP(
     () => {
-      // The bar turns solid once the scene has scrolled away.
+      // The bar turns solid once the sky has scrolled away.
       ScrollTrigger.create({
-        trigger: '.night',
-        start: 'top 72px',
+        trigger: '.evening',
+        start: 'top 80px',
         toggleClass: { targets: '.bar', className: 'is-solid' },
       })
       const mm = gsap.matchMedia()
       mm.add('(prefers-reduced-motion: no-preference)', () => {
-        gsap.utils.toArray<HTMLElement>('.section-title').forEach((t) => {
-          gsap.from(t, {
-            y: 28,
+        gsap.utils.toArray<HTMLElement>('.section-head').forEach((head) => {
+          gsap.from(head.children, {
+            y: 24,
             opacity: 0,
-            duration: 1,
+            duration: 1.1,
             ease: 'expo.out',
-            scrollTrigger: { trigger: t, start: 'top 85%', once: true },
+            stagger: 0.08,
+            scrollTrigger: { trigger: head, start: 'top 85%', once: true },
           })
         })
       })
@@ -73,100 +62,80 @@ export default function App() {
       </header>
 
       <main id="top">
-        <DuskScene
+        <SkyScene
           opening={
             <>
-              <p className="dusk__kana" lang="ja" aria-hidden="true">
+              <p className="sky__kana" lang="ja" aria-hidden="true">
                 今夜のアニメ
               </p>
-              <h1 className="dusk__title">
-                <span className="dusk__line">
+              <h1 className="sky__title">
+                <span className="line">
                   <span>Find the anime</span>
                 </span>{' '}
-                <span className="dusk__line">
-                  <span>that fits tonight.</span>
+                <span className="line">
+                  <span>
+                    that fits <em>tonight</em>.
+                  </span>
                 </span>
               </h1>
-              <p className="dusk__lede">
-                Six quick questions about your mood and your time, then a short list picked from
-                140 series and films we chose by hand.
+              <p className="sky__lede">
+                Answer six quick questions about your mood and your time. We pick from 140 series and films
+                chosen by hand.
               </p>
-              <div className="dusk__actions">
-                <a className="btn btn--sun btn--big" href="#quiz">
+              <div className="sky__actions">
+                <a className="btn btn--white" href="#quiz">
                   Take the mood quiz
                 </a>
-                <button className="btn btn--night btn--big">Surprise me</button>
+                <button className="btn btn--ghost" type="button">
+                  <SparkIcon />
+                  Surprise me
+                </button>
               </div>
             </>
           }
           closing={
             <div className="tonight" id="quiz">
-              <h2 className="tonight__title">The sun's down. What are you in the mood for?</h2>
+              <h2 className="tonight__title">The sky’s turning pink. What are you in the mood for?</h2>
               <ul className="tonight__moods" aria-label="Pick a mood to start the quiz">
-                {moods.map((m) => (
-                  <li key={m}>
-                    <button className="mood">{m}</button>
+                {MOODS.map((m) => (
+                  <li key={m.name}>
+                    <button className="mood" type="button" style={{ ['--mood' as string]: m.colour }}>
+                      {m.name}
+                    </button>
                   </li>
                 ))}
               </ul>
               <p className="tonight__skip">
-                Not sure? <button className="btn btn--text">Skip this question</button>
+                Not sure?{' '}
+                <button className="btn btn--text" type="button">
+                  Skip this question
+                </button>
               </p>
             </div>
           }
         />
 
-        <div className="night">
-          <Moments />
-
-          <section className="results" aria-labelledby="results-title">
-            <div className="results__head">
-              <h2 className="section-title" id="results-title">
-                Your short list
-              </h2>
-              <p className="results__note">Sample result, to show how matches will look.</p>
-            </div>
-            <ResultCard
-              show={steinsGate}
-              match={92}
-              why="You asked for mind-bending and said a slow start is fine. The first half is a hangout; the second half pays every scene of it back."
-            />
-          </section>
-
-          <section className="similar" id="similar" aria-labelledby="similar-title">
-            <h2 className="section-title" id="similar-title">
-              Loved a show? Find its neighbours.
-            </h2>
-            <form className="search" role="search" onSubmit={(e) => e.preventDefault()}>
-              <label htmlFor="similar-q">A show you loved</label>
-              <div className="search__row">
-                <input id="similar-q" type="search" placeholder="Frieren, Haikyu!!, Cowboy Bebop…" />
-                <button className="btn btn--sun" type="submit">
-                  Find similar shows
-                </button>
-              </div>
-            </form>
-          </section>
+        <div className="evening">
+          <MomentPlayer />
+          <ShortList />
+          <Neighbours />
         </div>
-
-        <footer className="footer">
-          <NightLine />
-          <div className="footer__inner">
-            <p className="wordmark wordmark--small">AnimeRadar</p>
-            <p>
-              Scores, posters and episode counts come from{' '}
-              <a href="https://myanimelist.net" target="_blank" rel="noreferrer">
-                MyAnimeList
-              </a>{' '}
-              through the free{' '}
-              <a href="https://jikan.moe" target="_blank" rel="noreferrer">
-                Jikan API
-              </a>
-              . AnimeRadar is a fan project and isn't affiliated with either.
-            </p>
-          </div>
-        </footer>
       </main>
+
+      <footer className="footer">
+        <p className="wordmark wordmark--small">AnimeRadar</p>
+        <p className="footer__credit">
+          Scores, posters and episode counts come from{' '}
+          <a href="https://myanimelist.net" target="_blank" rel="noreferrer">
+            MyAnimeList
+          </a>{' '}
+          through the free{' '}
+          <a href="https://jikan.moe" target="_blank" rel="noreferrer">
+            Jikan API
+          </a>
+          . AnimeRadar is a fan project and isn’t affiliated with either.
+        </p>
+      </footer>
     </div>
   )
 }
