@@ -1,8 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
-import { moments } from '../data/sample'
-import { paintSeaScene } from '../scene/landscape'
+import { showById } from '../data/catalogue'
+import { moments } from '../data/moments'
+import { openShow } from '../lib/panels'
+import seaTall from '../assets/scene/sea-tall.webp'
+import seaWide from '../assets/scene/sea-wide.webp'
 import { ArrowOutIcon, EyeIcon, NextIcon, PauseIcon, PlayIcon, PrevIcon, ShuffleIcon } from './Icons'
 
 gsap.registerPlugin(useGSAP)
@@ -11,31 +14,13 @@ const DWELL = 9 // seconds on each moment while playing
 
 export function MomentPlayer() {
   const root = useRef<HTMLElement>(null)
-  const art = useRef<HTMLCanvasElement>(null)
   const bar = useRef<HTMLDivElement>(null)
   const [index, setIndex] = useState(0)
   const [playing, setPlaying] = useState(false)
   const [revealed, setRevealed] = useState(false)
   const m = moments[index]
-  const hidden = m.spoiler && !revealed
-
-  // The sea is painted to the frame's own size.
-  useEffect(() => {
-    const cv = art.current!
-    const frame = cv.parentElement!
-    let lastW = 0
-    const paint = () => {
-      const w = frame.clientWidth
-      const h = frame.clientHeight
-      if (!w || Math.abs(w - lastW) < 2) return
-      lastW = w
-      paintSeaScene(cv, w, h)
-    }
-    paint()
-    const ro = new ResizeObserver(paint)
-    ro.observe(frame)
-    return () => ro.disconnect()
-  }, [])
+  const show = showById(m.show)!
+  const hidden = Boolean(m.spoiler) && !revealed
 
   const go = (next: number) => {
     setIndex((next + moments.length) % moments.length)
@@ -82,18 +67,31 @@ export function MomentPlayer() {
         <h2 className="section-title" id="moments-title">
           A moment worth the whole season
         </h2>
-        <p className="section-note">Lines people still quote, and where to find them.</p>
+        <p className="section-note">
+          Lines people still quote, and where to find them. Wording varies a little between subtitles and dubs.
+        </p>
       </div>
 
       <figure className={`player${hidden ? ' is-spoiler' : ''}`}>
         <div className="player__frame">
-          <canvas className="player__art" ref={art} aria-hidden="true" />
+          <picture>
+            <source media="(max-width: 720px)" srcSet={seaTall} />
+            <img className="player__art" src={seaWide} alt="" width={2000} height={1100} loading="lazy" decoding="async" />
+          </picture>
           <div className="player__ui">
-            <blockquote className="player__quote player__swap" aria-live="polite">
+            <blockquote className={`player__quote player__swap${m.quote.length > 80 ? ' is-long' : ''}`} aria-live="polite" aria-hidden={hidden}>
               <p>{m.quote}</p>
             </blockquote>
             <figcaption className="player__who player__swap">
-              {m.who} in <cite>{m.show}</cite>, {m.where}
+              {hidden ? (
+                <>
+                  A spoiler for <cite>{show.title}</cite>
+                </>
+              ) : (
+                <>
+                  {m.who} in <cite>{show.title}</cite>. {m.where}.
+                </>
+              )}
             </figcaption>
 
             <div className="player__bar" ref={bar} aria-hidden="true">
@@ -135,11 +133,13 @@ export function MomentPlayer() {
         </div>
 
         <div className="player__below">
-          <p className="player__context player__swap">{m.context}</p>
+          <p className="player__context player__swap" aria-hidden={hidden}>
+            {m.context}
+          </p>
           <div className="player__links">
-            <a className="link" href={`#${encodeURIComponent(m.show)}`}>
-              Open {m.show}
-            </a>
+            <button className="btn btn--text" type="button" onClick={() => openShow(show)}>
+              Open {show.title}
+            </button>
             <a
               className="link"
               href={`https://www.youtube.com/results?search_query=${encodeURIComponent(m.search)}`}

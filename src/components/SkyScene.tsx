@@ -1,163 +1,126 @@
-import { useEffect, useRef, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import { Petals } from './Petals'
-import { GEO, paintLandscape, type LayerKey } from '../scene/landscape'
-import type { World } from '../world/World'
+import painting from '../scene/painting.json'
+import { Scene, stillFor } from '../scene/Scene'
+import { lightAt, viewAt } from '../scene/view'
+import { isLocked, prefersStill } from '../lib/scroll'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
 /*
-  The hero. Scrolling brings the camera down out of the sky into a spring
-  meadow while the afternoon turns to golden hour and then a rose dusk.
+  The hero. Scrolling tilts the camera down out of a blue sky and walks it into
+  a flower meadow while noon turns to golden hour and then to dusk.
 
-  Two renderings of the same scene: a painted one that appears at once
-  (and stays as the fallback), and the real-time WebGL world, which fades
-  in over it as soon as it has loaded.
+  A finished picture of the first view is there at once. The moving scene fades
+  in over it when its layers have loaded. Without WebGL the finished pictures
+  cross-fade instead, and with reduced motion there is one still of the evening.
 */
 
-/** Everything settles at this point of the scroll and holds while the page moves on. */
+/** Everything has settled at this point of the scroll, and holds while the page moves on. */
 const SETTLE = 0.86
-
-// The same filter recipe at every stop so GSAP can tween between them.
-const GRADE = {
-  day: 'brightness(1) saturate(1) sepia(0) hue-rotate(0deg)',
-  golden: 'brightness(0.97) saturate(1.12) sepia(0.24) hue-rotate(-8deg)',
-  dusk: 'brightness(0.64) saturate(0.88) sepia(0.04) hue-rotate(14deg)',
-}
-const CLOUD_GRADE = {
-  day: 'brightness(1) saturate(1) hue-rotate(0deg)',
-  dusk: 'brightness(0.82) saturate(0.92) hue-rotate(-10deg)',
-}
-
-const STARS = Array.from({ length: 64 }, (_, i) => {
-  const r = (n: number) => {
-    const x = Math.sin((i + 1) * n * 12.9898) * 43758.5453
-    return x - Math.floor(x)
-  }
-  return { x: r(1) * 100, y: r(2) * 48, s: r(3) > 0.85 ? 2 : 1.2, o: 0.5 + r(4) * 0.5 }
-})
-
-const LAYERS: { key: LayerKey; className: string; top: number }[] = [
-  { key: 'cloudsDay', className: 'layer layer--clouds layer--clouds-day', top: GEO.clouds.top },
-  { key: 'cloudsSunset', className: 'layer layer--clouds layer--clouds-sunset', top: GEO.clouds.top },
-  { key: 'mountains', className: 'layer layer--mountains grade', top: GEO.mountains.top },
-  { key: 'hills', className: 'layer layer--hills grade', top: GEO.hills.top },
-  { key: 'meadow', className: 'layer layer--meadow grade', top: GEO.meadow.top },
-  { key: 'branch', className: 'layer layer--branch', top: GEO.branch.top },
-]
 
 type Props = { opening: ReactNode; closing: ReactNode }
 
 export function SkyScene({ opening, closing }: Props) {
   const root = useRef<HTMLElement>(null)
-  const glCanvas = useRef<HTMLCanvasElement>(null)
-  const canvases = useRef<Partial<Record<LayerKey, HTMLCanvasElement>>>({})
-  const world = useRef<World | null>(null)
+  const canvas = useRef<HTMLCanvasElement>(null)
+  const scene = useRef<Scene | null>(null)
   const progress = useRef(0)
-  const repaint = useRef<(force: boolean) => void>(() => {})
+  const placeStills = useRef<() => void>(() => {})
+  const [flat, setFlat] = useState(false)
 
-  // The painted scene: drawn at the screen's own size, and again if it changes for real.
-  useEffect(() => {
+  // Lines the finished pictures up with what the camera sees.
+  useLayoutEffect(() => {
+    if (prefersStill()) return
     const el = root.current!
     const stage = el.querySelector<HTMLElement>('.sky__stage')!
-    let lastW = 0
-    let lastH = 0
-    let timer = 0
-    const paint = (force: boolean) => {
-      if (el.classList.contains('has-gl') && !force) return
-      const W = stage.clientWidth
-      const H = stage.clientHeight
-      if (!force && lastH && Math.abs(W - lastW) < 2 && Math.abs(H - lastH) / lastH < 0.15) return
-      lastW = W
-      lastH = H
-      const layers = canvases.current as Record<LayerKey, HTMLCanvasElement>
-      for (const l of LAYERS) layers[l.key].style.top = `${l.top * H}px`
-      paintLandscape(layers, W, H)
-      el.classList.add('is-painted')
-      ScrollTrigger.refresh()
+    placeStills.current = () => {
+      const w = stage.clientWidth
+      const v = viewAt(progress.current, w, stage.clientHeight)
+      const light = lightAt(progress.current)
+      const s = w / v.w
+      el.querySelectorAll<HTMLElement>('.sky__still').forEach((img, i) => {
+        img.style.transform = `translate(${-v.x * s}px, ${(painting.top - v.y) * s}px) scale(${s})`
+        img.style.opacity = String(Math.min(1, Math.max(0, light + 1 - i)))
+      })
     }
-    repaint.current = paint
-    paint(false)
-    const onResize = () => {
-      window.clearTimeout(timer)
-      timer = window.setTimeout(() => paint(false), 220)
-    }
-    window.addEventListener('resize', onResize)
-    return () => {
-      window.removeEventListener('resize', onResize)
-      window.clearTimeout(timer)
-    }
-  }, [])
+    placeStills.current()
+    const again = () => placeStills.current()
+    window.addEventListener('resize', again)
+    return () => window.removeEventListener('resize', again)
+  }, [flat])
 
-  // The real-time world, loaded after the page is up.
   useEffect(() => {
+    if (prefersStill()) return
     const el = root.current!
     const stage = el.querySelector<HTMLElement>('.sky__stage')!
-    const canvas = glCanvas.current!
-    let cancelled = false
-    let io: IntersectionObserver | null = null
-    let ro: ResizeObserver | null = null
-    let timer = 0
-    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    const lowPower = window.innerWidth < 760 || (navigator.hardwareConcurrency || 8) <= 4
+    let visible = true
+    let stopped = false
+    let resizing = 0
+    let s: Scene | null = null
 
-    const fallBack = () => {
-      el.classList.remove('has-gl')
-      repaint.current(true)
+    const giveUp = () => {
+      el.classList.remove('is-live')
+      setFlat(true)
     }
+    const show = async () => {
+      el.classList.remove('is-live')
+      placeStills.current()
+      if ((await s!.load()) && !stopped) el.classList.add('is-live')
+    }
+    // Rests while it is off screen or behind a panel.
+    const tick = (time: number, delta: number) => {
+      if (visible && !isLocked()) s!.frame(time, delta)
+    }
+    const io = new IntersectionObserver((entries) => (visible = entries[entries.length - 1].isIntersecting))
+    const ro = new ResizeObserver(() => {
+      window.clearTimeout(resizing)
+      resizing = window.setTimeout(() => {
+        s!.resize()
+        if (s!.outgrown) show().catch(giveUp)
+      }, 120)
+    })
+    const look = (e: PointerEvent) => s?.lookAt((e.clientX / window.innerWidth) * 2 - 1, (e.clientY / window.innerHeight) * 2 - 1)
 
-    import('../world/World')
-      .then(async ({ World, supportsWebGL2 }) => {
-        if (cancelled || !supportsWebGL2()) return
-        const w = await World.create(canvas, { lowPower, still, onLost: fallBack })
-        if (cancelled) {
-          w.dispose()
-          return
-        }
-        world.current = w
-        w.setProgress(still ? 0.42 : progress.current)
-        w.renderFrame(performance.now() / 1000)
-        el.classList.add('has-gl')
-        // The painted layers are no longer seen; give their memory back.
-        for (const l of LAYERS) {
-          const cv = canvases.current[l.key]
-          if (cv && l.key !== 'branch') {
-            cv.width = 1
-            cv.height = 1
-          }
-        }
-        io = new IntersectionObserver(([entry]) => (entry.isIntersecting ? w.start() : w.stop()))
+    // A moment's pause lets the page paint before the graphics start up.
+    const starting = window.setTimeout(async () => {
+      try {
+        s = new Scene(canvas.current!, giveUp)
+        s.setProgress(progress.current)
+        scene.current = s
+        await show()
+        if (stopped) return
+        gsap.ticker.add(tick)
         io.observe(stage)
-        ro = new ResizeObserver(() => {
-          window.clearTimeout(timer)
-          timer = window.setTimeout(() => w.resize(), 120)
-        })
         ro.observe(stage)
-      })
-      .catch(() => {
-        // The painted scene stays.
-      })
+        if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) stage.addEventListener('pointermove', look)
+      } catch (err) {
+        console.warn('The moving scene could not start, so the still pictures stay.', err)
+        if (!stopped) giveUp()
+      }
+    }, 80)
 
     return () => {
-      cancelled = true
-      io?.disconnect()
-      ro?.disconnect()
-      window.clearTimeout(timer)
-      world.current?.dispose()
-      world.current = null
+      stopped = true
+      window.clearTimeout(starting)
+      window.clearTimeout(resizing)
+      gsap.ticker.remove(tick)
+      io.disconnect()
+      ro.disconnect()
+      stage.removeEventListener('pointermove', look)
+      s?.dispose()
+      scene.current = null
     }
   }, [])
 
   useGSAP(
     () => {
       const el = root.current!
-      const stage = el.querySelector<HTMLElement>('.sky__stage')!
       const open = el.querySelector<HTMLElement>('.sky__copy--open')!
       const close = el.querySelector<HTMLElement>('.sky__copy--close')!
-      const W = () => stage.clientWidth
-      const H = () => stage.clientHeight
       const at = (t: number) => t * SETTLE
 
       const setPhase = (evening: boolean) => {
@@ -168,68 +131,41 @@ export function SkyScene({ opening, closing }: Props) {
         close.toggleAttribute('inert', !evening)
       }
 
-      const build = (scrollTrigger?: ScrollTrigger.Vars) => {
-        const tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger })
-        const d = SETTLE
-        tl.to('.layer--clouds', { y: () => GEO.clouds.endY * H(), x: () => -0.03 * W(), duration: d }, 0)
-          .to('.layer--mountains', { y: () => GEO.mountains.endY * H(), duration: d }, 0)
-          .to('.layer--hills', { y: () => GEO.hills.endY * H(), duration: d }, 0)
-          .to('.layer--meadow', { y: () => GEO.meadow.endY * H(), duration: d }, 0)
-          .to('.layer--branch', { y: () => -0.62 * H(), x: () => -0.06 * W(), duration: at(0.46) }, 0)
-          .fromTo(
-            '.sun',
-            { x: () => 0.8 * W(), y: () => 0.15 * H() },
-            { x: () => 0.64 * W(), y: () => 0.78 * H(), duration: at(0.96) },
-            0,
-          )
-          .to('.sky__day', { opacity: 0, duration: at(0.3) }, at(0.3))
-          .to('.sun__noon', { opacity: 0, duration: at(0.3) }, at(0.3))
-          .to('.layer--clouds-sunset', { opacity: 1, duration: at(0.32) }, at(0.28))
-          .fromTo('.grade', { filter: GRADE.day }, { filter: GRADE.golden, duration: at(0.32) }, at(0.3))
-          .to('.sky__dusk', { opacity: 1, duration: at(0.26) }, at(0.66))
-          .fromTo('.grade', { filter: GRADE.golden }, { filter: GRADE.dusk, duration: at(0.26), immediateRender: false }, at(0.66))
-          .fromTo(
-            '.layer--clouds',
-            { filter: CLOUD_GRADE.day },
-            { filter: CLOUD_GRADE.dusk, duration: at(0.26), immediateRender: false },
-            at(0.66),
-          )
-          .to('.sun__gold', { opacity: 0.25, duration: at(0.2) }, at(0.8))
-          .to('.sky__stars', { opacity: 1, duration: at(0.14) }, at(0.84))
-          .to('.sky__fade', { opacity: 1, duration: at(0.12) }, at(0.88))
-          // The words change with the light.
-          .to('.sky__cue', { opacity: 0, duration: at(0.05) }, 0)
-          .to(open, { opacity: 0, y: -40, duration: at(0.13) }, at(0.12))
-          .fromTo(close, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: at(0.13) }, at(0.72))
-          // Nothing moves in the last stretch: the finished scene holds while the page moves on.
-          .set({}, {}, 1)
-        return tl
-      }
-
       const mm = gsap.matchMedia()
 
       mm.add('(prefers-reduced-motion: reduce)', () => {
-        // One still frame of late afternoon; both blocks of copy stay readable.
         el.dataset.phase = 'still'
-        build().progress(0.4).pause()
-        gsap.set([open, close], { clearProps: 'all' })
       })
 
       mm.add('(prefers-reduced-motion: no-preference)', () => {
         setPhase(false)
-        build({
-          trigger: el,
-          start: 'top top',
-          end: 'bottom bottom',
-          // Locked to the scroll: smooth scrolling already does the easing.
-          scrub: true,
-          invalidateOnRefresh: true,
-          onUpdate: (self) => {
-            progress.current = self.progress
-            world.current?.setProgress(self.progress)
-            setPhase(self.progress > at(0.7))
-          },
-        })
+        gsap
+          .timeline({
+            defaults: { ease: 'none' },
+            scrollTrigger: {
+              trigger: el,
+              start: 'top top',
+              end: 'bottom bottom',
+              // Locked to the scroll: smooth scrolling already does the easing.
+              scrub: true,
+              invalidateOnRefresh: true,
+              onUpdate: (self) => {
+                progress.current = Math.min(1, self.progress / SETTLE)
+                scene.current?.setProgress(progress.current)
+                if (!el.classList.contains('is-live')) placeStills.current()
+                setPhase(self.progress > at(0.7))
+              },
+            },
+          })
+          .to('.sky__cue', { opacity: 0, duration: at(0.05) }, 0)
+          .to([open, '.sky__shade--open'], { opacity: 0, duration: at(0.13) }, at(0.12))
+          .to(open, { y: -40, duration: at(0.13) }, at(0.12))
+          .fromTo([close, '.sky__shade--close'], { opacity: 0 }, { opacity: 1, duration: at(0.13) }, at(0.72))
+          .fromTo(close, { y: 40 }, { y: 0, duration: at(0.13) }, at(0.72))
+          .to('.sky__fade', { opacity: 1, duration: at(0.12) }, at(0.88))
+          // Nothing moves in the last stretch: the finished scene holds while the page moves on.
+          .set({}, {}, 1)
+
         // The title rises into place once, on load.
         gsap.from('.sky__title .line > span', { yPercent: 110, duration: 1.2, ease: 'expo.out', stagger: 0.1, delay: 0.2 })
         gsap.from('.sky__lede, .sky__actions, .sky__kana', {
@@ -247,33 +183,28 @@ export function SkyScene({ opening, closing }: Props) {
     { scope: root },
   )
 
+  const still = prefersStill()
+
   return (
     <section className="sky" ref={root} aria-label="Find tonight's anime">
       <div className="sky__stage">
-        <div className="sky__gradient sky__golden" />
-        <div className="sky__gradient sky__day" />
-        <div className="sky__gradient sky__dusk" />
-        <div className="sky__stars" aria-hidden="true">
-          {STARS.map((s, i) => (
-            <i key={i} style={{ left: `${s.x}%`, top: `${s.y}%`, width: s.s, height: s.s, opacity: s.o }} />
-          ))}
-        </div>
-        <div className="sun" aria-hidden="true">
-          <div className="sun__gold" />
-          <div className="sun__noon" />
-        </div>
-        {LAYERS.map((l) => (
-          <canvas
-            key={l.key}
-            className={l.className}
-            aria-hidden="true"
-            ref={(node) => {
-              if (node) canvases.current[l.key] = node
-            }}
-          />
-        ))}
-        <canvas className="sky__gl" ref={glCanvas} aria-hidden="true" />
-        <Petals count={46} />
+        {still ? (
+          <img className="sky__evening" src={stillFor('golden')} alt="" />
+        ) : (
+          <>
+            <img className="sky__still" src={stillFor('noon')} alt="" fetchPriority="high" />
+            {flat && (
+              <>
+                <img className="sky__still" src={stillFor('golden')} alt="" />
+                <img className="sky__still" src={stillFor('dusk')} alt="" />
+                <Petals count={40} />
+              </>
+            )}
+            <canvas className="sky__live" ref={canvas} aria-hidden="true" />
+          </>
+        )}
+        <div className="sky__shade sky__shade--open" aria-hidden="true" />
+        <div className="sky__shade sky__shade--close" aria-hidden="true" />
         <div className="sky__fade" aria-hidden="true" />
         <div className="sky__copy sky__copy--open">{opening}</div>
         <div className="sky__copy sky__copy--close">{closing}</div>

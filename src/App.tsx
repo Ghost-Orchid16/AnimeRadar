@@ -1,35 +1,70 @@
-import { useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import { SkyScene } from './components/SkyScene'
+import { MoodMatch } from './components/MoodMatch'
+import { Matches } from './components/Matches'
 import { MomentPlayer } from './components/MomentPlayer'
-import { ShortList } from './components/ShortList'
 import { Neighbours } from './components/Neighbours'
-import { SparkIcon } from './components/Icons'
-import { MOODS } from './data/sample'
+import { Season } from './components/Season'
+import { Panels } from './components/Panels'
+import { BookmarkIcon, SparkIcon } from './components/Icons'
+import { scoresFromMal, shows } from './data/catalogue'
+import { STEPS } from './data/steps'
 import { useSmoothScroll } from './hooks/useSmoothScroll'
+import { cardsOn, currentLists, useLists } from './lib/lists'
+import { findMatches, NO_ANSWERS, type Answers, type Match } from './lib/match'
+import { openWatchlist, surpriseMe } from './lib/panels'
+import { goTo } from './lib/scroll'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
-// Design mockup: the scroll scene and one example of each section.
-// Content is sample data until the catalogue and the Jikan build step exist.
+type Result = { answers: Answers; matches: Match[] }
 
 export default function App() {
   useSmoothScroll()
   const page = useRef<HTMLDivElement>(null)
+  const [step, setStep] = useState(0)
+  const [answers, setAnswers] = useState<Answers>(NO_ANSWERS)
+  const [result, setResult] = useState<Result | null>(null)
+  const saved = cardsOn(useLists(), 'saved').length
+
+  const finish = (a: Answers) => {
+    setResult({ answers: a, matches: findMatches(a, currentLists(), 36) })
+    setStep(STEPS.length)
+  }
+  const change = () => {
+    setStep(0)
+    goTo('mood-match')
+  }
+  const restart = () => {
+    setAnswers(NO_ANSWERS)
+    setResult(null)
+    change()
+  }
+
+  // New matches push the page around, so the scroll positions are measured again before going there.
+  useEffect(() => {
+    ScrollTrigger.refresh()
+    if (!result) return
+    goTo('matches')
+    document.getElementById('matches-title')?.focus({ preventScroll: true })
+  }, [result])
 
   useGSAP(
     () => {
       // The bar turns solid the moment the scene starts to leave, so nothing slides under it.
+      const bar = page.current!.querySelector('.bar')!
       ScrollTrigger.create({
         trigger: '.evening',
         start: 'top bottom',
-        toggleClass: { targets: '.bar', className: 'is-solid' },
+        onEnter: () => bar.classList.add('is-solid'),
+        onLeaveBack: () => bar.classList.remove('is-solid'),
       })
       const mm = gsap.matchMedia()
       mm.add('(prefers-reduced-motion: no-preference)', () => {
-        gsap.utils.toArray<HTMLElement>('.section-head').forEach((head) => {
+        gsap.utils.toArray<HTMLElement>('.moments .section-head, .neighbours .section-head, .season .section-head').forEach((head) => {
           gsap.from(head.children, {
             y: 24,
             opacity: 0,
@@ -55,10 +90,13 @@ export default function App() {
           <a href="#mood-match">Mood Match</a>
           <a href="#similar">More like this</a>
           <a href="#moments">Moments</a>
-          <a href="#watchlist">
-            Watchlist <span className="bar__count">3</span>
-          </a>
+          <a href="#season">This season</a>
         </nav>
+        <button className="bar__list" type="button" onClick={openWatchlist} aria-label={`Watchlist, ${saved} saved`}>
+          <BookmarkIcon />
+          <span className="bar__list-name">Watchlist</span>
+          <span className="bar__count">{saved}</span>
+        </button>
       </header>
 
       <main id="top">
@@ -79,14 +117,14 @@ export default function App() {
                 </span>
               </h1>
               <p className="sky__lede">
-                Tell us how you feel and how much time you have, and we’ll find your anime. We pick from 140
+                Tell us how you feel and how much time you have, and we’ll find your anime. We pick from {shows.length}{' '}
                 series and films chosen by hand.
               </p>
               <div className="sky__actions">
-                <a className="btn btn--white" href="#mood-match">
+                <button className="btn btn--white" type="button" onClick={() => goTo('mood-match')}>
                   Find my anime
-                </a>
-                <button className="btn btn--ghost" type="button">
+                </button>
+                <button className="btn btn--ghost" type="button" onClick={surpriseMe}>
                   <SparkIcon />
                   Surprise me
                 </button>
@@ -94,48 +132,58 @@ export default function App() {
             </>
           }
           closing={
-            <div className="tonight" id="mood-match">
-              <h2 className="tonight__title">The sky’s turning pink. What are you in the mood for?</h2>
-              <ul className="tonight__moods" aria-label="Pick a mood to start Mood Match">
-                {MOODS.map((m) => (
-                  <li key={m.name}>
-                    <button className="mood" type="button" style={{ ['--mood' as string]: m.colour }}>
-                      {m.name}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-              <p className="tonight__skip">
-                Not sure?{' '}
-                <button className="btn btn--text" type="button">
-                  Skip this step
-                </button>
-              </p>
+            <div id="mood-match">
+              <MoodMatch
+                step={step}
+                answers={answers}
+                onStep={setStep}
+                onAnswer={setAnswers}
+                onDone={finish}
+                onRestart={restart}
+                onSurprise={surpriseMe}
+              />
             </div>
           }
         />
 
         <div className="evening">
+          {result && <Matches {...result} onChange={change} onRestart={restart} />}
           <MomentPlayer />
-          <ShortList />
           <Neighbours />
+          <Season />
         </div>
       </main>
 
       <footer className="footer">
         <p className="wordmark wordmark--small">AnimeRadar</p>
         <p className="footer__credit">
-          Scores, posters and episode counts come from{' '}
+          Posters and this season’s list come from{' '}
           <a href="https://myanimelist.net" target="_blank" rel="noreferrer">
             MyAnimeList
-          </a>{' '}
-          through the free{' '}
+          </a>
+          , through the free{' '}
           <a href="https://jikan.moe" target="_blank" rel="noreferrer">
             Jikan API
           </a>
-          . AnimeRadar is a fan project and isn’t affiliated with either.
+          .{' '}
+          {!scoresFromMal && (
+            <>
+              Years, studios, episode counts and average ratings come from the{' '}
+              <a href="https://github.com/manami-project/anime-offline-database" target="_blank" rel="noreferrer">
+                anime-offline-database
+              </a>
+              , used under the{' '}
+              <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noreferrer">
+                ODbL
+              </a>
+              .{' '}
+            </>
+          )}
+          The picks, moods and descriptions are our own. AnimeRadar is a fan project and isn’t affiliated with any of them.
         </p>
       </footer>
+
+      <Panels />
     </div>
   )
 }
