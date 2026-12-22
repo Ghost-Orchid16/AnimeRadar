@@ -4,14 +4,21 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import { Petals } from './Petals'
 import { GEO, paintLandscape, type LayerKey } from '../scene/landscape'
+import type { World } from '../world/World'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
 /*
   The hero. Scrolling brings the camera down out of the sky into a spring
-  meadow while the afternoon turns to golden hour and then to a rose dusk.
-  The painting is done once; the timeline only moves and fades layers.
+  meadow while the afternoon turns to golden hour and then a rose dusk.
+
+  Two renderings of the same scene: a painted one that appears at once
+  (and stays as the fallback), and the real-time WebGL world, which fades
+  in over it as soon as it has loaded.
 */
+
+/** Everything settles at this point of the scroll and holds while the page moves on. */
+const SETTLE = 0.86
 
 // The same filter recipe at every stop so GSAP can tween between them.
 const GRADE = {
@@ -45,19 +52,24 @@ type Props = { opening: ReactNode; closing: ReactNode }
 
 export function SkyScene({ opening, closing }: Props) {
   const root = useRef<HTMLElement>(null)
+  const glCanvas = useRef<HTMLCanvasElement>(null)
   const canvases = useRef<Partial<Record<LayerKey, HTMLCanvasElement>>>({})
+  const world = useRef<World | null>(null)
+  const progress = useRef(0)
+  const repaint = useRef<(force: boolean) => void>(() => {})
 
-  // Paint at the screen's own size, and again if it changes for real.
+  // The painted scene: drawn at the screen's own size, and again if it changes for real.
   useEffect(() => {
     const el = root.current!
     const stage = el.querySelector<HTMLElement>('.sky__stage')!
     let lastW = 0
     let lastH = 0
     let timer = 0
-    const paint = () => {
+    const paint = (force: boolean) => {
+      if (el.classList.contains('has-gl') && !force) return
       const W = stage.clientWidth
       const H = stage.clientHeight
-      if (lastH && Math.abs(W - lastW) < 2 && Math.abs(H - lastH) / lastH < 0.15) return
+      if (!force && lastH && Math.abs(W - lastW) < 2 && Math.abs(H - lastH) / lastH < 0.15) return
       lastW = W
       lastH = H
       const layers = canvases.current as Record<LayerKey, HTMLCanvasElement>
@@ -66,15 +78,75 @@ export function SkyScene({ opening, closing }: Props) {
       el.classList.add('is-painted')
       ScrollTrigger.refresh()
     }
-    paint()
+    repaint.current = paint
+    paint(false)
     const onResize = () => {
       window.clearTimeout(timer)
-      timer = window.setTimeout(paint, 220)
+      timer = window.setTimeout(() => paint(false), 220)
     }
     window.addEventListener('resize', onResize)
     return () => {
       window.removeEventListener('resize', onResize)
       window.clearTimeout(timer)
+    }
+  }, [])
+
+  // The real-time world, loaded after the page is up.
+  useEffect(() => {
+    const el = root.current!
+    const stage = el.querySelector<HTMLElement>('.sky__stage')!
+    const canvas = glCanvas.current!
+    let cancelled = false
+    let io: IntersectionObserver | null = null
+    let ro: ResizeObserver | null = null
+    let timer = 0
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const lowPower = window.innerWidth < 760 || (navigator.hardwareConcurrency || 8) <= 4
+
+    const fallBack = () => {
+      el.classList.remove('has-gl')
+      repaint.current(true)
+    }
+
+    import('../world/World')
+      .then(async ({ World, supportsWebGL2 }) => {
+        if (cancelled || !supportsWebGL2()) return
+        const w = await World.create(canvas, { lowPower, still, onLost: fallBack })
+        if (cancelled) {
+          w.dispose()
+          return
+        }
+        world.current = w
+        w.setProgress(still ? 0.42 : progress.current)
+        w.renderFrame(performance.now() / 1000)
+        el.classList.add('has-gl')
+        // The painted layers are no longer seen; give their memory back.
+        for (const l of LAYERS) {
+          const cv = canvases.current[l.key]
+          if (cv && l.key !== 'branch') {
+            cv.width = 1
+            cv.height = 1
+          }
+        }
+        io = new IntersectionObserver(([entry]) => (entry.isIntersecting ? w.start() : w.stop()))
+        io.observe(stage)
+        ro = new ResizeObserver(() => {
+          window.clearTimeout(timer)
+          timer = window.setTimeout(() => w.resize(), 120)
+        })
+        ro.observe(stage)
+      })
+      .catch(() => {
+        // The painted scene stays.
+      })
+
+    return () => {
+      cancelled = true
+      io?.disconnect()
+      ro?.disconnect()
+      window.clearTimeout(timer)
+      world.current?.dispose()
+      world.current = null
     }
   }, [])
 
@@ -86,6 +158,7 @@ export function SkyScene({ opening, closing }: Props) {
       const close = el.querySelector<HTMLElement>('.sky__copy--close')!
       const W = () => stage.clientWidth
       const H = () => stage.clientHeight
+      const at = (t: number) => t * SETTLE
 
       const setPhase = (evening: boolean) => {
         const phase = evening ? 'evening' : 'day'
@@ -97,33 +170,39 @@ export function SkyScene({ opening, closing }: Props) {
 
       const build = (scrollTrigger?: ScrollTrigger.Vars) => {
         const tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger })
-        tl.to('.layer--clouds', { y: () => GEO.clouds.endY * H(), x: () => -0.03 * W(), duration: 1 }, 0)
-          .to('.layer--mountains', { y: () => GEO.mountains.endY * H(), duration: 1 }, 0)
-          .to('.layer--hills', { y: () => GEO.hills.endY * H(), duration: 1 }, 0)
-          .to('.layer--meadow', { y: () => GEO.meadow.endY * H(), duration: 1 }, 0)
-          .to('.layer--branch', { y: () => -0.62 * H(), x: () => -0.06 * W(), duration: 0.46 }, 0)
+        const d = SETTLE
+        tl.to('.layer--clouds', { y: () => GEO.clouds.endY * H(), x: () => -0.03 * W(), duration: d }, 0)
+          .to('.layer--mountains', { y: () => GEO.mountains.endY * H(), duration: d }, 0)
+          .to('.layer--hills', { y: () => GEO.hills.endY * H(), duration: d }, 0)
+          .to('.layer--meadow', { y: () => GEO.meadow.endY * H(), duration: d }, 0)
+          .to('.layer--branch', { y: () => -0.62 * H(), x: () => -0.06 * W(), duration: at(0.46) }, 0)
           .fromTo(
             '.sun',
             { x: () => 0.8 * W(), y: () => 0.15 * H() },
-            { x: () => 0.64 * W(), y: () => 0.78 * H(), duration: 0.96 },
+            { x: () => 0.64 * W(), y: () => 0.78 * H(), duration: at(0.96) },
             0,
           )
-          // Afternoon into golden hour.
-          .to('.sky__day', { opacity: 0, duration: 0.3 }, 0.3)
-          .to('.sun__noon', { opacity: 0, duration: 0.3 }, 0.3)
-          .to('.layer--clouds-sunset', { opacity: 1, duration: 0.32 }, 0.28)
-          .fromTo('.grade', { filter: GRADE.day }, { filter: GRADE.golden, duration: 0.32 }, 0.3)
-          // Golden hour into dusk.
-          .to('.sky__dusk', { opacity: 1, duration: 0.26 }, 0.66)
-          .fromTo('.grade', { filter: GRADE.golden }, { filter: GRADE.dusk, duration: 0.26, immediateRender: false }, 0.66)
-          .fromTo('.layer--clouds', { filter: CLOUD_GRADE.day }, { filter: CLOUD_GRADE.dusk, duration: 0.26, immediateRender: false }, 0.66)
-          .to('.sun__gold', { opacity: 0.25, duration: 0.2 }, 0.8)
-          .to('.sky__stars', { opacity: 1, duration: 0.14 }, 0.84)
-          .to('.sky__fade', { opacity: 1, duration: 0.1 }, 0.9)
+          .to('.sky__day', { opacity: 0, duration: at(0.3) }, at(0.3))
+          .to('.sun__noon', { opacity: 0, duration: at(0.3) }, at(0.3))
+          .to('.layer--clouds-sunset', { opacity: 1, duration: at(0.32) }, at(0.28))
+          .fromTo('.grade', { filter: GRADE.day }, { filter: GRADE.golden, duration: at(0.32) }, at(0.3))
+          .to('.sky__dusk', { opacity: 1, duration: at(0.26) }, at(0.66))
+          .fromTo('.grade', { filter: GRADE.golden }, { filter: GRADE.dusk, duration: at(0.26), immediateRender: false }, at(0.66))
+          .fromTo(
+            '.layer--clouds',
+            { filter: CLOUD_GRADE.day },
+            { filter: CLOUD_GRADE.dusk, duration: at(0.26), immediateRender: false },
+            at(0.66),
+          )
+          .to('.sun__gold', { opacity: 0.25, duration: at(0.2) }, at(0.8))
+          .to('.sky__stars', { opacity: 1, duration: at(0.14) }, at(0.84))
+          .to('.sky__fade', { opacity: 1, duration: at(0.12) }, at(0.88))
           // The words change with the light.
-          .to('.sky__cue', { opacity: 0, duration: 0.05 }, 0)
-          .to(open, { opacity: 0, y: -40, duration: 0.13 }, 0.12)
-          .fromTo(close, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.13 }, 0.72)
+          .to('.sky__cue', { opacity: 0, duration: at(0.05) }, 0)
+          .to(open, { opacity: 0, y: -40, duration: at(0.13) }, at(0.12))
+          .fromTo(close, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: at(0.13) }, at(0.72))
+          // Nothing moves in the last stretch: the finished scene holds while the page moves on.
+          .set({}, {}, 1)
         return tl
       }
 
@@ -142,9 +221,14 @@ export function SkyScene({ opening, closing }: Props) {
           trigger: el,
           start: 'top top',
           end: 'bottom bottom',
-          scrub: 1,
+          // Locked to the scroll: smooth scrolling already does the easing.
+          scrub: true,
           invalidateOnRefresh: true,
-          onUpdate: (self) => setPhase(self.progress > 0.7),
+          onUpdate: (self) => {
+            progress.current = self.progress
+            world.current?.setProgress(self.progress)
+            setPhase(self.progress > at(0.7))
+          },
         })
         // The title rises into place once, on load.
         gsap.from('.sky__title .line > span', { yPercent: 110, duration: 1.2, ease: 'expo.out', stagger: 0.1, delay: 0.2 })
@@ -188,6 +272,7 @@ export function SkyScene({ opening, closing }: Props) {
             }}
           />
         ))}
+        <canvas className="sky__gl" ref={glCanvas} aria-hidden="true" />
         <Petals count={46} />
         <div className="sky__fade" aria-hidden="true" />
         <div className="sky__copy sky__copy--open">{opening}</div>

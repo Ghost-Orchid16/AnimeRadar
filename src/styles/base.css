@@ -272,6 +272,36 @@ img {
   height: 100vh;
   height: 100svh;
   overflow: hidden;
+  /* Nothing painted inside the scene may ever show outside it. */
+  contain: paint;
+}
+
+/* The real-time scene fades in over the painted one, which then steps aside.
+   The branch stays: it is drawn on top of both. */
+.sky__gl {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1.2s var(--ease-out);
+}
+
+.sky.has-gl .sky__gl {
+  opacity: 1;
+}
+
+.sky.has-gl .sky__gradient,
+.sky.has-gl .sky__stars,
+.sky.has-gl .sun,
+.sky.has-gl .layer:not(.layer--branch) {
+  visibility: hidden;
+  transition: visibility 0s 1.3s;
+}
+
+.layer--branch {
+  z-index: 1;
 }
 
 .sky__gradient {
@@ -590,6 +620,7 @@ img {
 
 .evening {
   position: relative;
+  z-index: 1;
   padding: clamp(96px, 12vw, 160px) clamp(20px, 6vw, 104px) clamp(110px, 14vw, 180px);
   background:
     radial-gradient(60% 34% at 88% 6%, rgba(214, 133, 150, 0.3), transparent 70%),
@@ -1218,6 +1249,13 @@ img {
 
   .sky__title {
     font-size: clamp(3rem, 13vw, 3.8rem);
+    text-shadow: 0 2px 26px rgba(10, 40, 90, 0.4);
+  }
+
+  .sky__lede {
+    text-shadow:
+      0 1px 2px rgba(10, 40, 90, 0.35),
+      0 2px 18px rgba(10, 40, 90, 0.5);
   }
 
   .sky__actions .btn {
