@@ -1643,6 +1643,7 @@ img {
 }
 
 .details__poster {
+  align-self: start;
   width: 100%;
   height: auto;
   aspect-ratio: 225 / 327;
@@ -1666,8 +1667,13 @@ img {
   overflow-wrap: anywhere;
 }
 
+/* Longer titles are set a little smaller, and always start below the close button. */
 .details__top .details__title {
-  padding-right: 20px;
+  font-size: max(1.7rem, calc(var(--fit) * clamp(2rem, 4.4vw, 2.9rem)));
+}
+
+.details:not(:has(.details__surprise)) .details__head {
+  padding-top: 54px;
 }
 
 .details__romaji {
@@ -2282,24 +2288,33 @@ img {
   }
 
   .details__top .details__title {
-    padding-right: 0;
-    font-size: 1.9rem;
+    font-size: max(1.4rem, calc(var(--fit) * clamp(1.6rem, 8vw, 1.9rem)));
   }
 
-  /* The first line steps aside for the close button. */
-  .details:not(:has(.details__surprise)) .details__title::before {
+  /* There is no room to start below it here, so whatever is next to the close button steps aside. */
+  .details:not(:has(.details__surprise)) .details__head {
+    display: block;
+    padding-top: 0;
+  }
+
+  .details:not(:has(.details__surprise)) .details__head::before {
     content: '';
     float: right;
-    width: 50px;
-    height: 0.9em;
+    width: 54px;
+    height: 48px;
+  }
+
+  .details:not(:has(.details__surprise)) .details__head > * + * {
+    margin-top: 10px;
+  }
+
+  /* Words move below the button whole; the page would otherwise split them to fit beside it. */
+  .details:not(:has(.details__surprise)) .details__title {
+    overflow-wrap: normal;
   }
 
   .details__list > div {
     grid-template-columns: 6.6em 1fr;
-  }
-
-  .tabs {
-    flex-wrap: nowrap;
   }
 
   .tab {

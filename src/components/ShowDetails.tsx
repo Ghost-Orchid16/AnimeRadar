@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type CSSProperties } from 'react'
 import { cap, largePoster, listOf, scoresFromMal, showById, type Card } from '../data/catalogue'
 import { liveFacts, type LiveFacts, type LiveShow } from '../lib/jikan'
 import { surpriseMe, turnTo } from '../lib/panels'
@@ -49,7 +49,9 @@ export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean
       <div className="details__top">
         <img className="details__poster" src={largePoster(card.poster)} alt={`${card.title} poster`} width={225} height={327} />
         <div className="details__head">
-          <h2 className="details__title">{card.title}</h2>
+          <h2 className="details__title" style={{ '--fit': Math.min(1, Math.sqrt(32 / card.title.length)) } as CSSProperties}>
+            {card.title}
+          </h2>
           {show?.romaji && <p className="details__romaji">{show.romaji}</p>}
           <Facts show={show ?? card} />
           {malScore ? (
