@@ -111,15 +111,25 @@ img {
   box-shadow: 0 1px 0 rgba(255, 236, 242, 0.09);
 }
 
-.wordmark {
-  font-family: var(--display);
-  font-weight: 400;
-  font-size: 1.9rem;
-  line-height: 1;
-  letter-spacing: -0.01em;
-  color: inherit;
-  text-decoration: none;
-  text-shadow: 0 1px 14px rgba(10, 40, 90, 0.25);
+.logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Taller than the row it sits in: the margins hide that, so the bar keeps its height. */
+.bar__logo {
+  --width: clamp(127px, 92vw - 575px, 208px);
+  flex: none;
+  width: var(--width);
+  margin-block: calc((38px - var(--width) * 0.3934) / 2);
+  transform: translateY(calc((var(--width) - 127px) / 10)); /* a little air above it where it is large */
+  transform-origin: left;
+  transition: transform 0.4s var(--ease-out);
+}
+
+.is-solid .bar__logo {
+  transform: scale(0.75);
 }
 
 .bar__nav {
@@ -1908,10 +1918,8 @@ img {
   font-size: 0.92rem;
 }
 
-.wordmark--small {
-  font-size: 1.7rem;
-  color: var(--cream);
-  text-shadow: none;
+.footer__logo {
+  width: 208px;
 }
 
 .footer__credit {
@@ -1937,8 +1945,15 @@ img {
   }
 }
 
+@media (max-width: 800px) {
+  /* Already small here, so it hardly shrinks with the bar. */
+  .is-solid .bar__logo {
+    transform: scale(0.95);
+  }
+}
+
 @media (max-width: 720px), (max-height: 560px) {
-  /* One row: the links scroll sideways between the name and the watchlist. */
+  /* One row: the links scroll sideways between the logo and the watchlist. */
   .bar {
     flex-wrap: nowrap;
     gap: 14px;
@@ -1950,9 +1965,13 @@ img {
     padding-bottom: 6px;
   }
 
-  .wordmark {
-    flex: none;
-    font-size: 1.5rem;
+  .bar__logo {
+    --width: clamp(104px, min(45vw - 36px, 30vh), 142px);
+    transform: none;
+  }
+
+  .is-solid .bar__logo {
+    transform: scale(0.88);
   }
 
   .bar__nav {

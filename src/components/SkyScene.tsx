@@ -22,9 +22,14 @@ gsap.registerPlugin(ScrollTrigger, useGSAP)
 /** Everything has settled at this point of the scroll, and holds while the page moves on. */
 const SETTLE = 0.86
 
-type Props = { opening: ReactNode; closing: ReactNode }
+type Props = {
+  opening: ReactNode
+  closing: ReactNode
+  /** Told the time of day while it changes: 0 is noon, 1 golden hour, 2 dusk. */
+  onLight: (light: number) => void
+}
 
-export function SkyScene({ opening, closing }: Props) {
+export function SkyScene({ opening, closing, onLight }: Props) {
   const root = useRef<HTMLElement>(null)
   const canvas = useRef<HTMLCanvasElement>(null)
   const front = useRef<HTMLCanvasElement>(null)
@@ -153,6 +158,7 @@ export function SkyScene({ opening, closing }: Props) {
               onUpdate: (self) => {
                 progress.current = Math.min(1, self.progress / SETTLE)
                 scene.current?.setProgress(progress.current)
+                onLight(lightAt(progress.current))
                 if (!el.classList.contains('is-live')) placeStills.current()
                 setPhase(self.progress > at(0.7))
               },
