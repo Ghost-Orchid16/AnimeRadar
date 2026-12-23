@@ -8,6 +8,7 @@ import { Matches } from './components/Matches'
 import { MomentPlayer } from './components/MomentPlayer'
 import { Neighbours } from './components/Neighbours'
 import { Season } from './components/Season'
+import { Logo } from './components/Logo'
 import { Panels } from './components/Panels'
 import { BookmarkIcon, SparkIcon } from './components/Icons'
 import { scoresFromMal, shows } from './data/catalogue'
@@ -16,7 +17,8 @@ import { useSmoothScroll } from './hooks/useSmoothScroll'
 import { cardsOn, currentLists, useLists } from './lib/lists'
 import { findMatches, NO_ANSWERS, type Answers, type Match } from './lib/match'
 import { openWatchlist, surpriseMe } from './lib/panels'
-import { goTo } from './lib/scroll'
+import { goTo, prefersStill } from './lib/scroll'
+import { paintLogo } from './scene/inks'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
@@ -25,6 +27,7 @@ type Result = { answers: Answers; matches: Match[] }
 export default function App() {
   useSmoothScroll()
   const page = useRef<HTMLDivElement>(null)
+  const logo = useRef<SVGSVGElement>(null)
   const [step, setStep] = useState(0)
   const [answers, setAnswers] = useState<Answers>(NO_ANSWERS)
   const [result, setResult] = useState<Result | null>(null)
@@ -59,8 +62,14 @@ export default function App() {
       ScrollTrigger.create({
         trigger: '.evening',
         start: 'top bottom',
-        onEnter: () => bar.classList.add('is-solid'),
-        onLeaveBack: () => bar.classList.remove('is-solid'),
+        onEnter: () => {
+          bar.classList.add('is-solid')
+          paintLogo(logo.current!, 2)
+        },
+        onLeaveBack: () => {
+          bar.classList.remove('is-solid')
+          if (prefersStill()) paintLogo(logo.current!, 1)
+        },
       })
       const mm = gsap.matchMedia()
       mm.add('(prefers-reduced-motion: no-preference)', () => {
@@ -83,8 +92,8 @@ export default function App() {
   return (
     <div ref={page}>
       <header className="bar">
-        <a className="wordmark" href="#top">
-          AnimeRadar
+        <a className="bar__logo" href="#top">
+          <Logo ref={logo} light={prefersStill() ? 1 : 0} />
         </a>
         <nav className="bar__nav" aria-label="Main">
           <a href="#mood-match">Mood Match</a>
@@ -101,6 +110,7 @@ export default function App() {
 
       <main id="top">
         <SkyScene
+          onLight={(light) => paintLogo(logo.current!, light)}
           opening={
             <>
               <p className="sky__kana" lang="ja" aria-hidden="true">
@@ -155,7 +165,9 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <p className="wordmark wordmark--small">AnimeRadar</p>
+        <div className="footer__logo">
+          <Logo light={2} />
+        </div>
         <p className="footer__credit">
           Posters and this season’s list come from{' '}
           <a href="https://myanimelist.net" target="_blank" rel="noreferrer">
