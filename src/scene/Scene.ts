@@ -6,6 +6,7 @@ import { dollyAt, isNarrow, lightAt, viewAt } from './view'
   Draws the hero. The landscape was path-traced ahead of time (see art/), so
   all that happens here is one pass that stacks the finished layers, plus a
   few dozen petals. Resolution drops by itself if a device can't keep up.
+  The petals have a canvas of their own, so they can fall in front of the words.
 */
 
 const files = import.meta.glob<string>('../assets/scene/*.webp', { eager: true, query: '?url', import: 'default' })
@@ -25,6 +26,7 @@ const boxOf = (layer: (typeof LAYERS)[number], narrow: boolean) => {
 }
 
 const LIGHTS = TIMES.map((t) => painting.light[t])
+const PETALS = 46 // uSeeds in the petals' shader has room for as many
 const WALK = 2 // screens of scrolling from noon to dusk
 const MAX_PIXELS = 2_600_000
 const QUALITY = [1, 0.8, 0.64, 0.5]
@@ -70,6 +72,7 @@ function noisePixels(size: number) {
 
 export class Scene {
   private gl: WebGL2RenderingContext
+  private air: WebGL2RenderingContext // only for the petals
   private programs: { scene: Program; petals: Program; flies: Program }
   private sets: (Pictures | null)[] = [null, null, null]
   private bend: WebGLTexture
@@ -96,21 +99,29 @@ export class Scene {
   private pointer = { x: 0, y: 0, tx: 0, ty: 0 }
   private gone = false
   private canvas: HTMLCanvasElement
+  private front: HTMLCanvasElement
 
-  constructor(canvas: HTMLCanvasElement, onLost: () => void) {
+  constructor(canvas: HTMLCanvasElement, front: HTMLCanvasElement, onLost: () => void) {
     this.canvas = canvas
+    this.front = front
     const gl = canvas.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false })
-    if (!gl) throw new Error('WebGL 2 is not available')
+    const air = front.getContext('webgl2', { antialias: false, depth: false, stencil: false })
+    if (!gl || !air) throw new Error('WebGL 2 is not available')
     this.gl = gl
+    this.air = air
     canvas.addEventListener('webglcontextlost', () => {
       this.gone = true
       onLost()
     })
     this.programs = {
       scene: new Program(gl, SCREEN_VERT, SCENE_FRAG),
-      petals: new Program(gl, PETAL_VERT, PETAL_FRAG),
+      petals: new Program(air, PETAL_VERT, PETAL_FRAG),
       flies: new Program(gl, FLY_VERT, FLY_FRAG),
     }
+    air.enable(air.BLEND)
+    air.blendFunc(air.ONE, air.ONE_MINUS_SRC_ALPHA)
+    this.programs.petals.use()
+    this.programs.petals.vec4s('uSeeds', Array.from({ length: PETALS * 4 }, Math.random))
     this.noise = this.texture(gl.REPEAT)
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 256, 256, 0, gl.RGBA, gl.UNSIGNED_BYTE, noisePixels(256))
     gl.generateMipmap(gl.TEXTURE_2D)
@@ -222,9 +233,10 @@ export class Scene {
     const dpr = Math.min(window.devicePixelRatio || 1, 2, Math.sqrt(MAX_PIXELS / (w * h))) * QUALITY[this.quality]
     const cw = Math.max(1, Math.round(w * dpr))
     const ch = Math.max(1, Math.round(h * dpr))
-    if (this.canvas.width !== cw || this.canvas.height !== ch) {
-      this.canvas.width = cw
-      this.canvas.height = ch
+    for (const c of [this.canvas, this.front]) {
+      if (c.width === cw && c.height === ch) continue
+      c.width = cw
+      c.height = ch
     }
   }
 
@@ -307,12 +319,11 @@ export class Scene {
     gl.drawArrays(gl.TRIANGLES, 0, 3)
 
     // Petals, then fireflies after sunset.
-    gl.enable(gl.BLEND)
-    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA)
-    gl.bindVertexArray(this.seeds)
+    const { air } = this
+    air.viewport(0, 0, this.front.width, this.front.height)
+    air.clear(air.COLOR_BUFFER_BIT)
     const unit = Math.min(1.25, Math.max(0.85, h / 860))
     const petals = this.programs.petals
-    petals.use()
     petals.set('uSize', w, h)
     petals.set('uTime', time)
     petals.set('uBlow', this.blow)
@@ -320,10 +331,12 @@ export class Scene {
     petals.set('uShift', ((view.y - start.y) / view.h) * h * 0.8)
     petals.set('uUnit', unit)
     petals.set('uLight', ...mixAll(A.petal, B.petal, m))
-    petals.set('uFade', 1)
-    gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, this.narrow ? 26 : 46)
+    petals.set('uFade', Math.max(0, (t - 0.88) / 0.12)) // along with .sky__fade
+    air.drawArraysInstanced(air.TRIANGLE_STRIP, 0, 4, this.narrow ? 26 : PETALS)
     if (evening > 0.02) {
+      gl.enable(gl.BLEND)
       gl.blendFunc(gl.ONE, gl.ONE)
+      gl.bindVertexArray(this.seeds)
       const flies = this.programs.flies
       flies.use()
       flies.set('uSize', w, h)
@@ -332,8 +345,8 @@ export class Scene {
       flies.set('uUnit', unit)
       flies.set('uFade', evening)
       gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, this.narrow ? 22 : 40)
+      gl.bindVertexArray(null)
     }
-    gl.bindVertexArray(null)
   }
 
   /** Lowers the resolution while frames keep arriving late, unless that turns out not to help. */

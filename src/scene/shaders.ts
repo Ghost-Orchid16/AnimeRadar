@@ -136,13 +136,14 @@ void main() {
 
 /* Petals: a few dozen small quads that tumble in three dimensions. */
 export const PETAL_VERT = /* glsl */ `#version 300 es
-layout(location = 0) in vec4 aSeed;
+uniform vec4 uSeeds[46];
 uniform vec2 uSize;         // CSS pixels
-uniform float uTime, uBlow, uDrop, uShift, uUnit;
+uniform float uTime, uBlow, uDrop, uShift, uUnit, uFade;
 out vec2 vP;
-out float vShade, vSoft, vTint;
+out float vShade, vSoft, vTint, vFade;
 
 void main() {
+  vec4 aSeed = uSeeds[gl_InstanceID];
   vec2 corner = vec2(gl_VertexID & 1, gl_VertexID >> 1) * 2. - 1.;
   float close = step(.92, aSeed.w);                       // a few pass right by the lens
   float depth = mix(aSeed.z, 1.6, close);
@@ -164,14 +165,14 @@ void main() {
   vShade = cos(tilt) > 0. ? 1. : .84;
   vSoft = mix(.10, .55, close);
   vTint = fract(aSeed.w * 7.3);
+  vFade = 1. - uFade * smoothstep(.86, .99, pos.y / uSize.y); // gone before the end of the scene cuts them off
 }`
 
 export const PETAL_FRAG = /* glsl */ `#version 300 es
 precision mediump float;
 in vec2 vP;
-in float vShade, vSoft, vTint;
+in float vShade, vSoft, vTint, vFade;
 uniform vec3 uLight;
-uniform float uFade;
 out vec4 outColour;
 
 void main() {
@@ -182,7 +183,7 @@ void main() {
   float a = smoothstep(vSoft, -vSoft * .4, abs(vP.x) - half_ + vSoft * .3) * smoothstep(notch, notch - vSoft - .04, y);
   vec3 c = mix(vec3(.93, .58, .69), mix(vec3(1., .90, .93), vec3(.98, .80, .87), vTint), smoothstep(-.1, .5, y));
   c *= vShade * (.94 + .06 * cos(vP.x * 9.)) * uLight;
-  a *= uFade * (vSoft > .3 ? .72 : .96);
+  a *= vFade * (vSoft > .3 ? .72 : .96);
   outColour = vec4(c * a, a);
 }`
 

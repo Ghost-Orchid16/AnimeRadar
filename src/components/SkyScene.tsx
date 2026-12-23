@@ -27,6 +27,7 @@ type Props = { opening: ReactNode; closing: ReactNode }
 export function SkyScene({ opening, closing }: Props) {
   const root = useRef<HTMLElement>(null)
   const canvas = useRef<HTMLCanvasElement>(null)
+  const front = useRef<HTMLCanvasElement>(null)
   const scene = useRef<Scene | null>(null)
   const progress = useRef(0)
   const placeStills = useRef<() => void>(() => {})
@@ -88,7 +89,7 @@ export function SkyScene({ opening, closing }: Props) {
     // A moment's pause lets the page paint before the graphics start up.
     const starting = window.setTimeout(async () => {
       try {
-        s = new Scene(canvas.current!, giveUp)
+        s = new Scene(canvas.current!, front.current!, giveUp)
         s.setProgress(progress.current)
         scene.current = s
         await show()
@@ -197,7 +198,6 @@ export function SkyScene({ opening, closing }: Props) {
               <>
                 <img className="sky__still" src={stillFor('golden')} alt="" />
                 <img className="sky__still" src={stillFor('dusk')} alt="" />
-                <Petals count={40} />
               </>
             )}
             <canvas className="sky__live" ref={canvas} aria-hidden="true" />
@@ -212,6 +212,11 @@ export function SkyScene({ opening, closing }: Props) {
           Scroll, and watch the sky change
         </p>
       </div>
+      {!still && (
+        <div className="sky__front">
+          {flat ? <Petals count={40} /> : <canvas className="sky__live" ref={front} aria-hidden="true" />}
+        </div>
+      )}
     </section>
   )
 }
