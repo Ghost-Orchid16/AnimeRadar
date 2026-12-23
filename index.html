@@ -2,14 +2,29 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#ECE7DA" />
-    <meta name="description" content="Find your next anime: a mood quiz, similar-show search and famous moments, from a hand-picked catalogue." />
-    <title>AnimeRadar</title>
+    <title>AnimeRadar: find the anime that fits tonight</title>
+    <meta
+      name="description"
+      content="Say what you’re in the mood for and how much time you have, and get anime that fits, from a catalogue picked by hand."
+    />
+    <meta name="theme-color" content="#1b55b5" />
+    <meta property="og:title" content="AnimeRadar" />
+    <meta property="og:description" content="Find the anime that fits tonight." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" as="image" href="/src/assets/scene/still-noon.webp" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2"
+    />
+    <link rel="preconnect" href="https://cdn.myanimelist.net" />
   </head>
   <body>
     <div id="root"></div>
+    <noscript>AnimeRadar needs JavaScript to match your mood with a show.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

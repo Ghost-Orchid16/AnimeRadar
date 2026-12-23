@@ -1,7 +1,45 @@
-import { neighbours, seedShow } from '../data/sample'
+import { useId, useRef, useState } from 'react'
+import { showById, smallPoster, type Show } from '../data/catalogue'
+import { neighboursOf, search } from '../lib/similar'
+import { goTo } from '../lib/scroll'
 import { SearchIcon } from './Icons'
+import { Facts, MarkButtons, Poster, TitleButton } from './ShowBits'
+
+/** Frieren, Haikyu!!, Cowboy Bebop, Spirited Away, Death Note, Your Name. */
+const STARTERS = [52991, 20583, 1, 199, 1535, 32281].map((id) => showById(id)!)
 
 export function Neighbours() {
+  const [query, setQuery] = useState('')
+  const [seed, setSeed] = useState<Show | null>(null)
+  const [open, setOpen] = useState(false)
+  const [active, setActive] = useState(-1)
+  const [missed, setMissed] = useState('')
+  const input = useRef<HTMLInputElement>(null)
+  const listId = useId()
+  const found = open ? search(query) : []
+
+  const pick = (show: Show) => {
+    setSeed(show)
+    setQuery(show.title)
+    setOpen(false)
+    setActive(-1)
+    setMissed('')
+  }
+  const clear = () => {
+    setSeed(null)
+    setQuery('')
+    setMissed('')
+    input.current?.focus()
+  }
+  const submit = () => {
+    const first = active >= 0 ? found[active] : search(query, 1)[0]
+    if (first) pick(first)
+    else if (query.trim()) {
+      setOpen(false)
+      setMissed(query.trim())
+    } else input.current?.focus()
+  }
+
   return (
     <section className="neighbours" id="similar" aria-labelledby="neighbours-title">
       <div className="section-head">
@@ -11,45 +49,142 @@ export function Neighbours() {
         <p className="section-note">Search any show in the catalogue and see what it has in common with others.</p>
       </div>
 
-      <form className="search" role="search" onSubmit={(e) => e.preventDefault()}>
+      <form
+        className="search"
+        role="search"
+        onSubmit={(e) => {
+          e.preventDefault()
+          submit()
+        }}
+      >
         <label className="search__label" htmlFor="similar-q">
           A show you loved
         </label>
         <div className="search__row">
           <SearchIcon />
-          <input id="similar-q" type="search" placeholder="Frieren, Haikyu!!, Cowboy Bebop…" autoComplete="off" />
+          <input
+            ref={input}
+            id="similar-q"
+            type="text"
+            placeholder="Frieren, Haikyu!!, Cowboy Bebop…"
+            autoComplete="off"
+            enterKeyHint="search"
+            role="combobox"
+            aria-expanded={found.length > 0}
+            aria-controls={listId}
+            aria-autocomplete="list"
+            aria-activedescendant={active >= 0 ? `${listId}-${active}` : undefined}
+            value={query}
+            onChange={(e) => {
+              setQuery(e.target.value)
+              setOpen(true)
+              setActive(-1)
+              setMissed('')
+            }}
+            onFocus={(e) => {
+              if (seed) e.target.select()
+            }}
+            onBlur={() => setOpen(false)}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape') setOpen(false)
+              if (!found.length || (e.key !== 'ArrowDown' && e.key !== 'ArrowUp')) return
+              e.preventDefault()
+              const by = e.key === 'ArrowDown' ? 1 : -1
+              setActive((a) => (a + by + found.length + (a < 0 && by < 0 ? 1 : 0)) % found.length)
+            }}
+          />
           <button className="btn btn--pink" type="submit">
             Find similar shows
           </button>
+          <ul className="suggest" id={listId} role="listbox" aria-label="Matching shows" hidden={!found.length}>
+            {found.map((s, i) => (
+              <li
+                key={s.id}
+                id={`${listId}-${i}`}
+                role="option"
+                aria-selected={i === active}
+                // Before the field loses focus, or the list would close first.
+                onPointerDown={(e) => {
+                  e.preventDefault()
+                  pick(s)
+                }}
+              >
+                <img src={smallPoster(s.poster)} alt="" width={36} height={52} loading="lazy" />
+                <span>
+                  {s.title}
+                  <small>{s.year}</small>
+                </span>
+              </li>
+            ))}
+          </ul>
         </div>
       </form>
 
-      <div className="neighbours__sample">
-        <div className="seed">
-          <img className="seed__poster" src={seedShow.poster} alt="" width={120} height={175} loading="lazy" />
-          <p className="seed__text">
-            Because you loved
-            <strong>{seedShow.title}</strong>
+      <div aria-live="polite">
+        {missed && (
+          <p className="neighbours__missed">
+            “{missed}” isn’t in our catalogue. Check the spelling, try its English or Japanese title, or start from one of these.
           </p>
-        </div>
-        <ul className="neighbours__list">
-          {neighbours.map((n) => (
-            <li className="neighbour" key={n.show.title}>
-              <img className="neighbour__poster" src={n.show.poster} alt="" width={225} height={327} loading="lazy" />
-              <h3 className="neighbour__title">{n.show.title}</h3>
-              <p className="neighbour__facts">
-                {n.show.year}, {n.show.episodes} episodes, {n.show.studio}
-              </p>
-              <p className="neighbour__shared-label">In common</p>
-              <ul className="neighbour__shared">
-                {n.shared.map((s) => (
-                  <li key={s}>{s}</li>
-                ))}
-              </ul>
-            </li>
-          ))}
-        </ul>
+        )}
       </div>
+
+      {seed ? (
+        <div className="neighbours__sample" key={seed.id}>
+          <div className="seed">
+            <Poster show={seed} className="seed__poster" />
+            <div className="seed__text">
+              <p>Because you loved</p>
+              <h3>
+                <TitleButton show={seed} />
+              </h3>
+              <button className="btn btn--text" type="button" onClick={clear}>
+                Try another show
+              </button>
+            </div>
+          </div>
+          <ul className="neighbours__list">
+            {neighboursOf(seed).map((n) => (
+              <li className="neighbour" key={n.show.id}>
+                <Poster show={n.show} className="poster--card" />
+                <div className="neighbour__body">
+                  <h3 className="card__title">
+                    <TitleButton show={n.show} />
+                  </h3>
+                  <Facts show={n.show} />
+                  <p className="neighbour__shared-label">In common</p>
+                  <ul className="neighbour__shared">
+                    {n.traits.map((t) => (
+                      <li key={t}>{t}</li>
+                    ))}
+                  </ul>
+                </div>
+                <MarkButtons show={n.show} size="compact" />
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : (
+        <div className="starters">
+          <p id="starters-label">Or start from one of these</p>
+          <ul aria-labelledby="starters-label">
+            {STARTERS.map((s) => (
+              <li key={s.id}>
+                <button
+                  className="starter"
+                  type="button"
+                  onClick={() => {
+                    pick(s)
+                    goTo('similar')
+                  }}
+                >
+                  <img src={smallPoster(s.poster)} alt="" width={225} height={327} loading="lazy" />
+                  {s.title.replace(/: Beyond.*/, '')}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </section>
   )
 }
