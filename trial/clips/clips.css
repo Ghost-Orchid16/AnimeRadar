@@ -1,0 +1,399 @@
+/* The trial page around the player: the website's colours at dusk, seen through glass. */
+:root {
+  --on-glass: #ebe2ee;
+}
+
+.glass {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: url('./glass.webp') center / cover;
+}
+
+.trial {
+  color: var(--on-glass);
+  font-size: 0.95rem;
+  text-align: right;
+  text-wrap: balance;
+}
+
+main.evening {
+  --muted: var(--on-glass);
+  min-height: 100vh;
+  padding-top: clamp(118px, 11vw, 150px);
+  padding-bottom: 80px;
+  background: none;
+}
+
+main.evening::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url('./grain.png');
+  background-size: 180px;
+  mask-image: linear-gradient(transparent, #000 220px);
+  pointer-events: none;
+}
+
+/* ---------- Moments player, with a screen under the quote ---------- */
+
+.player__frame {
+  width: 100%; /* or its height would set its width while it changes */
+  transition: border-radius 0.6s var(--ease-out);
+}
+
+.player__ui {
+  padding-top: clamp(24px, 5%, 56px);
+  transition: opacity 0.45s 0.35s; /* visible at once, so it can take the focus back */
+}
+
+.player__deck {
+  display: grid;
+  grid-template-columns: 46px 46px auto 46px 46px;
+  grid-template-areas: 'shuffle prev screen next count';
+  align-items: center;
+  gap: clamp(10px, 1.6vw, 22px);
+  margin-top: clamp(18px, 2.4vw, 30px);
+}
+
+.is-shuffle {
+  grid-area: shuffle;
+}
+
+.is-prev {
+  grid-area: prev;
+}
+
+.is-next {
+  grid-area: next;
+}
+
+.player__deck .player__count {
+  grid-area: count;
+  text-shadow:
+    0 1px 2px rgba(60, 24, 50, 0.7),
+    0 0 12px rgba(60, 24, 50, 0.75);
+}
+
+.screen {
+  grid-area: screen;
+  position: relative;
+  display: block;
+  width: clamp(230px, 25vw, 330px);
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #2a2342;
+  font: inherit;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.34),
+    0 30px 50px -24px rgba(36, 10, 40, 0.8);
+  cursor: pointer;
+  transition:
+    transform 0.5s var(--ease-out),
+    box-shadow 0.5s var(--ease-out);
+}
+
+.screen img,
+.player__big > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  scale: 1.02; /* the small size has black bars, and this keeps their edge out */
+  animation: fade-in 0.6s var(--ease-out);
+}
+
+.screen .player__play {
+  position: absolute;
+  z-index: 1;
+  inset: auto 12px 12px auto;
+  width: 48px;
+  height: 48px;
+}
+
+.screen .player__play svg {
+  width: 20px;
+  height: 20px;
+}
+
+.screen__song {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 44px 72px 12px 16px; /* clear of the play button */
+  background: linear-gradient(transparent, rgba(22, 14, 34, 0.62) 46%, rgba(22, 14, 34, 0.86));
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.86rem;
+  line-height: 1.35;
+  text-align: left;
+}
+
+.screen__song b {
+  display: block;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.player__deck .player__btn svg {
+  filter: drop-shadow(0 1px 5px rgba(60, 24, 50, 0.75));
+}
+
+.screen:hover {
+  transform: scale(1.035);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.6),
+    0 36px 60px -24px rgba(36, 10, 40, 0.85);
+}
+
+.screen:hover .player__play {
+  transform: scale(1.08);
+}
+
+.screen:focus-visible {
+  outline-offset: 5px;
+}
+
+/* The screen once it has opened: the whole frame. */
+.player__big {
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #17132a;
+  transform-origin: 0 0;
+  visibility: hidden;
+}
+
+.is-open .player__big {
+  visibility: visible;
+}
+
+.is-open .player__frame {
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+}
+
+.is-open .player__ui {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.2s,
+    visibility 0s 0.2s;
+}
+
+.player__mount iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.is-on .player__mount iframe {
+  opacity: 1;
+}
+
+.is-failed .player__mount {
+  visibility: hidden;
+}
+
+.player__big.is-loading::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 54px;
+  height: 54px;
+  margin: auto;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  opacity: 0;
+  animation:
+    turn 0.9s linear infinite,
+    fade-in 0.3s 0.7s forwards;
+}
+
+@keyframes turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+.player__sorry {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  background: rgba(27, 21, 46, 0.78);
+  text-align: center;
+}
+
+.player__sorry p {
+  width: 100%;
+  font-family: var(--display);
+  font-size: clamp(1.5rem, 3.2vw, 2.4rem);
+  line-height: 1.1;
+}
+
+/* What was in the frame moves under the picture while it plays. */
+.player__now {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    grid-template-rows 0.7s var(--ease-out),
+    opacity 0.3s,
+    visibility 0s 0.3s;
+}
+
+.is-open .player__now {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  transition:
+    grid-template-rows 0.8s var(--ease-out),
+    opacity 0.6s 0.35s,
+    visibility 0s;
+}
+
+.player__now > div {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.player__line {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: start;
+  justify-content: space-between;
+  gap: 18px 40px;
+  padding: 18px 4px 4px; /* room for focus rings */
+}
+
+.player__steps {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+}
+
+.player__steps .player__count {
+  margin-right: 12px;
+  text-align: center;
+  text-shadow: none;
+}
+
+.player__steps .btn {
+  min-height: 46px;
+  padding: 0 20px 0 16px;
+}
+
+.player__said {
+  max-width: 34em;
+}
+
+.player__said > p:first-child {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: clamp(1.6rem, 2.3vw, 2.1rem);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.player__by {
+  margin-top: 6px;
+  color: var(--on-glass);
+}
+
+.player__by cite {
+  font-style: normal;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .player__line {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .player__steps {
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 720px) {
+  .trial {
+    font-size: 0.82rem;
+    line-height: 1.35;
+  }
+
+  .player__frame {
+    aspect-ratio: 4 / 6.2;
+  }
+
+  .player__ui {
+    justify-content: space-between;
+    padding: 32px 18px 18px;
+  }
+
+  .player__who {
+    margin-top: 10px;
+  }
+
+  .player__deck {
+    grid-template-columns: repeat(4, auto);
+    grid-template-areas:
+      'screen screen screen screen'
+      'shuffle prev next count';
+    justify-content: space-between;
+    justify-items: center;
+    gap: 14px 0;
+    width: min(100%, 290px);
+    margin-top: auto;
+  }
+
+  .screen {
+    width: 100%;
+  }
+
+  .is-open .player__frame {
+    border-radius: 14px;
+  }
+
+  .player__steps {
+    gap: 0;
+  }
+
+  .player__steps .player__count {
+    margin: 0;
+  }
+
+  .player__steps .btn {
+    padding: 0 16px 0 12px;
+    font-size: 0.92rem;
+  }
+
+  .player__sorry .btn {
+    min-height: 44px;
+    padding: 0 16px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .player__big.is-loading::after {
+    animation: fade-in 0.3s 0.7s forwards;
+  }
+}
