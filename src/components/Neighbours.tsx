@@ -60,7 +60,7 @@ export function Neighbours() {
         <label className="search__label" htmlFor="similar-q">
           A show you loved
         </label>
-        <div className="search__row">
+        <div className="search__row glass">
           <SearchIcon />
           <input
             ref={input}
@@ -130,7 +130,7 @@ export function Neighbours() {
 
       {seed ? (
         <div className="neighbours__sample" key={seed.id}>
-          <div className="seed">
+          <div className="seed glass">
             <Poster show={seed} className="seed__poster" />
             <div className="seed__text">
               <p>Because you loved</p>
@@ -144,7 +144,7 @@ export function Neighbours() {
           </div>
           <ul className="neighbours__list">
             {neighboursOf(seed).map((n) => (
-              <li className="neighbour" key={n.show.id}>
+              <li className="neighbour glass" key={n.show.id}>
                 <Poster show={n.show} className="poster--card" />
                 <div className="neighbour__body">
                   <h3 className="card__title">
@@ -165,12 +165,14 @@ export function Neighbours() {
         </div>
       ) : (
         <div className="starters">
-          <p id="starters-label">Or start from one of these</p>
+          <p className="starters__label" id="starters-label">
+            Or start from one of these
+          </p>
           <ul aria-labelledby="starters-label">
             {STARTERS.map((s) => (
               <li key={s.id}>
                 <button
-                  className="starter"
+                  className="starter glass"
                   type="button"
                   onClick={() => {
                     pick(s)

@@ -16,7 +16,9 @@
   --card-line: rgba(255, 214, 228, 0.13);
   --cream: #fff5ef;
   --muted: #cdc1d6;
-  --on-glass: #ebe2ee;
+  --on-glass: #fbf4f6;
+  --pink-on-glass: #ffe0e7;
+  --gold-on-glass: #ffe6bd;
   --pink: #ffc2d1;
   --gold: #ffd28a;
   --plum-ink: #2a1830;
@@ -98,18 +100,48 @@ img {
   gap: 6px 28px;
   padding: 22px clamp(20px, 4vw, 56px);
   color: #fff;
+  transition: padding 0.4s var(--ease-out);
+}
+
+/* Further down it lies on a piece of glass. The page slides along right behind the links, so this one softens what is there: bright things a lot, the sky hardly at all. */
+.bar::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 10px clamp(8px, 4vw - 28px, 28px) 0;
+  border-radius: 999px;
+  -webkit-backdrop-filter: blur(9px) contrast(0.5) brightness(0.62) saturate(2.8);
+  backdrop-filter: blur(9px) contrast(0.5) brightness(0.62) saturate(2.8);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 236, 242, 0.1),
+    inset 0 1px 1px rgba(255, 246, 250, 0.4),
+    inset 0 -1px 1px rgba(255, 226, 220, 0.28),
+    inset 0 10px 14px -12px rgba(255, 240, 250, 0.3),
+    inset 14px 0 16px -14px rgba(255, 236, 242, 0.3),
+    inset -14px 0 16px -14px rgba(255, 236, 242, 0.4),
+    0 16px 34px -18px rgba(8, 4, 20, 0.75);
+  opacity: 0;
+  visibility: hidden;
   transition:
-    background-color 0.4s var(--ease-out),
-    padding 0.4s var(--ease-out),
-    box-shadow 0.4s var(--ease-out);
+    opacity 0.4s var(--ease-out),
+    visibility 0.4s;
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .bar::before {
+    background: rgba(38, 30, 62, 0.94);
+  }
 }
 
 .bar.is-solid {
   z-index: 22; /* above the petals again */
-  background: #1f1a33;
-  padding-top: 12px;
-  padding-bottom: 12px;
-  box-shadow: 0 1px 0 rgba(255, 236, 242, 0.09);
+  padding-top: 19px;
+  padding-bottom: 9px;
+}
+
+.bar.is-solid::before {
+  opacity: 1;
+  visibility: visible;
 }
 
 .logo {
@@ -133,7 +165,7 @@ img {
 }
 
 .is-solid .bar__logo {
-  transform: scale(0.75);
+  transform: scale(0.7);
 }
 
 .bar__nav {
@@ -260,7 +292,6 @@ img {
   left: auto;
   right: calc(var(--after) * -1);
   width: var(--width);
-  color: var(--plum-ink);
   animation: suggest-in 0.22s var(--ease-out);
 }
 
@@ -470,7 +501,7 @@ img {
 
 /* ---------- The sky ---------- */
 
-/* The landscape stays put behind the whole page: clear at first, and as glass from the moments on. */
+/* The landscape stays put behind the whole page. */
 .scenery {
   position: fixed;
   z-index: -1;
@@ -509,7 +540,7 @@ img {
 }
 
 .sky__evening,
-.scenery__glass {
+.scenery__dusk {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -519,7 +550,7 @@ img {
 }
 
 .sky__evening {
-  mask-image: linear-gradient(#000 76%, transparent); /* into the glass behind it */
+  mask-image: linear-gradient(#000 60%, transparent); /* into the later evening behind it */
 }
 
 .sky__live {
@@ -536,7 +567,7 @@ img {
   transition: opacity 0.9s var(--ease-out);
 }
 
-.is-live :is(.sky__still, .scenery__glass) {
+.is-live .sky__still {
   visibility: hidden;
   transition: visibility 0s 1s;
 }
@@ -900,6 +931,90 @@ img {
   display: none;
 }
 
+/* ---------- Glass ---------- */
+
+/* The box the glass is drawn in. Its canvas follows the screen down the page (see src/scene/Glass.ts). */
+.page {
+  position: relative;
+}
+
+.panes {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  overflow: clip;
+  pointer-events: none;
+}
+
+.panes canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.has-lens .panes canvas {
+  opacity: 1;
+}
+
+/*
+  A piece of glass. What shows through it, bent at the edges, is drawn behind
+  it. Until that is ready, and where it can't be, the browser blurs what is there.
+*/
+.glass {
+  --edge: 28; /* how wide its rounded edge is, in pixels */
+  --depth: 90; /* how far the view is bent at the rim */
+  position: relative;
+  border-radius: 28px;
+  background: rgba(38, 30, 62, 0.5);
+  -webkit-backdrop-filter: blur(9px) saturate(1.3);
+  backdrop-filter: blur(9px) saturate(1.3);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 236, 242, 0.16),
+    inset 0 1px 0 rgba(255, 246, 250, 0.3),
+    0 26px 46px -28px rgba(8, 4, 20, 0.85);
+}
+
+.glass:not(.btn) {
+  transition:
+    background-color 0.5s,
+    -webkit-backdrop-filter 0.5s,
+    backdrop-filter 0.5s;
+}
+
+.has-lens .glass {
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow:
+    0 26px 46px -26px rgba(8, 4, 20, 0.85),
+    0 3px 12px -5px rgba(8, 4, 20, 0.4);
+}
+
+.btn.glass,
+.asked .glass {
+  --edge: 18;
+  --depth: 48;
+  border-color: transparent;
+}
+
+.btn--line.glass:hover {
+  background: var(--cream);
+}
+
+/* For anyone who has asked their device for less see-through. */
+@media (prefers-reduced-transparency: reduce) {
+  .glass,
+  .bar::before {
+    background: var(--card);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
 /* ---------- Evening ---------- */
 
 .evening {
@@ -908,35 +1023,9 @@ img {
   padding: clamp(96px, 12vw, 160px) clamp(20px, 6vw, 104px) clamp(110px, 14vw, 180px);
 }
 
-/* The face of the glass. The colours in it are the scene, which melts behind it (see src/scene). */
-.evening::before,
-.footer {
-  background: url('../assets/grain.png') 0 0 / 180px;
-}
-
-.evening::before {
-  content: '';
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  mask-image: linear-gradient(transparent, #000 220px);
-  pointer-events: none;
-}
-
 .evening,
 .footer {
   --muted: var(--on-glass);
-}
-
-/* For anyone who has asked their device for less see-through. */
-@media (prefers-reduced-transparency: reduce) {
-  .evening {
-    background: linear-gradient(transparent, var(--eve-low) 220px);
-  }
-
-  .footer {
-    background-color: var(--eve-low);
-  }
 }
 
 .evening > section {
@@ -973,15 +1062,77 @@ img {
   color: var(--muted);
 }
 
+/* Words right on the landscape have a soft patch of dusk behind them, so that bright clouds can pass there. */
+.section-head,
+.matches__change .btn--text,
+.search__label,
+.starters__label,
+.neighbours__missed {
+  position: relative;
+}
+
+.section-note,
+.matches__change .btn--text,
+.search__label,
+.starters__label,
+.neighbours__missed {
+  text-shadow:
+    0 0 3px rgba(27, 21, 46, 0.5),
+    0 0 10px rgba(27, 21, 46, 0.7),
+    0 0 18px rgba(27, 21, 46, 0.8);
+}
+
+.section-head::before,
+.matches__change .btn--text::before,
+.search__label::before,
+.starters__label::before,
+.neighbours__missed::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -16px -20px; /* no wider than the margin of the page, or a phone would scroll sideways */
+  border-radius: 50px;
+  background: rgba(27, 21, 46, 0.38);
+  filter: blur(26px);
+}
+
+.section-head::before {
+  right: auto;
+  width: min(100% + 40px, 860px);
+}
+
+@media (min-width: 721px) {
+  .section-head::before {
+    background: linear-gradient(90deg, rgba(27, 21, 46, 0.38) 55%, transparent); /* only the headline reaches further, and it is large */
+  }
+}
+
+@media (min-width: 1010px) {
+  /* "Airing this season" is short enough to have its note beside it. */
+  .season .section-head:not(:has(.btn))::before {
+    width: calc(100% + 40px);
+    background: rgba(27, 21, 46, 0.38);
+  }
+}
+
 /* ---------- Moments player ---------- */
+
+.player {
+  --edge: 44;
+  --depth: 130;
+  --pad: clamp(10px, 2.2vw, 28px);
+  --round: clamp(18px, 2vw, 24px);
+  margin-inline: calc(-1 * var(--pad)); /* the picture stays in line with the title */
+  padding: var(--pad);
+  border-radius: calc(var(--round) + var(--pad));
+}
 
 .player__frame {
   position: relative;
   aspect-ratio: 16 / 8.8;
   overflow: hidden;
-  border-radius: 28px;
+  border-radius: var(--round);
   background: #3f3561;
-  box-shadow: 0 50px 90px -50px rgba(8, 4, 20, 0.9);
 }
 
 .player__art {
@@ -1135,12 +1286,11 @@ img {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 14px 32px;
-  margin-top: 22px;
+  padding: 20px 14px 12px;
 }
 
 .player__context {
   max-width: 52ch;
-  color: var(--muted);
 }
 
 .player__links {
@@ -1305,20 +1455,21 @@ img {
 }
 
 .marks--compact {
-  gap: 0 4px;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: 0;
 }
 
 .marks--compact .btn {
   min-height: 44px;
-  padding: 0 9px;
-  font-size: 0.92rem;
+  padding: 0 5px;
+  font-size: 0.89rem;
 }
 
 .marks--compact .btn:first-child {
-  gap: 7px;
-  min-width: 98px;
-  margin-right: 4px;
-  padding: 0 14px 0 12px;
+  gap: 6px;
+  min-width: 92px;
+  padding: 0 12px 0 10px;
 }
 
 .marks--compact .btn svg {
@@ -1328,22 +1479,36 @@ img {
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(252px, 1fr));
-  gap: clamp(36px, 4vw, 56px) clamp(18px, 2.4vw, 30px);
+  grid-template-columns: repeat(auto-fill, minmax(min(268px, 100%), 1fr));
+  gap: clamp(16px, 1.8vw, 22px);
 }
 
-.card {
+.card,
+.neighbour {
+  --pad: 14px;
+  --round: 15px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
   min-width: 0;
+  padding: var(--pad);
+  border-radius: calc(var(--round) + var(--pad));
 }
 
-.card__body {
+.card .poster,
+.neighbour .poster,
+.seed .poster {
+  border-radius: var(--round);
+  box-shadow: none;
+}
+
+.card__body,
+.neighbour__body {
   display: flex;
   flex-direction: column;
   gap: 8px;
   min-width: 0;
+  padding-inline: 6px;
 }
 
 .card .marks,
@@ -1366,7 +1531,7 @@ img {
 }
 
 .card--waiting .poster {
-  box-shadow: none;
+  background: rgba(255, 236, 242, 0.12);
   animation: waiting 1.8s ease-in-out infinite;
 }
 
@@ -1374,8 +1539,9 @@ img {
   display: block;
   width: 70%;
   height: 14px;
+  margin-inline: 6px;
   border-radius: 7px;
-  background: #3a3055;
+  background: rgba(255, 236, 242, 0.16);
 }
 
 .card__line--short {
@@ -1402,8 +1568,7 @@ img {
 }
 
 .asked li {
-  padding: 5px 14px;
-  border: 1px solid rgba(255, 194, 209, 0.34);
+  padding: 7px 16px;
   border-radius: 999px;
   font-size: 0.94rem;
 }
@@ -1436,17 +1601,12 @@ img {
   display: grid;
   grid-template-columns: 92px 1fr;
   gap: 4px 18px;
-  padding: 14px;
-  border: 1px solid var(--card-line);
-  border-radius: 22px;
-  background: var(--card);
+  --round: 14px;
 }
 
 .also .card .poster {
   grid-row: span 2;
   align-self: start;
-  border-radius: 12px;
-  box-shadow: none;
 }
 
 .also .card__body {
@@ -1461,6 +1621,10 @@ img {
   margin-top: clamp(48px, 6vw, 76px);
 }
 
+.matches .meter__num {
+  color: var(--gold-on-glass);
+}
+
 .match {
   display: grid;
   grid-template-columns: minmax(170px, 0.92fr) 1.2fr;
@@ -1468,9 +1632,7 @@ img {
   align-items: start;
   align-content: center;
   padding: clamp(18px, 2.4vw, 28px);
-  border: 1px solid var(--card-line);
-  border-radius: 28px;
-  background: var(--card);
+  border-radius: 40px;
 }
 
 .match__body {
@@ -1499,7 +1661,7 @@ img {
   font-style: italic;
   font-size: 1.42rem;
   line-height: 1.3;
-  color: var(--pink);
+  color: var(--pink-on-glass);
 }
 
 .marks--full {
@@ -1526,6 +1688,7 @@ img {
 
 .search__label {
   display: block;
+  width: fit-content;
   margin-bottom: 10px;
   font-weight: 700;
 }
@@ -1535,21 +1698,20 @@ img {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 8px 8px 8px 22px;
-  border-radius: 34px;
-  background: #fff8f4;
-  color: var(--plum-ink);
+  z-index: 2; /* its suggestions open over the glass below it */
+  padding: 9px 9px 9px 24px;
+  border-radius: 36px;
 }
 
 .search__row:focus-within {
-  box-shadow: 0 0 0 3px var(--pink);
+  outline: 2px solid var(--pink);
+  outline-offset: 2px;
 }
 
 .search__row > svg {
   width: 22px;
   height: 22px;
   flex: none;
-  color: #75638a;
 }
 
 .search input {
@@ -1559,13 +1721,13 @@ img {
   border: 0;
   outline: none;
   background: none;
-  color: var(--plum-ink);
+  color: inherit;
   font: inherit;
   font-size: 1.05rem;
 }
 
 .search input::placeholder {
-  color: #75638a;
+  color: var(--muted);
   opacity: 1;
 }
 
@@ -1578,6 +1740,7 @@ img {
   padding: 8px;
   border-radius: 24px;
   background: #fff8f4;
+  color: var(--plum-ink);
   box-shadow: 0 34px 60px -24px rgba(8, 4, 20, 0.9);
 }
 
@@ -1613,11 +1776,15 @@ img {
 .neighbours__missed {
   max-width: 60ch;
   margin-top: 18px;
-  color: var(--pink);
+  color: var(--pink-on-glass);
 }
 
 .starters {
   margin-top: clamp(36px, 4.4vw, 56px);
+}
+
+.starters__label {
+  width: fit-content;
 }
 
 .starters ul {
@@ -1630,11 +1797,12 @@ img {
 .starter {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 11px;
   width: 100%;
-  padding: 0;
+  height: 100%;
+  padding: 10px 10px 15px;
   border: 0;
-  background: none;
+  border-radius: 26px;
   color: var(--cream);
   font-family: var(--display);
   font-size: 1.35rem;
@@ -1648,13 +1816,8 @@ img {
   height: auto;
   aspect-ratio: 225 / 327;
   object-fit: cover;
-  border-radius: 14px;
+  border-radius: 16px;
   background: #3a3055;
-  transition: transform 0.5s var(--ease-out);
-}
-
-.starter:hover img {
-  transform: translateY(-6px);
 }
 
 .neighbours__sample {
@@ -1667,9 +1830,15 @@ img {
 }
 
 .seed {
+  --round: 16px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
+  padding: 12px;
+}
+
+.seed__text {
+  padding: 0 6px 4px;
 }
 
 .seed__text p {
@@ -1686,27 +1855,13 @@ img {
 
 .neighbours__list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: clamp(36px, 4vw, 52px) clamp(16px, 2.4vw, 28px);
-}
-
-.neighbour {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  min-width: 0;
-}
-
-.neighbour__body {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  min-width: 0;
+  grid-template-columns: repeat(auto-fill, minmax(min(268px, 100%), 1fr));
+  gap: clamp(16px, 1.8vw, 22px);
 }
 
 .neighbour__shared-label {
   margin-top: 4px;
-  color: var(--pink);
+  color: var(--pink-on-glass);
   font-size: 0.9rem;
   font-weight: 700;
 }
@@ -2089,8 +2244,15 @@ img {
 /* ---------- Footer ---------- */
 
 .footer {
-  padding: 56px max(clamp(20px, 6vw, 104px), calc((100% - 1180px) / 2)) 64px; /* in line with the sections above */
-  border-top: 1px solid rgba(255, 236, 242, 0.08);
+  --edge: 40;
+  --depth: 120;
+  --side: clamp(12px, 2.2vw, 28px); /* the glass reaches this far past the sections, so its words are in line with them */
+  z-index: 1;
+  width: min(1180px, 100% - 2 * clamp(20px, 6vw, 104px));
+  box-sizing: content-box;
+  margin: 0 auto 28px;
+  padding: 44px var(--side) 48px;
+  border-radius: 40px;
   color: var(--muted);
   font-size: 0.92rem;
 }
@@ -2147,7 +2309,7 @@ img {
 
   /* Already small here, so it hardly shrinks with the bar. */
   .is-solid .bar__logo {
-    transform: scale(0.95);
+    transform: scale(0.86);
   }
 }
 
@@ -2160,8 +2322,12 @@ img {
   }
 
   .bar.is-solid {
-    padding-top: 6px;
-    padding-bottom: 6px;
+    padding-top: 12px;
+    padding-bottom: 5px;
+  }
+
+  .bar::before {
+    inset: 7px 8px 0;
   }
 
   .bar__logo {
@@ -2170,7 +2336,7 @@ img {
   }
 
   .is-solid .bar__logo {
-    transform: scale(0.88);
+    transform: scale(0.84);
   }
 
   .bar__nav {
@@ -2334,7 +2500,6 @@ img {
 
   .player__frame {
     aspect-ratio: 4 / 5.8;
-    border-radius: 22px;
   }
 
   .player__quote {
@@ -2359,7 +2524,7 @@ img {
     grid-template-columns: 122px 1fr;
     grid-template-rows: auto auto auto 1fr;
     gap: 14px 18px;
-    border-radius: 24px;
+    border-radius: 30px;
   }
 
   .match__body {
@@ -2388,33 +2553,32 @@ img {
 
   /* Posters sit beside the words, so more shows fit on a screen. */
   .cards,
-  .neighbours__list {
+  .neighbours__list,
+  .also {
     grid-template-columns: 1fr;
-    gap: 34px;
+    gap: 16px;
   }
 
   .card,
   .also .card,
   .neighbour {
+    --round: 14px;
     display: grid;
-    grid-template-columns: 116px 1fr;
-    gap: 12px 18px;
+    grid-template-columns: 108px 1fr;
+    gap: 10px 16px;
   }
 
-  .also {
-    gap: 34px;
-    margin-top: 20px;
+  .card__body,
+  .neighbour__body {
+    padding-inline: 0 2px;
   }
 
-  .also .card {
-    padding: 0;
-    border: 0;
-    border-radius: 0;
-    background: none;
+  .matches__top {
+    gap: 16px;
   }
 
   .matches .cards {
-    margin-top: 34px;
+    margin-top: 16px;
   }
 
   .card .poster,
@@ -2422,8 +2586,6 @@ img {
   .neighbour .poster {
     grid-row: auto;
     align-self: start;
-    border-radius: 12px;
-    box-shadow: none;
   }
 
   /* The buttons get the full width, one even row. */
@@ -2431,8 +2593,8 @@ img {
   .neighbour .marks {
     grid-column: 1 / -1;
     display: grid;
-    grid-template-columns: 116px 1fr 1fr;
-    gap: 0 18px;
+    grid-template-columns: 108px 1fr 1fr;
+    gap: 0 16px;
     margin-top: 0;
   }
 

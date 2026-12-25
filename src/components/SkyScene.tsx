@@ -1,25 +1,27 @@
-import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode, type RefObject } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import { Petals } from './Petals'
-import glass from '../assets/glass.webp'
+import { Glass } from '../scene/Glass'
+import { stillFor, TIMES, type Box, type Shot } from '../scene/Landscape'
 import painting from '../scene/painting.json'
-import { Scene, stillFor, type Box } from '../scene/Scene'
+import { Scene } from '../scene/Scene'
 import { lightAt, viewAt } from '../scene/view'
-import { isLocked, prefersStill } from '../lib/scroll'
+import { isLocked, prefersSolid, prefersStill } from '../lib/scroll'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
 /*
   The hero. Scrolling tilts the camera down out of a blue sky and walks it into
   a flower meadow while noon turns to golden hour and then to dusk. The scene
-  then stays behind the rest of the page, melting into glass.
+  then stays behind the rest of the page, looking up into the first stars, and
+  the pieces of glass that lie over it bend it at their edges.
 
   A finished picture of the first view is there at once. The moving scene fades
   in over it when its layers have loaded. Without WebGL the finished pictures
   cross-fade instead, and with reduced motion there is one still of the evening.
-  Until the scene runs, a small picture of the glass stands in for the real one.
+  In both cases, and until the glass is ready, the browser's own blur is the glass.
 */
 
 /** Everything has settled at this point of the scroll, and holds while the page moves on. */
@@ -28,11 +30,13 @@ const SETTLE = 0.915
 type Props = {
   opening: ReactNode
   closing: ReactNode
+  /** Where the glass is drawn: a canvas in a box as large as the page. */
+  panes: RefObject<HTMLCanvasElement | null>
   /** Told the time of day while it changes: 0 is noon, 1 golden hour, 2 dusk. */
   onLight: (light: number) => void
 }
 
-export function SkyScene({ opening, closing, onLight }: Props) {
+export function SkyScene({ opening, closing, panes, onLight }: Props) {
   const root = useRef<HTMLDivElement>(null)
   const canvas = useRef<HTMLCanvasElement>(null)
   const front = useRef<HTMLCanvasElement>(null)
@@ -40,6 +44,7 @@ export function SkyScene({ opening, closing, onLight }: Props) {
   const progress = useRef(0)
   const placeStills = useRef<() => void>(() => {})
   const [flat, setFlat] = useState(false)
+  const [late, setLate] = useState(false) // the page was opened further down, before the scene could run
 
   // Lines the finished pictures up with what the camera sees.
   useLayoutEffect(() => {
@@ -51,16 +56,17 @@ export function SkyScene({ opening, closing, onLight }: Props) {
       const v = viewAt(progress.current, w, stage.clientHeight)
       const light = lightAt(progress.current)
       const s = w / v.w
-      el.querySelectorAll<HTMLElement>('.sky__still').forEach((img, i) => {
+      el.querySelectorAll<HTMLElement>('.sky__still').forEach((img) => {
         img.style.transform = `translate(${-v.x * s}px, ${(painting.top - v.y) * s}px) scale(${s})`
-        img.style.opacity = String(Math.min(1, Math.max(0, light + 1 - i)))
+        img.style.opacity = String(Math.min(1, Math.max(0, light + 1 - Number(img.dataset.time))))
       })
+      if (light > 1) setLate(true)
     }
     placeStills.current()
     const again = () => placeStills.current()
     window.addEventListener('resize', again)
     return () => window.removeEventListener('resize', again)
-  }, [flat])
+  }, [flat, late])
 
   useEffect(() => {
     if (prefersStill()) return
@@ -72,22 +78,47 @@ export function SkyScene({ opening, closing, onLight }: Props) {
     const page = document.documentElement
     let stopped = false
     let resizing = 0
+    let glazing = 0
     let s: Scene | null = null
+    let glass: Glass | null = null
+    let shot: Shot | null = null
 
+    const dull = () => {
+      page.classList.remove('has-lens')
+      glass?.dispose()
+      glass = null
+    }
     const giveUp = () => {
       page.classList.remove('is-live')
+      dull() // it has nothing left to follow
       setFlat(true)
     }
     const show = async () => {
-      page.classList.remove('is-live')
+      page.classList.remove('is-live', 'has-lens')
       placeStills.current()
       if ((await s!.load()) && !stopped) page.classList.add('is-live')
     }
+    // The glass comes a little later. It is a second painter with pictures of its own, and nobody needs it at the top of the page.
+    const glaze = async () => {
+      if (prefersSolid()) return
+      try {
+        glass ??= new Glass(panes.current!, stage, dull)
+        await glass.load()
+      } catch (err) {
+        console.warn('The glass could not be drawn, so the browser blurs what is behind it instead.', err)
+        if (!stopped) dull()
+      }
+    }
+    const drawGlass = (shot: Shot) => {
+      if (glass) page.classList.toggle('has-lens', glass.draw(shot, s!.density))
+    }
     const draw = (time: number, delta: number) => {
       const { top } = evening.getBoundingClientRect()
-      const left = page.scrollHeight - window.scrollY - window.innerHeight
-      s!.setPane(top, top < 0 ? top / (top - left) : 0)
-      s!.frame(time, delta)
+      const { scrollY, innerHeight } = window
+      const left = page.scrollHeight - scrollY - innerHeight
+      s!.setPage(Math.min(1, Math.max(0, 1 - top / innerHeight)), top < 0 ? top / (top - left) : 0, scrollY)
+      const next = s!.frame(time, delta)
+      if (next) drawGlass((shot = next))
     }
     // Rests while a panel is open.
     const tick = (time: number, delta: number) => {
@@ -109,10 +140,15 @@ export function SkyScene({ opening, closing, onLight }: Props) {
       window.clearTimeout(resizing)
       resizing = window.setTimeout(() => {
         s!.resize()
+        glass?.refit()
         placeWords()
         draw(gsap.ticker.time, 0) // at once, even behind a panel: a new size leaves the canvas empty
-        if (s!.outgrown) show().catch(giveUp)
+        if (s!.outgrown) show().then(glaze).catch(giveUp)
       }, 120)
+    })
+    // Marking a show in a panel can move the cards behind it, and their glass goes with them.
+    const moved = new ResizeObserver(() => {
+      if (shot && isLocked()) drawGlass(shot)
     })
     const look = (e: PointerEvent) => s?.lookAt((e.clientX / window.innerWidth) * 2 - 1, (e.clientY / window.innerHeight) * 2 - 1)
 
@@ -128,6 +164,8 @@ export function SkyScene({ opening, closing, onLight }: Props) {
         if (stopped) return
         gsap.ticker.add(tick)
         ro.observe(stage)
+        moved.observe(evening)
+        glazing = window.setTimeout(glaze, 600)
         if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) window.addEventListener('pointermove', look)
       } catch (err) {
         console.warn('The moving scene could not start, so the still pictures stay.', err)
@@ -139,14 +177,17 @@ export function SkyScene({ opening, closing, onLight }: Props) {
       stopped = true
       window.clearTimeout(starting)
       window.clearTimeout(resizing)
+      window.clearTimeout(glazing)
       gsap.ticker.remove(tick)
       ro.disconnect()
+      moved.disconnect()
       window.removeEventListener('pointermove', look)
       page.classList.remove('is-live')
+      dull()
       s?.dispose()
       s = scene.current = null
     }
-  }, [])
+  }, [panes])
 
   useGSAP(
     () => {
@@ -200,12 +241,6 @@ export function SkyScene({ opening, closing, onLight }: Props) {
           // Nothing moves in the last stretch: the finished scene holds while the page moves on.
           .set({}, {}, 1)
 
-        gsap.from('.scenery__glass', {
-          opacity: 0,
-          ease: 'none',
-          scrollTrigger: { trigger: document.querySelector('.evening'), start: 'top bottom', end: 'top 60%', scrub: true },
-        })
-
         // The title rises into place once, on load.
         gsap.from('.sky__title .line > span', { yPercent: 110, duration: 1.2, ease: 'expo.out', stagger: 0.1, delay: 0.2 })
         gsap.from('.sky__lede, .sky__actions, .sky__kana', {
@@ -228,14 +263,16 @@ export function SkyScene({ opening, closing, onLight }: Props) {
   return (
     <div className="scene" ref={root}>
       <div className="scenery" aria-hidden="true">
-        {!still && <img className="sky__still" src={stillFor('noon')} alt="" fetchPriority="high" />}
-        {flat && (
-          <>
-            <img className="sky__still" src={stillFor('golden')} alt="" />
-            <img className="sky__still" src={stillFor('dusk')} alt="" />
-          </>
+        {still ? (
+          <img className="scenery__dusk" src={stillFor('dusk')} alt="" />
+        ) : (
+          TIMES.map(
+            (time, i) =>
+              (i === 0 || flat || (late && time === 'dusk')) && (
+                <img className="sky__still" key={time} data-time={i} src={stillFor(time)} alt="" fetchPriority={i ? 'auto' : 'high'} />
+              ),
+          )
         )}
-        <img className="scenery__glass" src={glass} alt="" />
         {!still && <canvas className="sky__live" ref={canvas} />}
       </div>
       <section className="sky" aria-label="Find your next anime">

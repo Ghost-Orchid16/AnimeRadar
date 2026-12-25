@@ -3,6 +3,9 @@ import type Lenis from 'lenis'
 /** Reduced motion: no smooth scrolling, no moving scene, no entrances. */
 export const prefersStill = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
+/** Reduced transparency: nothing to look through. */
+export const prefersSolid = () => window.matchMedia('(prefers-reduced-transparency: reduce)').matches
+
 let lenis: Lenis | null = null
 export const setLenis = (l: Lenis | null) => (lenis = l)
 

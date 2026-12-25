@@ -16,7 +16,7 @@ const MORE = 12
 
 function MatchCard({ match: { show, percent, why }, side }: { match: Match; side?: boolean }) {
   return (
-    <li className={`card${side ? ' card--side' : ''}`}>
+    <li className={`card glass${side ? ' card--side' : ''}`}>
       <Poster show={show} className="poster--card" />
       <div className="card__body">
         <h3 className="card__title">
@@ -80,7 +80,9 @@ export function Matches({ answers, matches, onChange, onRestart }: Props) {
           {asked.length > 0 && (
             <ul className="asked" aria-label="What you asked for">
               {asked.map((a) => (
-                <li key={a}>{a}</li>
+                <li className="glass" key={a}>
+                  {a}
+                </li>
               ))}
             </ul>
           )}
@@ -88,7 +90,7 @@ export function Matches({ answers, matches, onChange, onRestart }: Props) {
           {loose && <p className="section-note">Nothing in the catalogue fits all of that. These come closest.</p>}
         </div>
         <div className="matches__change">
-          <button className="btn btn--line" type="button" onClick={onChange}>
+          <button className="btn btn--line glass" type="button" onClick={onChange}>
             Change my answers
           </button>
           <button className="btn btn--text" type="button" onClick={onRestart}>
@@ -100,7 +102,7 @@ export function Matches({ answers, matches, onChange, onRestart }: Props) {
       {best ? (
         <>
           <div className="matches__top">
-            <article className="match" key={best.show.id}>
+            <article className="match glass" key={best.show.id}>
               <Poster show={best.show} className="poster--big" />
               <div className="match__body">
                 <h3 className="match__title">
@@ -130,7 +132,7 @@ export function Matches({ answers, matches, onChange, onRestart }: Props) {
             </ul>
           )}
           {open.length > shown && (
-            <button className="btn btn--line matches__more" type="button" onClick={() => setShown((n) => n + MORE)}>
+            <button className="btn btn--line matches__more glass" type="button" onClick={() => setShown((n) => n + MORE)}>
               Show more
             </button>
           )}
