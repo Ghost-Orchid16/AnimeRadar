@@ -29,6 +29,7 @@ export default function App() {
   useSmoothScroll()
   const page = useRef<HTMLDivElement>(null)
   const logo = useRef<SVGSVGElement>(null)
+  const panes = useRef<HTMLCanvasElement>(null)
   const [step, setStep] = useState(0)
   const [answers, setAnswers] = useState<Answers>(NO_ANSWERS)
   const [result, setResult] = useState<Result | null>(null)
@@ -58,7 +59,7 @@ export default function App() {
 
   useGSAP(
     () => {
-      // The bar turns solid the moment the scene starts to leave, so nothing slides under it.
+      // The bar gets its glass the moment the page starts to slide along under it.
       const bar = page.current!.querySelector('.bar')!
       ScrollTrigger.create({
         trigger: '.evening',
@@ -91,7 +92,11 @@ export default function App() {
   )
 
   return (
-    <div ref={page}>
+    <div className="page" ref={page}>
+      <div className="panes" aria-hidden="true">
+        <canvas ref={panes} />
+      </div>
+
       <header className="bar">
         <a className="bar__logo" href="#top">
           <Logo ref={logo} light={prefersStill() ? 1 : 0} />
@@ -112,6 +117,7 @@ export default function App() {
 
       <main id="top">
         <SkyScene
+          panes={panes}
           onLight={(light) => paintLogo(logo.current!, light)}
           opening={
             <>
@@ -166,7 +172,7 @@ export default function App() {
         </div>
       </main>
 
-      <footer className="footer">
+      <footer className="footer glass">
         <div className="footer__logo">
           <Logo light={2} />
         </div>

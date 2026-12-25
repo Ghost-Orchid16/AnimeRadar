@@ -76,14 +76,14 @@ export function Season() {
       <ul className="cards" aria-busy={state.status === 'waiting'}>
         {state.status === 'waiting'
           ? Array.from({ length: 8 }, (_, i) => (
-              <li className="card card--waiting" key={i} aria-hidden="true">
+              <li className="card card--waiting glass" key={i} aria-hidden="true">
                 <span className="poster poster--card" />
                 <span className="card__line" />
                 <span className="card__line card__line--short" />
               </li>
             ))
           : state.shows.map((s) => (
-              <li className="card" key={s.id}>
+              <li className="card glass" key={s.id}>
                 <Poster show={showById(s.id) ?? s} className="poster--card" />
                 <div className="card__body">
                   <h3 className="card__title">

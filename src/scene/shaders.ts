@@ -3,7 +3,7 @@
   All the light was worked out beforehand, so this only looks pictures up,
   nudges them with the wind and stacks them. It works from front to back and
   stops as soon as a pixel is covered, so nothing hidden is ever looked up.
-  Further down the page a small copy of the result is melted into frosted glass.
+  Further down the page, pieces of glass bend a small copy of the result.
 */
 
 const HASH = /* glsl */ `float hash(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }`
@@ -31,6 +31,7 @@ uniform vec3 uDrift;        // how far the bank, the clouds and the mist have co
 uniform vec4 uWords;        // where the words are: their middle and half their size, in pixels
 uniform vec2 uThin;         // how much thinner clouds get behind them, and how far around them that starts
 uniform vec3 uIce;          // colour of the streaks
+uniform vec2 uBar;          // the rows of the painting over which they come in, below the bar
 uniform vec4 uSun;          // x, y, radius, power
 uniform vec3 uSunColour;
 uniform float uRays;
@@ -114,7 +115,7 @@ void main() {
     if (q.y > uBox[2].y) sum += (1. - sum.a) * full * both(uCloudA, uCloudB, at(q + vec2(uDrift.y, 0.), uBox[2]), uLod[2]);
     if (q.y > uBox[1].y) sum += (1. - sum.a) * full * both(uBankA, uBankB, at(q + vec2(uDrift.x, 0.), uBox[1]), uLod[1]);
     float ice = textureLod(uStreaks, at(q + vec2(uDrift.x, 0.), uBox[0]), uLod[0]).r * .5;
-    ice *= smoothstep(.04, .2, px.y / uCanvas.y); // not behind the bar, or the links in it get hard to read
+    ice *= smoothstep(uBar.x, uBar.y, p.y); // not behind the bar, or the links in it get hard to read
     sum += (1. - sum.a) * full * ice * vec4(uIce, 1.);
 
     // The sky, the light around the sun, and the first stars.
@@ -231,60 +232,87 @@ void main() {
   outColour = vec4(vec3(1., .82, .45) * g * vGlow * uFade, 0.);
 }`
 
-/* The glass: a small copy of the scene, blurred, toned towards the colours of the evening and shaded. */
-export const GLASS_FRAG = /* glsl */ `#version 300 es
-precision highp float;
-uniform sampler2D uScene;
-uniform vec2 uCanvas;       // the size it is drawn at
-uniform vec3 uMelt;         // where it begins, over how much it comes in (both in pixels), and how blurred it gets (mip level)
-uniform float uContent;     // how much of the width the page's own content takes
-out vec4 outColour;
-
-const vec3 SHADE = vec3(.13, .11, .21);
-const float DENSITY = .76;  // how much of that shade covers the scene behind the words
-const float BESIDE = .68;   // and next to them, as a share of it
-const vec3 INKS[4] = vec3[4](vec3(.15, .14, .25), vec3(.27, .26, .39), vec3(.62, .36, .44), vec3(.92, .66, .64)); // from dark to light
-
-${HASH}
-
-/** A smooth lookup in one of the smaller copies: sixteen texels in four reads. */
-vec3 soft(vec2 uv, float lod) {
-  vec2 size = vec2(textureSize(uScene, int(lod)));
-  vec2 p = uv * size - .5, f = fract(p);
-  p -= f;
-  vec2 f2 = f * f, f3 = f2 * f;
-  vec2 w0 = (1. - f) * (1. - f) * (1. - f) / 6., w1 = (4. - 6. * f2 + 3. * f3) / 6., w3 = f3 / 6., w2 = 1. - w0 - w1 - w3;
-  vec2 g0 = w0 + w1, g1 = w2 + w3;
-  vec2 a = (p + w1 / g0 - .5) / size, b = (p + w3 / g1 + 1.5) / size;
-  return (textureLod(uScene, a, lod).rgb * g0.x + textureLod(uScene, vec2(b.x, a.y), lod).rgb * g1.x) * g0.y
-       + (textureLod(uScene, vec2(a.x, b.y), lod).rgb * g0.x + textureLod(uScene, b, lod).rgb * g1.x) * g1.y;
-}
+/*
+  A piece of glass: a flat pane with a wide, rounded edge. Through the middle
+  the landscape itself shows, and only bright things are toned down. Around the
+  edge the view is bent towards the middle, so much that it folds back on
+  itself, and blue is bent more than red, which gives the fold its fringes.
+*/
+export const GLASS_VERT = /* glsl */ `#version 300 es
+uniform vec2 uCanvas;       // CSS pixels, like everything here
+uniform vec4 uRect;         // the piece: its middle, and half its size
+out vec2 vP;                // from its middle
 
 void main() {
-  vec2 uv = gl_FragCoord.xy / uCanvas;
-  float deep = clamp((uCanvas.y - gl_FragCoord.y - uMelt.x) / uMelt.y, 0., 1.);
-  float lod = uMelt.z * (1. - (1. - deep) * (1. - deep)), low = floor(lod);
-  vec3 c = mix(soft(uv, low), soft(uv, low + 1.), lod - low);
-
-  // Whatever the time of day behind it, the glass keeps to the colours of dusk.
-  float grey = dot(c, vec3(.299, .587, .114)), t = clamp((grey - .13) / .39, 0., 1.) * 3.;
-  vec3 ink = mix(mix(INKS[0], INKS[1], smoothstep(0., 1., t)), mix(INKS[2], INKS[3], smoothstep(2., 3., t)), smoothstep(1., 2., t));
-  vec3 glass = mix(mix(vec3(grey), c, 1.2), ink, .8);
-
-  float side = abs(uv.x - .5) * 2.;
-  glass = mix(glass, SHADE, DENSITY * mix(1., BESIDE, smoothstep(uContent, uContent + .4, side)));
-  float alpha = smoothstep(0., .1, deep);
-  glass = mix(c, glass, smoothstep(0., 1., deep)) + (hash(gl_FragCoord.xy) - .5) / 255.; // against bands, as in the scene
-  outColour = vec4(glass * alpha, alpha);
+  vP = (vec2(gl_VertexID & 1, gl_VertexID >> 1) * 2. - 1.) * (uRect.zw + 1.);
+  gl_Position = vec4((uRect.xy + vP) / uCanvas * vec2(2., -2.) + vec2(-1., 1.), 0., 1.);
 }`
 
-export const COPY_FRAG = /* glsl */ `#version 300 es
+export const GLASS_FRAG = /* glsl */ `#version 300 es
 precision highp float;
-uniform sampler2D uPicture;
-uniform vec2 uCanvas;
+in vec2 vP;
+uniform vec4 uRect;
+uniform vec4 uCut;          // corner radius, width of the rounded edge, depth of the glass, canvas pixels per CSS pixel
+uniform vec4 uHidden;       // what a picture on the piece covers: its middle, from the middle of the piece, and half its size
+uniform sampler2D uView;    // the view behind it, with its smaller copies
+uniform vec4 uMap;          // from the canvas to that picture: scale and offset
+uniform vec2 uSun;
+uniform vec3 uPointer;      // and how much of its light there is
 out vec4 outColour;
+
+const float CURVE = 1.6;    // how the bend grows towards the rim: 1 is evenly, more is later
+const float SPLIT = .55;    // how far apart the colours get, as a share of the bend
+const float KNEE = .24;     // what is lighter than this is toned down, so that the words stay easy to read
+const float TOP = .405;     // to this at the most
+const float VIVID = 1.14;   // the bent colours are a little stronger
+const vec3 WARM = vec3(1., .84, .76);
+const vec3 COOL = vec3(.80, .84, 1.);
+const vec3 SPECTRUM[5] = vec3[5](vec3(.49, .02, 0.), vec3(.42, .29, 0.), vec3(.09, .38, .09), vec3(0., .29, .42), vec3(0., .02, .49)); // red to blue, together white
+
 ${HASH}
+
+vec3 view(vec2 at, float lod) { return textureLod(uView, at * uMap.xy + uMap.zw, lod).rgb; }
+float lightOf(vec3 c) { return dot(c, vec3(.2126, .7152, .0722)); }
+float toned(float light) { return light < KNEE ? light : KNEE + (TOP - KNEE) * (1. - exp((KNEE - light) / (TOP - KNEE))); }
+
 void main() {
-  outColour = texture(uPicture, gl_FragCoord.xy / uCanvas);
-  outColour.rgb += (hash(gl_FragCoord.xy) - .5) / 255. * outColour.a;
+  // How far outside the piece this is, and which way is out.
+  vec2 q = abs(vP) - uRect.zw + uCut.x;
+  float d = length(max(q, 0.)) + min(max(q.x, q.y), 0.) - uCut.x;
+  float cover = clamp(.5 - d * uCut.w, 0., 1.);
+  vec2 behind = abs(vP - uHidden.xy) - uHidden.zw;
+  outColour = vec4(0.);
+  if (cover <= 0. || max(behind.x, behind.y) < 0.) return; // sooner done than with a discard
+  vec2 here = uRect.xy + vP;
+  float light = lightOf(view(here, 0.));
+  outColour = vec4(0., 0., 0., 1. - toned(light) / max(light, .001));
+
+  float x = 1. + d / uCut.y;
+  if (x > 0.) {
+    vec2 way = q.x > 0. && q.y > 0. ? normalize(q) : q.x > q.y ? vec2(1., 0.) : vec2(0., 1.);
+    way *= vec2(vP.x < 0. ? -1. : 1., vP.y < 0. ? -1. : 1.);
+
+    // Bent more and more towards the rim. Where that squeezes the view, a smaller copy of it keeps it from flickering.
+    vec2 shift = way * uCut.z * pow(x, CURVE);
+    float squeeze = uCut.z * CURVE * pow(x, CURVE - 1.) / uCut.y * uMap.x * float(textureSize(uView, 0).x);
+    float lod = log2(max(1., squeeze)) * .9;
+    vec3 c = vec3(0.);
+    for (int i = 0; i < 5; i++) c += SPECTRUM[i] * view(here - shift * (1. + (float(i) - 2.) * .2 * SPLIT), lod);
+    light = lightOf(c);
+    c = max(vec3(0.), mix(vec3(light), c, VIVID)) * mix(toned(light), light, x * x * .8) / max(light, .001); // no words are at the rim, so it keeps most of its light
+
+    // The rim catches the low sun, some of it on the far side too, the sky from above, and the pointer.
+    float line = smoothstep(-1.6, -.5, d), band = smoothstep(-12., -.8, d) * (1. - line);
+    vec2 to = uPointer.xy - here;
+    float face = dot(way, normalize(uSun - here));
+    float near = pow(max(0., face), 3.), far = pow(max(0., -face), 5.), up = max(0., -way.y);
+    float touch = uPointer.z * exp(-dot(to, to) / 52000.) * pow(max(0., dot(way, normalize(to + .001))), 2.);
+    c *= 1. - (.12 * band + .10 * line) * (1. - near);
+    c += WARM * (line * (.78 * near + .30 * far + .70 * touch) + band * (.30 * near + .05 * far + .16 * touch));
+    c += COOL * up * (line * .16 * up + band * .04);
+    c += (hash(gl_FragCoord.xy) - .5) / 255.;
+
+    outColour = mix(outColour, vec4(c, 1.), smoothstep(0., .25, x));
+  }
+  outColour *= cover;
 }`

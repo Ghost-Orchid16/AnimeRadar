@@ -72,7 +72,7 @@ export function MomentPlayer() {
         </p>
       </div>
 
-      <figure className={`player${hidden ? ' is-spoiler' : ''}`}>
+      <figure className={`player glass${hidden ? ' is-spoiler' : ''}`}>
         <div className="player__frame">
           <picture>
             <source media="(max-width: 720px)" srcSet={seaTall} />
