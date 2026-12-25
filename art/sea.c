@@ -114,7 +114,7 @@ static V heaven(V d, float jit, int disc) {
   if (disc) { float s = smooth(.50f, .44f, th); c = add(c, mul(v(58, 40, 19), s)); }
   float ci = cirrus(v(d.x, d.y, d.z)) * .8f; c = add(mul(c, 1 - ci), mul(v(.78f, .27f, .24f), ci));
   V s; float T = sheetMarch(d, jit, &s); c = add(mul(c, T), s);
-  T = march(bank, 1, &low, d, jit, &s); return add(mul(c, T), s);
+  T = march(bank, 1, &low, v(0, 0, 0), d, jit, &s); return add(mul(c, T), s);
 }
 
 // The water mostly mirrors directions the picture never shows, so the whole sky is kept at low resolution.

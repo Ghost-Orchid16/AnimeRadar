@@ -17,7 +17,7 @@ createRoot(document.getElementById('root')!).render(
       <span className="bar__logo">
         <Logo light={2} />
       </span>
-      <p className="trial">Trial page. Your website hasn’t changed.</p>
+      <p className="trial">Trial page. Not part of your website.</p>
     </header>
     <main className="evening">
       <ClipPlayer />

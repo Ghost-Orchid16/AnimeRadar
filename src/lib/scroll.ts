@@ -35,8 +35,8 @@ export function goTo(id: string) {
     // Mood Match sits at the end of the scene, once the light has settled.
     const sky = el.closest<HTMLElement>('.sky')!
     const top = sky.getBoundingClientRect().top + window.scrollY
-    const target = top + (sky.offsetHeight - window.innerHeight) * 0.92
-    if (Math.abs(target - window.scrollY) > 40) go(target, window.scrollY < target ? 2.4 : 1.2)
+    const target = top + (sky.offsetHeight - window.innerHeight) * 0.95
+    if (Math.abs(target - window.scrollY) > 40) go(target, window.scrollY < target ? 3.2 : 1.4)
     return
   }
   go(id === 'top' ? 0 : el.getBoundingClientRect().top + window.scrollY - 96, 1.4)
