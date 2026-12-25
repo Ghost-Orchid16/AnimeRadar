@@ -6,7 +6,7 @@ Turns the path-traced layers into the pictures the site loads.
   python art/export.py RENDERS --sea      only the sunset sea, from sea.f32 (made by sea.c)
 
 RENDERS holds what land.py and clouds.c made: {far,mid,near}-{noon,golden,dusk}.exr,
-{near,mid}-sway.exr and clouds-{noon,golden,dusk}.f32.
+{near,mid}-sway.exr, {bank,clouds}-{noon,golden,dusk}.f32 and streaks.f32.
 """
 import json, os, sys
 import numpy as np
@@ -22,7 +22,7 @@ W, H, TOP = P['width'], P['bottom'], P['top']    # the frame, and how far the sk
 
 BOX = {l: P['layers'][l][1::2] for l in ('far', 'mid', 'near')}
 NARROW = P['narrow']                             # phones held upright only get what is right of here
-CLOUD_SCALE = .5
+CLOUD_SCALE = {'wide': .5, 'tall': .375}          # small screens get smaller clouds
 
 # linear gain, contrast round a middle grey, tint
 LOOK = {
@@ -84,7 +84,10 @@ def layers(src, tod):
     out = {}
     for l in ('far', 'mid', 'near'):
         out[l] = glow(look(load(f'{src}/{l}-{tod}.exr'), l, tod))
-    out['clouds'] = look(f32(f'{src}/clouds-{tod}.f32'), 'clouds', tod)
+    for l in ('bank', 'clouds'):
+        out[l] = look(f32(f'{src}/{l}-{tod}.f32'), 'clouds', tod)
+    ice = f32(f'{src}/streaks.f32')[..., :1]         # how much of it; the colour is all that changes through the day
+    out['streaks'] = np.concatenate([np.broadcast_to(LIGHT[tod]['ice'], ice.shape[:2] + (3,)), ice], -1)
     return out
 
 def sky(tod, w, y0, y1, scale):
@@ -109,6 +112,14 @@ def shrink(g, w, h):
     p[..., :3] = np.minimum(p[..., :3], p[..., 3:])
     return p
 
+def strip(g, l, scale):
+    """The ends of a cloud picture meet, so whatever looks sideways here has to look round the corner."""
+    x0, y0, x1, y1 = P['layers'][l]; w, h = int((x1 - x0) * scale), int((y1 - y0) * scale)
+    n = 96; m = n * g.shape[1] // w
+    p = shrink(np.concatenate([g[:, -m:], g, g[:, :m]], 1), w + 2 * n, h)
+    p[..., :3] /= np.maximum(p[..., 3:], 1e-3)
+    return bleed(p)[:, n:-n]
+
 def over(acc, p, y0):
     y1 = min(acc.shape[0], y0 + p.shape[0]); p = p[:y1 - y0]
     acc[y0:y1] = p[..., :3] + acc[y0:y1] * (1 - p[..., 3:])
@@ -116,8 +127,9 @@ def over(acc, p, y0):
 def picture(L, tod, scale):
     """The whole scene in one image, as the site would draw it at rest."""
     w = int(W * scale); acc = sky(tod, w, TOP, H, scale)
-    o = int(60 * scale)
-    over(acc, shrink(L['clouds'], int(2320 * scale), int(1750 * scale))[:, o:o + w], 0)
+    for l in ('streaks', 'bank', 'clouds'):
+        x0, y0, x1, y1 = P['layers'][l]; o = int(-x0 * scale)
+        over(acc, shrink(L[l], int((x1 - x0) * scale), int((y1 - y0) * scale))[:, o:o + w], int((y0 - TOP) * scale))
     for l in ('far', 'mid', 'near'):
         over(acc, shrink(L[l], w, int(H * scale)), int(-TOP * scale))
     yy = TOP + (np.arange(acc.shape[0]) + .5) / scale; xx = (np.arange(w) + .5) / scale
@@ -164,12 +176,12 @@ def main():
             q = {'far': 82, 'mid': 74, 'near': 70}[l]
             for name, x0 in (('wide', 0), ('tall', NARROW)):
                 total[name].setdefault(tod, {})[l] = save(g[:, x0:], f'{l}-{tod}-{name}', q)
-        c = shrink(L['clouds'], int(2320 * CLOUD_SCALE), int(1750 * CLOUD_SCALE))
-        c[..., :3] /= np.maximum(c[..., 3:], 1e-3)
-        c = bleed(c)
-        for name, x0 in (('wide', 0), ('tall', NARROW)):
-            total[name][tod]['clouds'] = save(c[:, int(x0 * CLOUD_SCALE):], f'clouds-{tod}-{name}', 80)
+        for name, scale in CLOUD_SCALE.items():
+            for l in ('bank', 'clouds'):
+                total[name][tod][l] = save(strip(L[l], l, scale), f'{l}-{tod}-{name}', 80)
         total.setdefault('still', {})[tod] = save(picture(L, tod, .5), f'still-{tod}', 62)
+    # One picture of the streaks does for the whole day, twice as strong as they are for finer steps.
+    total['streaks'] = save(np.repeat(strip(L['streaks'], 'streaks', .5)[..., 3:] * 2, 3, -1), 'streaks', 80)
     # How far the wind may move things: meadow in red, tree and hillside in green.
     maps = []
     for l in ('near', 'mid'):

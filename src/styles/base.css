@@ -1,6 +1,6 @@
 /* AnimeRadar: one afternoon in an anime landscape, from blue sky to rose dusk. */
 
-/* Only the six characters of the vertical title. */
+/* Only the seven characters of the vertical title. */
 @font-face {
   font-family: 'Shippori Mincho Kana';
   font-weight: 700;
@@ -16,6 +16,7 @@
   --card-line: rgba(255, 214, 228, 0.13);
   --cream: #fff5ef;
   --muted: #cdc1d6;
+  --on-glass: #ebe2ee;
   --pink: #ffc2d1;
   --gold: #ffd28a;
   --plum-ink: #2a1830;
@@ -125,7 +126,10 @@ img {
   margin-block: calc((38px - var(--width) * 0.3934) / 2);
   transform: translateY(calc((var(--width) - 127px) / 10)); /* a little air above it where it is large */
   transform-origin: left;
-  transition: transform 0.4s var(--ease-out);
+  transition:
+    transform 0.4s var(--ease-out),
+    opacity 0.2s,
+    visibility 0.2s;
 }
 
 .is-solid .bar__logo {
@@ -152,8 +156,137 @@ img {
   border-bottom-color: currentColor;
 }
 
-.bar__nav {
+/* The magnifier, and the field that slides out of it. */
+.find {
+  position: relative;
+  flex: none;
+  width: 44px;
+  height: 44px;
   margin-left: auto;
+  margin-right: -8px; /* the icon is smaller than its button, so this evens out the gaps */
+}
+
+.bar:has(.find.is-open) {
+  z-index: 22; /* above the petals, so none falls in front of what is being typed */
+}
+
+.find button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.find button svg {
+  width: 22px;
+  height: 22px;
+  transition: transform 0.2s var(--ease-out);
+}
+
+.find__open svg {
+  filter: drop-shadow(0 1px 6px rgba(10, 40, 90, 0.35));
+}
+
+.find button:hover svg {
+  transform: scale(1.12);
+}
+
+.find__field {
+  --shut: 1; /* 1: no bigger than the button, 0: all the way open */
+  --before: calc(var(--shut) * (var(--width) - var(--after) - 44px));
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: calc(var(--after) * -1);
+  display: flex;
+  align-items: center;
+  width: var(--width);
+  height: 44px;
+  border-radius: 22px;
+  background: #fff8f4;
+  color: var(--plum-ink);
+  opacity: 0;
+  visibility: hidden;
+  clip-path: inset(0 calc(var(--shut) * var(--after)) 0 var(--before) round 22px);
+  transform-origin: calc(100% - var(--after) - 22px) 50%;
+}
+
+.find__go {
+  transform: translateX(var(--before));
+}
+
+.find__field button:focus-visible {
+  outline-color: currentColor;
+  outline-offset: -6px; /* the field cuts off what lies outside it */
+}
+
+.find button.find__close svg {
+  width: 19px;
+  height: 19px;
+}
+
+.find input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 1rem;
+  opacity: 0;
+}
+
+.find__close {
+  opacity: 0;
+}
+
+.find input::placeholder {
+  color: #75638a;
+  opacity: 1;
+}
+
+.find .suggest {
+  top: calc(100% + 10px);
+  left: auto;
+  right: calc(var(--after) * -1);
+  width: var(--width);
+  color: var(--plum-ink);
+  animation: suggest-in 0.22s var(--ease-out);
+}
+
+.find .find__none {
+  padding: 16px 20px;
+}
+
+@keyframes suggest-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+/* What lies under the field steps aside: nothing where there is room, or the links, or the whole bar. */
+.bar__nav,
+.bar__list {
+  transition:
+    opacity 0.2s,
+    visibility 0.2s;
+}
+
+.bar:has(.find.is-open.is-over) :is(.bar__nav, .bar__list),
+.bar:has(.find.is-open.is-whole) .bar__logo {
+  opacity: 0;
+  visibility: hidden;
 }
 
 .bar__list {
@@ -337,22 +470,31 @@ img {
 
 /* ---------- The sky ---------- */
 
-.sky {
-  position: relative;
-  height: 330vh;
-  background: #23539f;
-}
-
-.sky__stage {
-  position: sticky;
-  top: 0;
+/* The landscape stays put behind the whole page: clear at first, and as glass from the moments on. */
+.scenery {
+  position: fixed;
+  z-index: -1;
+  inset: 0 0 auto;
   /* The tallest the screen gets, so nothing shows below when a phone hides its address bar. */
   height: 100vh;
   height: 100lvh;
   overflow: hidden;
   overflow: clip; /* unlike hidden, nothing can scroll it from the inside */
   background: linear-gradient(180deg, #1b55b5, #3887ea 45%, #8fc8f9 78%, #c9e8ff);
-  /* Nothing painted inside the scene may ever show outside it. */
+}
+
+.sky {
+  position: relative;
+  height: 480vh;
+}
+
+.sky__stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100lvh;
+  overflow: hidden;
+  overflow: clip;
   contain: paint;
 }
 
@@ -366,13 +508,18 @@ img {
   transform-origin: 0 0;
 }
 
-.sky__evening {
+.sky__evening,
+.scenery__glass {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: 78% 100%;
+}
+
+.sky__evening {
+  mask-image: linear-gradient(#000 76%, transparent); /* into the glass behind it */
 }
 
 .sky__live {
@@ -384,12 +531,12 @@ img {
   opacity: 0;
 }
 
-.sky.is-live .sky__live {
+.is-live .sky__live {
   opacity: 1;
   transition: opacity 0.9s var(--ease-out);
 }
 
-.sky.is-live .sky__still {
+.is-live :is(.sky__still, .scenery__glass) {
   visibility: hidden;
   transition: visibility 0s 1s;
 }
@@ -426,18 +573,23 @@ img {
   background: radial-gradient(82% 78% at 16% 36%, rgba(8, 44, 122, 0.5), rgba(8, 44, 122, 0) 74%);
 }
 
+/* Behind the links in the bar, while bright clouds pass there on the way to dusk. */
+.sky__shade--bar {
+  opacity: 0;
+  height: clamp(110px, 24%, 230px);
+  background: linear-gradient(
+    rgba(34, 28, 74, 0.44),
+    rgba(34, 28, 74, 0.4) 28%,
+    rgba(34, 28, 74, 0.22) 60%,
+    rgba(34, 28, 74, 0.07) 84%,
+    transparent
+  );
+}
+
 .sky__shade--close {
   opacity: 0;
   background: radial-gradient(78% 92% at 14% 34%, rgba(27, 21, 46, 0.62), rgba(27, 21, 46, 0) 78%);
-}
-
-.sky__fade {
-  position: absolute;
-  inset: auto 0 0;
-  height: 14%;
-  opacity: 0;
-  background: linear-gradient(to bottom, rgba(42, 35, 66, 0), var(--eve-top) 94%);
-  pointer-events: none;
+  mask-image: linear-gradient(#000 68%, transparent 98%); /* it leaves with the questions, so its lower edge comes into view */
 }
 
 /* Copy in the sky */
@@ -754,11 +906,37 @@ img {
   position: relative;
   z-index: 1;
   padding: clamp(96px, 12vw, 160px) clamp(20px, 6vw, 104px) clamp(110px, 14vw, 180px);
-  background:
-    radial-gradient(60% 34% at 88% 6%, rgba(214, 133, 150, 0.3), transparent 70%),
-    radial-gradient(46% 30% at 6% 44%, rgba(255, 190, 140, 0.12), transparent 70%),
-    radial-gradient(60% 30% at 80% 80%, rgba(127, 103, 170, 0.2), transparent 70%),
-    linear-gradient(180deg, var(--eve-top) 0%, #2b2242 45%, #211c36 80%, var(--eve-low) 100%);
+}
+
+/* The face of the glass. The colours in it are the scene, which melts behind it (see src/scene). */
+.evening::before,
+.footer {
+  background: url('../assets/grain.png') 0 0 / 180px;
+}
+
+.evening::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  mask-image: linear-gradient(transparent, #000 220px);
+  pointer-events: none;
+}
+
+.evening,
+.footer {
+  --muted: var(--on-glass);
+}
+
+/* For anyone who has asked their device for less see-through. */
+@media (prefers-reduced-transparency: reduce) {
+  .evening {
+    background: linear-gradient(transparent, var(--eve-low) 220px);
+  }
+
+  .footer {
+    background-color: var(--eve-low);
+  }
 }
 
 .evening > section {
@@ -1913,7 +2091,6 @@ img {
 .footer {
   padding: 56px max(clamp(20px, 6vw, 104px), calc((100% - 1180px) / 2)) 64px; /* in line with the sections above */
   border-top: 1px solid rgba(255, 236, 242, 0.08);
-  background: var(--eve-low);
   color: var(--muted);
   font-size: 0.92rem;
 }
@@ -1945,7 +2122,29 @@ img {
   }
 }
 
+/* The bookmark and its number are enough where the bar gets tight. */
+@media (max-width: 920px), (max-height: 560px) {
+  .bar__list {
+    flex: none;
+    gap: 6px;
+    min-width: 44px;
+    justify-content: flex-end;
+  }
+
+  .bar__list-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+
 @media (max-width: 800px) {
+  .bar {
+    gap: 6px 18px;
+  }
+
   /* Already small here, so it hardly shrinks with the bar. */
   .is-solid .bar__logo {
     transform: scale(0.95);
@@ -1989,6 +2188,10 @@ img {
     mask-image: linear-gradient(to right, #000 78%, transparent);
   }
 
+  .find {
+    margin: -2px -10px;
+  }
+
   .bar__nav a {
     padding: 10px 0;
   }
@@ -1996,20 +2199,11 @@ img {
   .bar__nav::-webkit-scrollbar {
     display: none;
   }
+}
 
-  .bar__list {
-    flex: none;
-    gap: 6px;
-    min-width: 44px;
-    justify-content: flex-end;
-  }
-
-  .bar__list-name {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
+@media (max-width: 380px) {
+  .bar {
+    gap: 10px;
   }
 }
 
@@ -2051,6 +2245,10 @@ img {
 
   .sky__shade--open {
     background: linear-gradient(180deg, rgba(8, 44, 122, 0.36) 0%, rgba(8, 44, 122, 0.36) 42%, rgba(8, 44, 122, 0) 64%);
+  }
+
+  .sky__shade--bar {
+    display: none; /* the clouds stay lower here */
   }
 
   .sky__shade--close {

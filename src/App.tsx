@@ -3,6 +3,7 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import { SkyScene } from './components/SkyScene'
+import { HeaderSearch } from './components/HeaderSearch'
 import { MoodMatch } from './components/MoodMatch'
 import { Matches } from './components/Matches'
 import { MomentPlayer } from './components/MomentPlayer'
@@ -95,6 +96,7 @@ export default function App() {
         <a className="bar__logo" href="#top">
           <Logo ref={logo} light={prefersStill() ? 1 : 0} />
         </a>
+        <HeaderSearch />
         <nav className="bar__nav" aria-label="Main">
           <a href="#mood-match">Mood Match</a>
           <a href="#similar">More like this</a>
@@ -114,15 +116,15 @@ export default function App() {
           opening={
             <>
               <p className="sky__kana" lang="ja" aria-hidden="true">
-                今夜のアニメ
+                次に見るアニメ
               </p>
               <h1 className="sky__title">
                 <span className="line">
-                  <span>Find the anime</span>
+                  <span>So, what are</span>
                 </span>{' '}
                 <span className="line">
                   <span>
-                    that fits <em>tonight</em>.
+                    we <em>watching</em>?
                   </span>
                 </span>
               </h1>
