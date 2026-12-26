@@ -19,7 +19,7 @@ Connect the repository. `netlify.toml` already holds the build command, the publ
 ## The catalogue
 
 `catalogue/picks.txt` is the hand-written part, one show per line: MyAnimeList id, title, genres, moods,
-intensity, darkness, how approachable it is, themes and a one-line pitch. After changing it, run:
+intensity, darkness, how approachable it is, themes and a short, plain description. After changing it, run:
 
 ```bash
 npm run enrich
