@@ -1,5 +1,5 @@
 import { useEffect, useState, type CSSProperties } from 'react'
-import { cap, largePoster, listOf, scoresFromMal, showById, type Card } from '../data/catalogue'
+import { cap, largePoster, listOf, scoresFromMal, showById, smallPoster, type Card } from '../data/catalogue'
 import { liveFacts, type LiveFacts, type LiveShow } from '../lib/jikan'
 import { surpriseMe, turnTo } from '../lib/panels'
 import { neighboursOf } from '../lib/similar'
@@ -46,73 +46,83 @@ export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean
           </button>
         </div>
       )}
-      <div className="details__top">
-        <img className="details__poster" src={largePoster(card.poster)} alt={`${card.title} poster`} width={225} height={327} />
-        <div className="details__head">
-          <h2 className="details__title" style={{ '--fit': Math.min(1, Math.sqrt(32 / card.title.length)) } as CSSProperties}>
-            {card.title}
-          </h2>
-          {show?.romaji && <p className="details__romaji">{show.romaji}</p>}
-          <Facts show={show ?? card} />
-          {malScore ? (
-            <p className="details__score">
-              <span className="meter__num">{malScore.toFixed(2)}</span>
-              on MyAnimeList{facts?.votes ? `, from ${votes(facts.votes)} votes` : ''}
-            </p>
-          ) : (
-            show?.score && (
+      <div className="details__body">
+        <div className="details__side">
+          <img
+            className="details__poster"
+            src={largePoster(card.poster)}
+            alt={`${card.title} poster`}
+            width={225}
+            height={327}
+            style={{ backgroundImage: `url(${smallPoster(card.poster)})` }} // the one from the page, until the large one is there
+          />
+          <MarkButtons show={card} size="panel" />
+        </div>
+        <div className="details__main">
+          <div className="details__head">
+            <h2 className="details__title" tabIndex={-1} style={{ '--fit': Math.min(1, Math.sqrt(32 / card.title.length)) } as CSSProperties}>
+              {card.title}
+            </h2>
+            {show?.romaji && <p className="details__romaji">{show.romaji}</p>}
+            <Facts show={show ?? card} />
+            {malScore ? (
               <p className="details__score">
-                <span className="meter__num">{show.score.toFixed(1)}</span>
-                average rating across anime sites
+                <span className="meter__num">{malScore.toFixed(2)}</span>
+                on MyAnimeList{facts?.votes ? `, from ${votes(facts.votes)} votes` : ''}
               </p>
-            )
+            ) : (
+              show?.score && (
+                <p className="details__score">
+                  <span className="meter__num">{show.score.toFixed(1)}</span>
+                  average rating across anime sites
+                </p>
+              )
+            )}
+          </div>
+
+          {show && <p className="details__pitch">{show.pitch}</p>}
+          {synopsis && (
+            <p className="details__pitch">
+              {synopsis} <span className="details__source">Synopsis from MyAnimeList.</span>
+            </p>
           )}
+
+          {show && <Moods moods={show.moods} />}
+          <dl className="details__list">
+            {genres.length > 0 && (
+              <div>
+                <dt>Genres</dt>
+                <dd>{listOf(genres)}</dd>
+              </div>
+            )}
+            {show && (
+              <>
+                <div>
+                  <dt>How intense</dt>
+                  <dd>{INTENSITY[show.intensity - 1]}</dd>
+                </div>
+                <div>
+                  <dt>How dark</dt>
+                  <dd>{DARKNESS[show.dark - 1]}</dd>
+                </div>
+                <div>
+                  <dt>Good for</dt>
+                  <dd>{LEVEL[show.level]}</dd>
+                </div>
+                <div>
+                  <dt>It’s about</dt>
+                  <dd>{cap(listOf(show.themes))}</dd>
+                </div>
+              </>
+            )}
+          </dl>
+
+          <a className="link" href={`https://myanimelist.net/anime/${card.id}`} target="_blank" rel="noreferrer">
+            See it on MyAnimeList
+            <ArrowOutIcon />
+          </a>
         </div>
       </div>
-
-      {show && <p className="details__pitch">{show.pitch}</p>}
-      {synopsis && (
-        <p className="details__pitch">
-          {synopsis} <span className="details__source">Synopsis from MyAnimeList.</span>
-        </p>
-      )}
-
-      <MarkButtons show={card} size="panel" />
-
-      {show && <Moods moods={show.moods} />}
-      <dl className="details__list">
-        {genres.length > 0 && (
-          <div>
-            <dt>Genres</dt>
-            <dd>{listOf(genres)}</dd>
-          </div>
-        )}
-        {show && (
-          <>
-            <div>
-              <dt>How intense</dt>
-              <dd>{INTENSITY[show.intensity - 1]}</dd>
-            </div>
-            <div>
-              <dt>How dark</dt>
-              <dd>{DARKNESS[show.dark - 1]}</dd>
-            </div>
-            <div>
-              <dt>Good for</dt>
-              <dd>{LEVEL[show.level]}</dd>
-            </div>
-            <div>
-              <dt>It’s about</dt>
-              <dd>{cap(listOf(show.themes))}</dd>
-            </div>
-          </>
-        )}
-      </dl>
-
-      <a className="link" href={`https://myanimelist.net/anime/${card.id}`} target="_blank" rel="noreferrer">
-        See it on MyAnimeList
-        <ArrowOutIcon />
-      </a>
 
       {show && (
         <section className="details__near" aria-labelledby="near-title">

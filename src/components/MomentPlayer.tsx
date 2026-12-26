@@ -137,7 +137,7 @@ export function MomentPlayer() {
             {m.context}
           </p>
           <div className="player__links">
-            <button className="btn btn--text" type="button" onClick={() => openShow(show)}>
+            <button className="btn btn--text" type="button" onClick={(e) => openShow(show, e.currentTarget)}>
               Open {show.title}
             </button>
             <a

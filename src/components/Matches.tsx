@@ -113,8 +113,8 @@ export function Matches({ answers, matches, onChange, onRestart }: Props) {
                 <p className="match__pitch">{best.show.pitch}</p>
                 <p className="match__why">{best.why}</p>
                 <Moods moods={best.show.moods} />
-                <MarkButtons show={best.show} />
               </div>
+              <MarkButtons show={best.show} />
             </article>
             {rest.length > 0 && (
               <ul className="also" aria-label="Also a good fit">

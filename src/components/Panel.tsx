@@ -1,5 +1,6 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { lockScroll, prefersStill } from '../lib/scroll'
+import { useRef, useState, type ReactNode } from 'react'
+import { useModal } from '../hooks/useModal'
+import { prefersStill } from '../lib/scroll'
 import { CloseIcon } from './Icons'
 
 type Props = { label: string; onClose: () => void; children: ReactNode }
@@ -9,17 +10,7 @@ export function Panel({ label, onClose, children }: Props) {
   const dialog = useRef<HTMLDialogElement>(null)
   const [closing, setClosing] = useState(false)
 
-  useEffect(() => {
-    const d = dialog.current!
-    const back = document.activeElement
-    d.showModal() // keeps focus inside, closes on Escape
-    const unlock = lockScroll()
-    return () => {
-      d.close()
-      unlock()
-      if (back instanceof HTMLElement && back.isConnected) back.focus({ preventScroll: true })
-    }
-  }, [])
+  useModal(dialog)
 
   const close = () => (prefersStill() ? onClose() : setClosing(true))
 
@@ -44,7 +35,7 @@ export function Panel({ label, onClose, children }: Props) {
       }}
     >
       <div className="panel__sheet">
-        <button className="panel__close" type="button" onClick={close} aria-label="Close">
+        <button className="close panel__close" type="button" onClick={close} aria-label="Close">
           <CloseIcon />
         </button>
         {children}

@@ -8,6 +8,7 @@ import { stillFor, TIMES, type Box, type Shot } from '../scene/Landscape'
 import painting from '../scene/painting.json'
 import { Scene } from '../scene/Scene'
 import { lightAt, viewAt } from '../scene/view'
+import { isPopping } from '../hooks/usePopOut'
 import { isLocked, prefersSolid, prefersStill } from '../lib/scroll'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
@@ -118,11 +119,13 @@ export function SkyScene({ opening, closing, panes, onLight }: Props) {
       const left = page.scrollHeight - scrollY - innerHeight
       s!.setPage(Math.min(1, Math.max(0, 1 - top / innerHeight)), top < 0 ? top / (top - left) : 0, scrollY)
       const next = s!.frame(time, delta)
-      if (next) drawGlass((shot = next))
+      if (next) shot = next
+      if (shot && (next || isPopping())) drawGlass(shot)
     }
     // Rests while a panel is open.
     const tick = (time: number, delta: number) => {
       if (!isLocked()) draw(time, delta)
+      else if (shot && isPopping()) drawGlass(shot)
     }
     // From the layout, not from the screen, where the words may be on the move.
     const boxOf = (e: HTMLElement, x = 0, y = 0): Box => [
