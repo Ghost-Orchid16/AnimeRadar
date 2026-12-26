@@ -1,4 +1,4 @@
-import { useEffect, useRef, type CSSProperties } from 'react'
+import { useEffect, useRef, type CSSProperties, type MouseEventHandler } from 'react'
 import { STEPS, type Option, type Step } from '../data/steps'
 import { goTo } from '../lib/scroll'
 import type { Answers } from '../lib/match'
@@ -11,7 +11,7 @@ type Props = {
   onAnswer: (a: Answers) => void
   onDone: (a: Answers) => void
   onRestart: () => void
-  onSurprise: () => void
+  onSurprise: MouseEventHandler
 }
 
 const picked = (a: Answers, s: Step): (string | number)[] => {

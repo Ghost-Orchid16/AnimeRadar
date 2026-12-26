@@ -51,9 +51,9 @@ export function HeaderSearch() {
     if (root.current!.contains(document.activeElement)) button.current!.focus({ preventScroll: true })
     setOpen(false)
   }
-  const pick = (s: Show) => {
+  const pick = (s: Show, i: number) => {
+    openShow(s, document.getElementById(`${listId}-${i}`)!)
     hide()
-    openShow(s)
   }
 
   useGSAP(
@@ -111,8 +111,8 @@ export function HeaderSearch() {
       style={{ '--width': `${room.width}px`, '--after': `${room.after}px` } as CSSProperties}
       onSubmit={(e) => {
         e.preventDefault()
-        const first = found[Math.max(0, active)]
-        if (first) pick(first)
+        const i = Math.max(0, active)
+        if (found[i]) pick(found[i], i)
         else input.current!.focus()
       }}
       onKeyDown={(e) => {
@@ -165,7 +165,7 @@ export function HeaderSearch() {
             aria-selected={i === active}
             // Takes the focus when pressed, so it can go back to the button without leaving a ring around it.
             tabIndex={-1}
-            onClick={() => pick(s)}
+            onClick={() => pick(s, i)}
           >
             <img src={smallPoster(s.poster)} alt="" width={36} height={52} />
             <span>

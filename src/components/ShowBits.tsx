@@ -60,18 +60,20 @@ export function Meter({ value, size = 'md' }: { value: number; size?: 'md' | 'sm
   )
 }
 
+type Open = (show: Card, pressed: Element) => void
+
 /** A poster that opens the show. The title next to it does the same for keyboards and screen readers. */
-export function Poster({ show, className, onOpen = openShow }: { show: Card; className: string; onOpen?: (c: Card) => void }) {
+export function Poster({ show, className, onOpen = openShow }: { show: Card; className: string; onOpen?: Open }) {
   return (
-    <button className={`poster ${className}`} type="button" tabIndex={-1} aria-hidden="true" onClick={() => onOpen(show)}>
+    <button className={`poster ${className}`} type="button" tabIndex={-1} aria-hidden="true" onClick={(e) => onOpen(show, e.currentTarget)}>
       <img src={smallPoster(show.poster)} alt="" width={225} height={327} loading="lazy" decoding="async" />
     </button>
   )
 }
 
-export function TitleButton({ show, onOpen = openShow, children }: { show: Card; onOpen?: (c: Card) => void; children?: ReactNode }) {
+export function TitleButton({ show, onOpen = openShow, children }: { show: Card; onOpen?: Open; children?: ReactNode }) {
   return (
-    <button className="title-button" type="button" onClick={() => onOpen(show)}>
+    <button className="title-button" type="button" onClick={(e) => onOpen(show, e.currentTarget)}>
       {children ?? show.title}
     </button>
   )
