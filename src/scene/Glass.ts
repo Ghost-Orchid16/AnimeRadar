@@ -32,6 +32,7 @@ export class Glass {
   private land: Landscape
   private lens: Program
   private copy: { picture: WebGLTexture; frame: WebGLFramebuffer; w: number; h: number }
+  private copied: Shot | null = null // what is on it
   private pieces = document.getElementsByClassName('glass') // stays up to date by itself
   private cuts = new WeakMap<Element, Cut>()
   private canvas: HTMLCanvasElement
@@ -61,6 +62,7 @@ export class Glass {
   /** Fetches the evening, the only light there is behind the glass. Again when the screen has turned and asks for other pictures. */
   async load() {
     this.ready = false
+    this.copied = null
     const narrow = isNarrow(this.stage.clientWidth, this.stage.clientHeight)
     const [arrived] = await Promise.all([this.land.load(narrow, [EVENING]), this.land.program.built(), this.lens.built()])
     if (arrived) this.ready = true
@@ -90,12 +92,12 @@ export class Glass {
     return cut
   }
 
-  /** Follows the view behind the page: the same shot, and no denser than that is. Returns false while it can't, because it is not evening yet. */
-  draw(shot: Shot, density: number) {
+  /** Follows the view behind the page: the same shot, no denser than that is, and coarser where that takes several frames. Returns false while it can't, because it is not evening yet. */
+  draw(shot: Shot, density: number, parts: number) {
     if (this.gone || !this.ready || shot.light < EVENING) return false
     const { gl, canvas, lens } = this
     const { w, h } = shot.screen
-    density = Math.min(density, DENSE)
+    density = Math.min(density, DENSE) * Math.max(0.5, 1 / Math.sqrt(parts))
     const page = canvas.parentElement!.getBoundingClientRect()
     const stage = this.stage.getBoundingClientRect()
     const seen = Array.from(this.pieces, (el) => ({ el, box: el.getBoundingClientRect() })).filter(
@@ -121,7 +123,7 @@ export class Glass {
     gl.viewport(0, 0, canvas.width, canvas.height)
     gl.clear(gl.COLOR_BUFFER_BIT)
     if (this.empty) return true
-    this.paintCopy(shot)
+    if (shot !== this.copied) this.paintCopy((this.copied = shot))
 
     gl.viewport(0, 0, canvas.width, canvas.height)
     gl.enable(gl.BLEND)
