@@ -6,15 +6,21 @@ import { dollyAt, isNarrow, lightAt, smooth, viewAt } from './view'
 
 /*
   The view behind the page: the painting as the camera sees it, a few dozen
-  petals, and fireflies once the sun is down. Resolution drops by itself if a
-  device can't keep up. The petals have a canvas of their own, so they can fall
-  in front of the words.
+  petals, and fireflies once the sun is down. The petals have a canvas of their
+  own, so they can fall in front of the words.
+
+  A device that can't keep up paints it in parts, one strip of the next picture in
+  each frame, so whatever stands still is always at its sharpest. Only while the
+  camera moves, when that would come too late, it paints a coarser picture at once.
 */
 
 const PETALS = 46 // uSeeds in the petals' shader has room for as many
 const WALK = 3.5 // screens of scrolling from noon to dusk
-const MAX_PIXELS = 2_600_000
-const QUALITY = [1, 0.8, 0.64, 0.5]
+
+const WATCH = 700 // milliseconds it takes to judge the pace
+const LATE = 23 // milliseconds between two frames
+const PARTS = 6 // the most a picture is painted in
+const FAST = 0.02 // painting pixels per millisecond the camera moves
 
 const CROSSING = 70 // seconds a cloud takes across the screen
 const THIN = 0.76 // how much of a cloud goes behind the headline
@@ -24,19 +30,27 @@ const RISE = 520 // painting pixels the camera looks up on the way down the page
 const LIFT = 0.45 // how much of that it does while the questions leave
 const REST = 30 // milliseconds between two frames down there while nothing but the air moves
 
+/** A computer with a large screen gets everything in 4K. */
+const isBig = () =>
+  window.matchMedia('(hover: hover) and (pointer: fine)').matches && Math.max(window.innerWidth, screen.width) * window.devicePixelRatio > 1400
+
 export class Scene {
   private gl: WebGL2RenderingContext
   private air: WebGL2RenderingContext // only for the petals
   private land: Landscape
+  private sheet: { pixels: WebGLRenderbuffer; frame: WebGLFramebuffer; w: number; h: number } // what the strips are painted on
   private petals: Program
   private flies: Program
   private scatter = Array.from({ length: PETALS * 4 }, Math.random)
   private seeds: WebGLVertexArrayObject
   private seedBuffer: WebGLBuffer
   private narrow = false
+  private in4K = isBig()
   private size = { w: 1, h: 1 } // CSS pixels
   /** Canvas pixels per CSS pixel. */
   density = 1
+  /** How many frames a picture takes: more on a device that can't keep up. */
+  parts = 1
   private words: Box[] = [
     [0, 0, 0, 0],
     [0, 0, 0, 0],
@@ -48,10 +62,14 @@ export class Scene {
   private progress = 0
   private light = 0
   private waiting = true
-  private quality = 0
-  private pace = 16
-  private steady = 0
+  private next: Shot | null = null // the picture it is painting strips of
+  private strip = 0
+  private frames = 0
+  private spent = 0
+  private longest = 0
   private paceAtFull = 0
+  private onTime = 0
+  private patience = 5
   private settled = false
   private drift = 0 // painting pixels the near clouds have come
   private wind = 0
@@ -59,6 +77,7 @@ export class Scene {
   private drop = 0
   private rush = 0
   private lastProgress: number | null = null
+  private lastY = 0
   private pointer = { x: 0, y: 0, tx: 0, ty: 0 }
   private gone = false
   private canvas: HTMLCanvasElement
@@ -76,7 +95,8 @@ export class Scene {
       this.gone = true
       onLost()
     })
-    this.land = new Landscape(gl)
+    this.land = new Landscape(gl, this.in4K)
+    this.sheet = { pixels: gl.createRenderbuffer(), frame: gl.createFramebuffer(), w: 0, h: 0 }
     this.petals = new Program(air, PETAL_VERT, PETAL_FRAG)
     this.flies = new Program(gl, FLY_VERT, FLY_FRAG)
     air.enable(air.BLEND)
@@ -109,6 +129,7 @@ export class Scene {
     this.petals.vec4s('uSeeds', this.scatter)
     this.light = first
     this.waiting = true
+    this.next = null
     return true
   }
 
@@ -138,10 +159,12 @@ export class Scene {
   }
 
   resize() {
-    const w = this.canvas.clientWidth || 1
-    const h = this.canvas.clientHeight || 1
+    const box = this.canvas.getBoundingClientRect() // clientWidth is rounded, which can make the canvas a pixel too large and a little blurred
+    const w = box.width || 1
+    const h = box.height || 1
     this.size = { w, h }
-    this.density = Math.min(window.devicePixelRatio || 1, 2, Math.sqrt(MAX_PIXELS / (w * h))) * QUALITY[this.quality]
+    const [most, pixels] = this.in4K ? [3, 3840 * 2160] : [2, 2_600_000]
+    this.density = Math.min(window.devicePixelRatio || 1, most, Math.sqrt(pixels / (w * h)))
     for (const c of [this.canvas, this.front]) {
       const cw = Math.max(1, Math.round(w * this.density))
       const ch = Math.max(1, Math.round(h * this.density))
@@ -152,7 +175,7 @@ export class Scene {
     }
   }
 
-  /** time is in seconds, dt the time since the last call in milliseconds. Returns what it shows, or null if this frame can be left out. */
+  /** time is in seconds, dt the time since the last call in milliseconds. Returns what it shows now, or null if that is still the same. */
   frame(time: number, dt: number): Shot | null {
     if (this.gone) return null
     this.watchPace(dt)
@@ -160,7 +183,7 @@ export class Scene {
     const { w, h } = this.size
     this.owed += dt
     const looking = Math.abs(pointer.tx - pointer.x) + Math.abs(pointer.ty - pointer.y) > 0.004
-    if (page.gone === 1 && page.y === this.drawnY && !looking && this.owed < REST) return null
+    if (page.gone === 1 && page.y === this.drawnY && !looking && this.owed < REST && !this.next) return null
     const s = Math.min(this.owed, 60) / 1000
     const t = this.progress
 
@@ -192,6 +215,8 @@ export class Scene {
     pointer.y += (pointer.ty - pointer.y) * Math.min(1, s * 3)
     this.risen += (LIFT * smooth(0, 1, page.gone) + (1 - LIFT) * page.below - this.risen) * Math.min(1, s * 6)
     view.y -= this.risen * RISE
+    const hurry = this.drawnY < 0 || Math.abs(view.y - this.lastY) > FAST * this.owed
+    this.lastY = view.y
     this.owed = 0
     this.drawnY = page.y
 
@@ -211,7 +236,7 @@ export class Scene {
       thin,
       screen: { w, h },
     }
-    this.land.paint(shot, this.canvas.width, this.canvas.height)
+    const shown = this.paintLand(shot, hurry)
 
     // Petals, then fireflies after sunset.
     const unit = Math.min(1.25, Math.max(0.85, h / 860))
@@ -230,7 +255,7 @@ export class Scene {
       petals.set('uFade', Math.max(0, (t - 0.88) / 0.12))
       air.drawArraysInstanced(air.TRIANGLE_STRIP, 0, 4, this.narrow ? 26 : PETALS)
     }
-    if (evening > 0.02) {
+    if (shown && evening > 0.02) {
       const { flies } = this
       gl.enable(gl.BLEND)
       gl.blendFunc(gl.ONE, gl.ONE)
@@ -244,23 +269,75 @@ export class Scene {
       gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, this.narrow ? 22 : 40)
       gl.bindVertexArray(null)
     }
-    return shot
+    return shown
   }
 
-  /** Lowers the resolution while frames keep arriving late, unless that turns out not to help. */
-  private watchPace(dt: number) {
-    if (this.settled || dt <= 0 || dt > 250) return // the tab was asleep
-    this.pace += (dt - this.pace) * 0.06
-    if (++this.steady < 70 || this.pace <= 23) return
-    this.steady = 0
-    if (this.quality === 0) this.paceAtFull = this.pace
-    if (this.quality < QUALITY.length - 1) this.quality++
-    else {
-      this.settled = true
-      if (this.pace < this.paceAtFull * 0.85) return
-      this.quality = 0 // no faster than at full size, so something else sets the pace, like a phone saving power
+  /** Paints this shot, or one more strip of the one it is at. Returns the one that is finished, if any. */
+  private paintLand(shot: Shot, hurry: boolean) {
+    const { gl, parts, sheet } = this
+    const { width, height } = this.canvas
+    if (parts === 1) {
+      this.land.paint(shot, width, height)
+      return shot
     }
-    this.resize()
+    gl.bindFramebuffer(gl.FRAMEBUFFER, sheet.frame)
+    if (sheet.w !== width || sheet.h !== height) {
+      gl.bindRenderbuffer(gl.RENDERBUFFER, sheet.pixels)
+      gl.renderbufferStorage(gl.RENDERBUFFER, gl.RGBA8, width, height)
+      gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.RENDERBUFFER, sheet.pixels)
+      Object.assign(sheet, { w: width, h: height })
+    }
+    if (hurry || !this.next) {
+      this.next = shot
+      this.strip = 0
+    }
+    // Either way it is this fraction of the work: all of a picture with fewer pixels, or a strip of a full one.
+    const strips = hurry ? 1 : parts
+    const w = hurry ? Math.round(width / Math.sqrt(parts)) : width
+    const h = hurry ? Math.round(height / Math.sqrt(parts)) : height
+    const from = Math.round((h * this.strip) / strips)
+    const to = Math.round((h * ++this.strip) / strips)
+    gl.enable(gl.SCISSOR_TEST)
+    gl.scissor(0, from, w, to - from)
+    this.land.paint(this.next, w, h)
+    gl.disable(gl.SCISSOR_TEST)
+    gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER, null)
+    const shown = to === h ? this.next : null
+    if (shown) {
+      gl.clear(gl.COLOR_BUFFER_BIT) // a copy alone may not count as something new to show
+      gl.blitFramebuffer(0, 0, w, h, 0, 0, width, height, gl.COLOR_BUFFER_BIT, gl.LINEAR)
+      this.next = null
+    } else gl.flush() // or the browser may keep the strips and have them all painted at the end
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null)
+    gl.viewport(0, 0, width, height)
+    return shown
+  }
+
+  /** Paints in more parts while the frames arrive late, unless that turns out not to help, and in fewer once they have been on time for a while. */
+  private watchPace(dt: number) {
+    if (this.settled || dt <= 0) return
+    this.frames++
+    this.spent += dt
+    this.longest = Math.max(this.longest, dt)
+    const spent = this.spent - this.longest // the tab may have been asleep that long
+    if (spent < WATCH) return
+    const pace = spent / (this.frames - 1)
+    this.frames = this.spent = this.longest = 0
+    if (pace <= LATE) {
+      if (++this.onTime < this.patience || this.parts === 1) return
+      this.parts--
+      this.onTime = -1 // on trial
+    } else {
+      if (this.onTime < 0) this.patience *= 2 // so the next trial comes later
+      this.onTime = 0
+      if (this.parts === 1) this.paceAtFull = pace
+      if (this.parts < PARTS) this.parts = Math.min(PARTS, Math.ceil((this.parts * pace) / LATE))
+      else if (pace > this.paceAtFull * 0.85) {
+        this.settled = true
+        this.parts = 1 // no faster than in one, so something else sets the pace, like a phone saving power
+      }
+    }
+    this.next = null
   }
 
   dispose() {
@@ -268,6 +345,8 @@ export class Scene {
     this.land.dispose()
     this.gl.deleteBuffer(this.seedBuffer)
     this.gl.deleteVertexArray(this.seeds)
+    this.gl.deleteRenderbuffer(this.sheet.pixels)
+    this.gl.deleteFramebuffer(this.sheet.frame)
     this.petals.dispose()
     this.flies.dispose()
   }

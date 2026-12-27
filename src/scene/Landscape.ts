@@ -13,7 +13,8 @@ const files = import.meta.glob<string>('../assets/scene/*.webp', { eager: true, 
 const fileFor = (name: string) => files[`../assets/scene/${name}.webp`]
 
 export const TIMES = ['noon', 'golden', 'dusk'] as const
-export const stillFor = (time: (typeof TIMES)[number]) => fileFor(`still-${time}`)
+/** The whole painting as one picture. index.html fetches the first one early, by the same rule. */
+export const stillFor = (time: (typeof TIMES)[number]) => fileFor(`still-${time}${window.matchMedia('(min-width: 1000px)').matches ? '-wide' : ''}`)
 
 const LAYERS = ['bank', 'clouds', 'far', 'mid', 'near'] as const
 type Layer = keyof typeof painting.layers
@@ -109,12 +110,15 @@ export class Landscape {
   private bend: WebGLTexture
   private noise: WebGLTexture
   private narrow = false
+  private in4K: boolean
   private detail = [1, 1, 1, 1, 1, 1] // picture pixels per painting pixel, for the streaks and each layer
   private run = 0
   private gone = false
 
-  constructor(gl: WebGL2RenderingContext) {
+  /** The 4K pictures are more than twice as much to load, and it takes a large screen to see the difference. */
+  constructor(gl: WebGL2RenderingContext, in4K = false) {
     this.gl = gl
+    this.in4K = in4K
     this.program = new Program(gl, SCREEN_VERT, SCENE_FRAG)
     this.streaks = texture(gl, gl.REPEAT)
     this.noise = texture(gl, gl.REPEAT, gl.REPEAT)
@@ -160,11 +164,12 @@ export class Landscape {
     if (run !== this.run) return
     const gl = this.gl
     const { narrow } = this
+    const kind = narrow ? 'tall' : this.in4K ? '4k' : 'wide'
     const set = {} as Pictures
     const detail = await Promise.all(
       LAYERS.map(async (layer) => {
         set[layer] = texture(gl, isStrip(layer) ? gl.REPEAT : gl.CLAMP_TO_EDGE)
-        const width = await this.fetchPicture(`${layer}-${TIMES[i]}-${narrow ? 'tall' : 'wide'}`, set[layer])
+        const width = await this.fetchPicture(`${layer}-${TIMES[i]}-${kind}`, set[layer])
         return width / boxOf(layer, narrow).w
       }),
     )

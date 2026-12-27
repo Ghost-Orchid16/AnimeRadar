@@ -83,6 +83,7 @@ export function SkyScene({ opening, closing, panes, onLight }: Props) {
     let s: Scene | null = null
     let glass: Glass | null = null
     let shot: Shot | null = null
+    let glassY = 0
 
     const dull = () => {
       page.classList.remove('has-lens')
@@ -111,7 +112,8 @@ export function SkyScene({ opening, closing, panes, onLight }: Props) {
       }
     }
     const drawGlass = (shot: Shot) => {
-      if (glass) page.classList.toggle('has-lens', glass.draw(shot, s!.density))
+      glassY = window.scrollY
+      if (glass) page.classList.toggle('has-lens', glass.draw(shot, s!.density, s!.parts))
     }
     const draw = (time: number, delta: number) => {
       const { top } = evening.getBoundingClientRect()
@@ -120,7 +122,7 @@ export function SkyScene({ opening, closing, panes, onLight }: Props) {
       s!.setPage(Math.min(1, Math.max(0, 1 - top / innerHeight)), top < 0 ? top / (top - left) : 0, scrollY)
       const next = s!.frame(time, delta)
       if (next) shot = next
-      if (shot && (next || isPopping())) drawGlass(shot)
+      if (shot && (next || isPopping() || scrollY !== glassY)) drawGlass(shot)
     }
     // Rests while a panel is open.
     const tick = (time: number, delta: number) => {

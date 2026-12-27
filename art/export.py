@@ -2,11 +2,14 @@
 Turns the path-traced layers into the pictures the site loads.
 
   python art/export.py RENDERS            write src/assets/scene/*.webp
+  python art/export.py RENDERS --4k       only the landscape in 4K, for large screens
   python art/export.py RENDERS --look DIR just save previews, to judge the colours
   python art/export.py RENDERS --sea      only the sunset sea, from sea.f32 (made by sea.c)
 
 RENDERS holds what land.py and clouds.c made: {far,mid,near}-{noon,golden,dusk}.exr,
 {near,mid}-sway.exr, {bank,clouds}-{noon,golden,dusk}.f32 and streaks.f32.
+For 4K the land comes from land.py --scale 175, cropped to the rows of its layer in painting.json.
+The last rows of the meadow are below every screen, so its crop can end on row 1424.
 """
 import json, os, sys
 import numpy as np
@@ -62,13 +65,14 @@ def look(rgba, layer, tod):
 def about(c, a, k):
     """Contrast round each row's own average, so the haze at the foot of the mountains stays."""
     m = (c * a).sum(1, keepdims=True) / np.maximum(a.sum(1, keepdims=True), 1e-3)
-    m = np.stack([np.convolve(np.pad(m[:, 0, i], 30, mode='edge'), np.ones(61) / 61, 'valid') for i in range(3)], -1)[:, None]
+    n = 30 * c.shape[1] // W
+    m = np.stack([np.convolve(np.pad(m[:, 0, i], n, mode='edge'), np.ones(2 * n + 1) / (2 * n + 1), 'valid') for i in range(3)], -1)[:, None]
     return m + (c - m) * k
 
 def glow(g, k=.30, r=11):
     """Light spilling from the brightest petals and clouds."""
     c, a = g[..., :3], g[..., 3:]
-    hot = np.maximum(c - .72, 0) * a
+    hot = np.maximum(c - .72, 0) * a; r *= g.shape[1] / W
     return np.concatenate([1 - (1 - c) * (1 - np.clip(blur(hot, r) * k * 3, 0, 1) * a), a], -1)
 
 def bleed(g):
@@ -158,8 +162,20 @@ def sea(src):
     wide = np.clip(resize(c, 2000, 1100), 0, 1)
     print('sea', save(wide, 'sea-wide', 74) // 1024, 'KB', save(c[:, x:w - x], 'sea-tall', 68) // 1024, 'KB')
 
+def in_4k(src):
+    for tod in TODS:
+        for l, (y0, y1) in BOX.items():
+            g = load(f'{src}/{l}-{tod}.exr'); s = g.shape[1] / W
+            g = np.pad(g, ((0, int(y1 * s) - int(y0 * s) - len(g)), (0, 0), (0, 0)), mode='edge')
+            q = {'far': 86, 'mid': 64, 'near': 60}[l]    # with this many pixels, only the haze still shows how strongly it is packed
+            print(l, tod, save(bleed(glow(look(g, l, tod))), f'{l}-{tod}-4k', q) // 1024, 'KB')
+        for l in ('bank', 'clouds'):
+            print(l, tod, save(strip(look(f32(f'{src}/{l}-{tod}.f32'), 'clouds', tod), l, 1), f'{l}-{tod}-4k', 80) // 1024, 'KB')
+
 def main():
     src = sys.argv[1]
+    if '--4k' in sys.argv:
+        return in_4k(src)
     if '--sea' in sys.argv:
         return sea(src)
     if '--look' in sys.argv:
@@ -180,6 +196,7 @@ def main():
             for l in ('bank', 'clouds'):
                 total[name][tod][l] = save(strip(L[l], l, scale), f'{l}-{tod}-{name}', 80)
         total.setdefault('still', {})[tod] = save(picture(L, tod, .5), f'still-{tod}', 62)
+        total.setdefault('still-wide', {})[tod] = save(picture(L, tod, 1), f'still-{tod}-wide', 62)
     # One picture of the streaks does for the whole day, twice as strong as they are for finer steps.
     total['streaks'] = save(np.repeat(strip(L['streaks'], 'streaks', .5)[..., 3:] * 2, 3, -1), 'streaks', 80)
     # How far the wind may move things: meadow in red, tree and hillside in green.

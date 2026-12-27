@@ -37,7 +37,8 @@ The season list is fetched live from Jikan when a visitor gets near it, and fall
 
 ## The artwork
 
-The landscape and the sea were rendered offline and are shipped as finished pictures in `src/assets/scene`.
+The landscape and the sea were rendered offline and are shipped as finished pictures in `src/assets/scene`, the
+landscape three times: for phones, for most other screens, and in 4K for large ones.
 The browser only layers them, fades between times of day, and adds wind, drifting clouds and petals. Further down the
 page, `src/scene/Glass.ts` bends that landscape through every element with the class `glass`, the way a lens would.
 The scripts that made them are in `art`, with instructions at the top of each file. The site doesn't need them.

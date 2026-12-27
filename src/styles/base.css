@@ -1012,17 +1012,20 @@ img {
   z-index: 2;
 }
 
-.glass.is-out {
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 236, 242, 0.24),
-    inset 0 1px 0 rgba(255, 246, 250, 0.4),
-    0 46px 60px -28px rgba(8, 4, 20, 0.95);
+/* Its deeper shadow is there all the time and only fades in. One that grows would be drawn anew in every frame. */
+:is(.card, .match, .neighbour, .seed, .starter)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 46px 60px -28px rgba(8, 4, 20, 0.8);
+  opacity: 0;
+  transition: opacity 0.4s;
+  pointer-events: none;
 }
 
-.has-lens .glass.is-out {
-  box-shadow:
-    0 46px 60px -28px rgba(8, 4, 20, 0.95),
-    0 14px 30px -12px rgba(8, 4, 20, 0.6);
+.is-out::after {
+  opacity: 1;
 }
 
 /* For anyone who has asked their device for less see-through. */
