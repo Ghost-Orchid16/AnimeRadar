@@ -19,6 +19,7 @@ const WALK = 3.5 // screens of scrolling from noon to dusk
 
 const WATCH = 700 // milliseconds it takes to judge the pace
 const LATE = 23 // milliseconds between two frames
+const SAVING = 40 // the same on a device that saves power and shows only 30 frames a second
 const PARTS = 6 // the most a picture is painted in
 const FAST = 0.02 // painting pixels per millisecond the camera moves
 
@@ -63,14 +64,14 @@ export class Scene {
   private light = 0
   private waiting = true
   private next: Shot | null = null // the picture it is painting strips of
-  private strip = 0
+  private row = 0 // of its next strip
   private frames = 0
   private spent = 0
   private longest = 0
-  private paceAtFull = 0
+  private late = LATE
+  private paceInOne = Infinity // to compare with, while it tries more parts
   private onTime = 0
-  private patience = 5
-  private settled = false
+  private patience = 3
   private drift = 0 // painting pixels the near clouds have come
   private wind = 0
   private blow = 0
@@ -277,6 +278,7 @@ export class Scene {
     const { gl, parts, sheet } = this
     const { width, height } = this.canvas
     if (parts === 1) {
+      this.next = null
       this.land.paint(shot, width, height)
       return shot
     }
@@ -289,20 +291,19 @@ export class Scene {
     }
     if (hurry || !this.next) {
       this.next = shot
-      this.strip = 0
+      this.row = 0
     }
-    // Either way it is this fraction of the work: all of a picture with fewer pixels, or a strip of a full one.
-    const strips = hurry ? 1 : parts
+    // Either way it is the same fraction of the work: all of a picture with fewer pixels, or a strip of a full one.
     const w = hurry ? Math.round(width / Math.sqrt(parts)) : width
     const h = hurry ? Math.round(height / Math.sqrt(parts)) : height
-    const from = Math.round((h * this.strip) / strips)
-    const to = Math.round((h * ++this.strip) / strips)
+    const from = this.row
+    this.row = hurry ? h : Math.min(h, from + Math.ceil(h / parts))
     gl.enable(gl.SCISSOR_TEST)
-    gl.scissor(0, from, w, to - from)
+    gl.scissor(0, from, w, this.row - from)
     this.land.paint(this.next, w, h)
     gl.disable(gl.SCISSOR_TEST)
     gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER, null)
-    const shown = to === h ? this.next : null
+    const shown = this.row === h ? this.next : null
     if (shown) {
       gl.clear(gl.COLOR_BUFFER_BIT) // a copy alone may not count as something new to show
       gl.blitFramebuffer(0, 0, w, h, 0, 0, width, height, gl.COLOR_BUFFER_BIT, gl.LINEAR)
@@ -313,9 +314,9 @@ export class Scene {
     return shown
   }
 
-  /** Paints in more parts while the frames arrive late, unless that turns out not to help, and in fewer once they have been on time for a while. */
+  /** Paints in more parts while the frames arrive late, and in fewer once they have been on time for a while. */
   private watchPace(dt: number) {
-    if (this.settled || dt <= 0) return
+    if (dt <= 0) return
     this.frames++
     this.spent += dt
     this.longest = Math.max(this.longest, dt)
@@ -323,21 +324,24 @@ export class Scene {
     if (spent < WATCH) return
     const pace = spent / (this.frames - 1)
     this.frames = this.spent = this.longest = 0
-    if (pace <= LATE) {
+    const { paceInOne } = this
+    this.paceInOne = Infinity
+    if (pace <= LATE) this.late = LATE
+    if (pace <= this.late) {
       if (++this.onTime < this.patience || this.parts === 1) return
       this.parts--
       this.onTime = -1 // on trial
-    } else {
-      if (this.onTime < 0) this.patience *= 2 // so the next trial comes later
-      this.onTime = 0
-      if (this.parts === 1) this.paceAtFull = pace
-      if (this.parts < PARTS) this.parts = Math.min(PARTS, Math.ceil((this.parts * pace) / LATE))
-      else if (pace > this.paceAtFull * 0.85) {
-        this.settled = true
-        this.parts = 1 // no faster than in one, so something else sets the pace, like a phone saving power
-      }
+      return
     }
-    this.next = null
+    if (this.onTime < 0) this.patience *= 2 // so the next trial comes later
+    this.onTime = 0
+    if (this.parts < PARTS) {
+      this.paceInOne = this.parts === 1 ? pace : paceInOne
+      this.parts = Math.min(PARTS, Math.ceil((this.parts * pace) / LATE))
+    } else if (pace < SAVING && pace > paceInOne * 0.85) {
+      this.late = SAVING // more parts don't help
+      this.parts = 1
+    }
   }
 
   dispose() {
