@@ -1700,6 +1700,11 @@ img {
   line-height: 1.6;
 }
 
+.match__pitch:empty,
+.details__pitch:empty {
+  min-height: 8lh; /* its place, for the moment until it has come */
+}
+
 .match__why {
   max-width: 34ch;
   font-family: var(--display);
@@ -1854,10 +1859,11 @@ img {
   background: #3a3055;
 }
 
+/* The show that was looked for is the largest card, and the ones like it are a size smaller. */
 .neighbours__sample {
   display: grid;
-  grid-template-columns: minmax(170px, 230px) 1fr;
-  gap: clamp(28px, 4.4vw, 64px);
+  grid-template-columns: clamp(306px, 40vw - 198px, 338px) minmax(0, 1fr);
+  gap: clamp(28px, 7vw - 60px, 38px);
   align-items: start;
   margin-top: clamp(44px, 5.5vw, 72px);
   animation: arrive 0.7s var(--ease-out);
@@ -1872,7 +1878,9 @@ img {
 }
 
 .seed__text {
+  min-width: 0;
   padding: 0 6px 4px;
+  overflow-wrap: break-word;
 }
 
 .seed__text p {
@@ -1883,14 +1891,30 @@ img {
   margin: 4px 0 6px;
   font-family: var(--display);
   font-weight: 400;
-  font-size: 1.85rem;
+  font-size: 2.25rem;
   line-height: 1.05;
 }
 
 .neighbours__list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(268px, 100%), 1fr));
-  gap: clamp(16px, 1.8vw, 22px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 1.2vw, 18px);
+}
+
+.neighbour {
+  --pad: 12px;
+}
+
+.neighbour .card__title {
+  font-size: 1.5rem;
+}
+
+.neighbour .marks .btn {
+  font-size: 0.87rem;
+}
+
+.neighbour .marks .btn:first-child {
+  min-width: 84px;
 }
 
 .neighbour__shared-label {
@@ -2405,6 +2429,17 @@ img {
 
 /* ---------- Smaller screens ---------- */
 
+@media (max-width: 1259px) {
+  .neighbours__sample {
+    grid-template-columns: minmax(0, 37.6fr) minmax(0, 62.4fr);
+    gap: 28px;
+  }
+
+  .neighbours__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1100px) {
   .matches__top {
     grid-template-columns: 1fr;
@@ -2414,6 +2449,16 @@ img {
 @media (max-width: 1000px) {
   .starters ul {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 959px) {
+  .neighbours__sample {
+    grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+  }
+
+  .neighbours__list {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -2789,7 +2834,7 @@ img {
   }
 
   .match__title {
-    font-size: 2rem;
+    font-size: min(2rem, (88vw - 177px) * 2.2 / var(--word)); /* the width of its line, and at least 2.2 letters fit into an em */
   }
 
   .match__pitch,
@@ -2867,7 +2912,19 @@ img {
 
   .seed .poster {
     flex: none;
-    width: 104px;
+    width: clamp(116px, 38vw, 176px);
+  }
+
+  .seed__text h3 {
+    font-size: min(1.85rem, (50vw - 50px) * 2.2 / var(--word)); /* the same here */
+  }
+
+  .neighbour {
+    grid-template-columns: 92px 1fr;
+  }
+
+  .neighbour .marks {
+    grid-template-columns: 92px 1fr 1fr;
   }
 
   .search__row {
@@ -2885,7 +2942,7 @@ img {
   }
 
   .starter {
-    font-size: 1.15rem;
+    font-size: min(1.15rem, 6.9vw - 7.7px); /* room for “Reincarnated” on the narrowest phones */
     gap: 9px;
   }
 

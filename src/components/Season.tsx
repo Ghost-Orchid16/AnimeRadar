@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { shows, showById, type Card } from '../data/catalogue'
-import { thisSeason, type LiveShow } from '../lib/jikan'
+import { thisSeason, type LiveShow } from '../lib/season'
 import { Facts, MarkButtons, Poster, TitleButton } from './ShowBits'
 
 type State = { status: 'waiting' } | { status: 'live'; shows: LiveShow[] } | { status: 'away'; shows: Card[] }
 
-/** If MyAnimeList can't be reached: the newest shows from our own list. */
+/** If AniList can't be reached: the newest shows from our own list. */
 const recent = () =>
   shows
     .filter((s) => s.type === 'TV')
@@ -56,8 +56,8 @@ export function Season() {
         </h2>
         <p className="section-note">
           {away
-            ? 'We couldn’t reach MyAnimeList for this season’s list, so these are recent picks from our own catalogue.'
-            : 'What’s on air in Japan right now, best rated first, straight from MyAnimeList.'}
+            ? 'We couldn’t reach AniList for this season’s list, so these are recent picks from our own catalogue.'
+            : 'What’s on TV in Japan this season, best rated first, straight from AniList.'}
           {away && (
             <button
               className="btn btn--text"
@@ -92,7 +92,7 @@ export function Season() {
                   <Facts show={s} />
                   {'genres' in s && (
                     <p className="card__why">
-                      {state.status === 'live' && (s as LiveShow).score ? `Scored ${(s as LiveShow).score!.toFixed(2)}. ` : ''}
+                      {state.status === 'live' && (s as LiveShow).score ? `Scored ${(s as LiveShow).score!.toFixed(1)}. ` : ''}
                       {(s as LiveShow).genres.slice(0, 3).join(', ')}
                     </p>
                   )}

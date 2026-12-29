@@ -30,6 +30,14 @@ function go(y: number, duration: number) {
   else window.scrollTo({ top: y, behavior: prefersStill() ? 'auto' : 'smooth' })
 }
 
+/** Scrolls to the top, and calls back once the rest of the page is out of sight. */
+export function goHome(then: () => void) {
+  const near = window.scrollY < 1 || prefersStill()
+  go(0, 1.4)
+  // By the clock: a finger or a wheel can stop it halfway, and then nothing would say that it has ended.
+  window.setTimeout(then, near ? 0 : 1450)
+}
+
 /** Scrolls to a section, allowing for the bar on top. */
 export function goTo(id: string) {
   const el = document.getElementById(id)

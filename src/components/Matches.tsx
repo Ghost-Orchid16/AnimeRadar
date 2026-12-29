@@ -1,6 +1,8 @@
-import { useRef, useState } from 'react'
+import { useRef, useState, type CSSProperties } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
+import { longestWord } from '../data/catalogue'
+import { usePitch } from '../data/pitches'
 import { summary } from '../data/steps'
 import { useLists } from '../lib/lists'
 import { isBlank, type Answers, type Match } from '../lib/match'
@@ -39,6 +41,7 @@ export function Matches({ answers, matches, onChange, onRestart }: Props) {
   // Seen and turned-down shows step aside, and the next match takes their place.
   const open = matches.filter((m) => !['seen', 'no'].includes(lists[m.show.id]?.mark ?? ''))
   const [best, ...rest] = open.slice(0, shown)
+  const pitch = usePitch(best?.show.id)
   const blank = isBlank(answers)
   const asked = summary(answers)
   const loose = !blank && best && best.percent !== null && best.percent < 60
@@ -105,12 +108,12 @@ export function Matches({ answers, matches, onChange, onRestart }: Props) {
             <article className="match glass" key={best.show.id}>
               <Poster show={best.show} className="poster--big" />
               <div className="match__body">
-                <h3 className="match__title">
+                <h3 className="match__title" style={{ '--word': longestWord(best.show.title) } as CSSProperties}>
                   <TitleButton show={best.show} />
                 </h3>
                 <Facts show={best.show} />
                 {best.percent !== null && <Meter value={best.percent} />}
-                <p className="match__pitch">{best.show.pitch}</p>
+                <p className="match__pitch">{pitch}</p>
                 <p className="match__why">{best.why}</p>
                 <Moods moods={best.show.moods} />
               </div>

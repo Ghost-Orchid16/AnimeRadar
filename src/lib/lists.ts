@@ -43,11 +43,11 @@ function put(next: Lists) {
 export function setMark(card: Card, mark: Mark | null) {
   const next = { ...store.get() }
   if (mark) {
-    const { id, title, poster, year, episodes, type, studio } = card
+    const { id, title, poster, year, episodes, starts, type, studio } = card
     next[id] = {
       mark,
       at: Date.now(),
-      ...(showById(id) ? {} : { card: { id, title, poster, year, episodes, type, studio } }),
+      ...(showById(id) ? {} : { card: { id, title, poster, year, episodes, starts, type, studio } }),
     }
   } else delete next[card.id]
   put(next)

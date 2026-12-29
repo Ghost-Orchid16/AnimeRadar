@@ -1,7 +1,8 @@
 import { useEffect, useState, type CSSProperties } from 'react'
-import { cap, largePoster, listOf, scoresFromMal, showById, smallPoster, type Card } from '../data/catalogue'
-import { liveFacts, type LiveFacts, type LiveShow } from '../lib/jikan'
+import { cap, largePoster, listOf, showById, smallPoster, type Card } from '../data/catalogue'
+import { usePitch } from '../data/pitches'
 import { surpriseMe, turnTo } from '../lib/panels'
+import { oneShow, type LiveShow } from '../lib/season'
 import { neighboursOf } from '../lib/similar'
 import { ArrowOutIcon, SparkIcon } from './Icons'
 import { Facts, MarkButtons, Moods, Poster, TitleButton } from './ShowBits'
@@ -10,30 +11,27 @@ const INTENSITY = ['Very calm', 'Easy-going', 'Somewhere in the middle', 'Intens
 const DARKNESS = ['Light', 'Some heavy moments', 'Very dark']
 const LEVEL = { new: 'Anyone, even a first anime', some: 'Anyone who has seen a few', deep: 'People who like to dig' }
 
-const votes = (n: number) =>
-  n >= 1e6 ? `${(n / 1e6).toFixed(1)} million` : n >= 1000 ? `${Math.round(n / 1000).toLocaleString('en')} thousand` : n.toLocaleString('en')
-
 export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean }) {
   const show = showById(card.id)
-  // Cards from the live season bring their own score, genres and synopsis.
-  const live: Partial<LiveShow> = show ? {} : card
-  const [facts, setFacts] = useState<LiveFacts | null>(null)
+  const pitch = usePitch(card.id)
+  // A card from the live season brings its own score, genres and synopsis. One from the watchlist has to ask for them again.
+  const [live, setLive] = useState<Partial<LiveShow>>(card)
+  const bare = !show && live.synopsis === undefined
 
   useEffect(() => {
+    if (!bare) return
     let current = true
-    liveFacts(card.id).then(
-      (f) => current && setFacts(f),
+    oneShow(card.id).then(
+      (found) => current && setLive(found),
       () => {}, // The page already shows everything it needs.
     )
     return () => {
       current = false
     }
-  }, [card.id])
+  }, [card.id, bare])
 
-  // Only a score that really came from MyAnimeList is called that.
-  const malScore = facts?.score ?? live.score ?? (scoresFromMal ? show?.score : null)
-  const synopsis = show ? null : (live.synopsis ?? facts?.synopsis)
-  const genres = show?.genres ?? live.genres ?? []
+  const { score, genres = [] } = show ?? live
+  const [digits, source] = !show ? [1, 'on AniList'] : show.average ? [1, 'average rating across anime sites'] : [2, 'on MyAnimeList']
 
   return (
     <article className="details">
@@ -65,25 +63,21 @@ export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean
             </h2>
             {show?.romaji && <p className="details__romaji">{show.romaji}</p>}
             <Facts show={show ?? card} />
-            {malScore ? (
+            {score && (
               <p className="details__score">
-                <span className="meter__num">{malScore.toFixed(2)}</span>
-                on MyAnimeList{facts?.votes ? `, from ${votes(facts.votes)} votes` : ''}
+                <span className="meter__num">{score.toFixed(digits)}</span>
+                {source}
               </p>
-            ) : (
-              show?.score && (
-                <p className="details__score">
-                  <span className="meter__num">{show.score.toFixed(1)}</span>
-                  average rating across anime sites
-                </p>
-              )
             )}
           </div>
 
-          {show && <p className="details__pitch">{show.pitch}</p>}
-          {synopsis && (
+          {show && <p className="details__pitch">{pitch}</p>}
+          {!show && live.synopsis && (
             <p className="details__pitch">
-              {synopsis} <span className="details__source">Synopsis from MyAnimeList.</span>
+              {live.synopsis}{' '}
+              <a className="details__source" href={live.page} target="_blank" rel="noreferrer">
+                Synopsis from AniList.
+              </a>
             </p>
           )}
 
