@@ -18,7 +18,7 @@ import { useSmoothScroll } from './hooks/useSmoothScroll'
 import { cardsOn, currentLists, useLists } from './lib/lists'
 import { findMatches, NO_ANSWERS, type Answers, type Match } from './lib/match'
 import { openWatchlist, surpriseMe } from './lib/panels'
-import { goTo, prefersStill } from './lib/scroll'
+import { goHome, goTo, prefersStill } from './lib/scroll'
 import { paintLogo } from './scene/inks'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
@@ -33,6 +33,7 @@ export default function App() {
   const [step, setStep] = useState(0)
   const [answers, setAnswers] = useState<Answers>(NO_ANSWERS)
   const [result, setResult] = useState<Result | null>(null)
+  const [visit, setVisit] = useState(0) // the parts that have it as their key begin again with every new one
   const saved = cardsOn(useLists(), 'saved').length
 
   const finish = (a: Answers) => {
@@ -47,6 +48,13 @@ export default function App() {
     setAnswers(NO_ANSWERS)
     setResult(null)
     change()
+  }
+  /** Everything the way it was when the site was opened. The three lists aren't kept here, so they stay. */
+  const reset = () => {
+    setStep(0)
+    setAnswers(NO_ANSWERS)
+    setResult(null)
+    setVisit((n) => n + 1)
   }
 
   // New matches push the page around, so the scroll positions are measured again before going there.
@@ -88,7 +96,7 @@ export default function App() {
       })
       return () => mm.revert()
     },
-    { scope: page },
+    { scope: page, dependencies: [visit], revertOnUpdate: true },
   )
 
   return (
@@ -98,7 +106,15 @@ export default function App() {
       </div>
 
       <header className="bar">
-        <a className="bar__logo" href="#top">
+        <a
+          className="bar__logo"
+          href="#top"
+          onClick={(e) => {
+            if (e.metaKey || e.ctrlKey) return // opens it in a new tab
+            e.preventDefault()
+            goHome(reset)
+          }}
+        >
           <Logo ref={logo} light={prefersStill() ? 1 : 0} />
         </a>
         <HeaderSearch />
@@ -152,6 +168,7 @@ export default function App() {
           closing={
             <div id="mood-match">
               <MoodMatch
+                key={visit}
                 step={step}
                 answers={answers}
                 onStep={setStep}
@@ -166,8 +183,8 @@ export default function App() {
 
         <div className="evening">
           {result && <Matches {...result} onChange={change} onRestart={restart} />}
-          <MomentPlayer />
-          <Neighbours />
+          <MomentPlayer key={`moments ${visit}`} />
+          <Neighbours key={`similar ${visit}`} />
           <Season />
         </div>
       </main>
