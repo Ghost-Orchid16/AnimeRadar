@@ -56,6 +56,9 @@ export const moodColour = (name: string) => MOODS.find((m) => m.name === name)?.
 export const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
 /** "a, b and c" */
+/** The number of letters in the longest word. Where there's little room, a title with a very long one is set smaller instead of breaking it. */
+export const longestWord = (title: string) => Math.max(...title.split(/[\s-]/).map((w) => w.length))
+
 export const listOf = (items: string[]) =>
   items.length < 2 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`
 

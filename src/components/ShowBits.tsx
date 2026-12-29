@@ -1,5 +1,5 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react'
-import { cap, isFilm, lengthLabel, moodColour, smallPoster, type Card } from '../data/catalogue'
+import { cap, isFilm, largePoster, lengthLabel, moodColour, smallPoster, type Card } from '../data/catalogue'
 import { setMark, useLists, type Mark } from '../lib/lists'
 import { openShow } from '../lib/panels'
 import { markWithNote } from '../lib/toast'
@@ -63,10 +63,17 @@ export function Meter({ value, size = 'md' }: { value: number; size?: 'md' | 'sm
 type Open = (show: Card, pressed: Element) => void
 
 /** A poster that opens the show. The title next to it does the same for keyboards and screen readers. */
-export function Poster({ show, className, onOpen = openShow }: { show: Card; className: string; onOpen?: Open }) {
+export function Poster({ show, className, large, onOpen = openShow }: { show: Card; className: string; large?: boolean; onOpen?: Open }) {
   return (
     <button className={`poster ${className}`} type="button" tabIndex={-1} aria-hidden="true" onClick={(e) => onOpen(show, e.currentTarget)}>
-      <img src={smallPoster(show.poster)} alt="" width={225} height={327} loading="lazy" decoding="async" />
+      <img
+        src={(large ? largePoster : smallPoster)(show.poster)}
+        alt=""
+        width={225}
+        height={327}
+        loading="lazy"
+        decoding="async"
+      />
     </button>
   )
 }

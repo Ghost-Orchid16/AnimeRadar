@@ -1856,9 +1856,10 @@ img {
 
 .neighbours__sample {
   display: grid;
-  grid-template-columns: minmax(170px, 230px) 1fr;
-  gap: clamp(28px, 4.4vw, 64px);
+  grid-template-columns: clamp(306px, 40vw - 198px, 338px) minmax(0, 1fr);
+  gap: clamp(28px, 7vw - 60px, 38px);
   align-items: start;
+/* The show that was looked for is the largest card, and the ones like it are a size smaller. */
   margin-top: clamp(44px, 5.5vw, 72px);
   animation: arrive 0.7s var(--ease-out);
 }
@@ -1877,20 +1878,38 @@ img {
 
 .seed__text p {
   color: var(--muted);
+  min-width: 0;
 }
+  overflow-wrap: break-word;
 
 .seed__text h3 {
   margin: 4px 0 6px;
   font-family: var(--display);
   font-weight: 400;
-  font-size: 1.85rem;
+  font-size: 2.25rem;
   line-height: 1.05;
 }
 
 .neighbours__list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(268px, 100%), 1fr));
-  gap: clamp(16px, 1.8vw, 22px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 1.2vw, 18px);
+}
+
+.neighbour {
+  --pad: 12px;
+}
+
+.neighbour .card__title {
+  font-size: 1.5rem;
+}
+
+.neighbour .marks .btn {
+  font-size: 0.87rem;
+}
+
+.neighbour .marks .btn:first-child {
+  min-width: 84px;
 }
 
 .neighbour__shared-label {
@@ -2410,6 +2429,17 @@ img {
     grid-template-columns: 1fr;
   }
 }
+@media (max-width: 1259px) {
+  .neighbours__sample {
+    grid-template-columns: minmax(0, 37.6fr) minmax(0, 62.4fr);
+    gap: 28px;
+  }
+
+  .neighbours__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 
 @media (max-width: 1000px) {
   .starters ul {
@@ -2422,6 +2452,16 @@ img {
   .bar__list {
     flex: none;
     gap: 6px;
+@media (max-width: 959px) {
+  .neighbours__sample {
+    grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+  }
+
+  .neighbours__list {
+    grid-template-columns: 1fr;
+  }
+}
+
     min-width: 44px;
     justify-content: flex-end;
   }
@@ -2867,7 +2907,19 @@ img {
 
   .seed .poster {
     flex: none;
-    width: 104px;
+    width: clamp(116px, 38vw, 176px);
+  }
+
+  .seed__text h3 {
+    font-size: min(1.85rem, (50vw - 50px) * 2.2 / var(--word)); /* the same here */
+  }
+
+  .neighbour {
+    grid-template-columns: 92px 1fr;
+  }
+
+  .neighbour .marks {
+    grid-template-columns: 92px 1fr 1fr;
   }
 
   .search__row {

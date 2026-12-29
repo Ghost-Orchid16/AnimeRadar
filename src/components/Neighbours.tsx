@@ -1,12 +1,17 @@
-import { useId, useRef, useState } from 'react'
-import { showById, smallPoster, type Show } from '../data/catalogue'
+import { useId, useRef, useState, type CSSProperties } from 'react'
+import { longestWord, shows, smallPoster, type Show } from '../data/catalogue'
+import { currentLists } from '../lib/lists'
+import { openShow } from '../lib/panels'
 import { neighboursOf, search } from '../lib/similar'
-import { goTo } from '../lib/scroll'
 import { SearchIcon } from './Icons'
 import { Facts, MarkButtons, Poster, TitleButton } from './ShowBits'
 
-/** Frieren, Haikyu!!, Cowboy Bebop, Spirited Away, Death Note, Your Name. */
-const STARTERS = [52991, 20583, 1, 199, 1535, 32281].map((id) => showById(id)!)
+/** Six much-loved shows that are easy to get into, drawn anew each time the site is opened. */
+function drawStarters(): Show[] {
+  const lists = currentLists()
+  const pool = shows.filter((s) => s.level === 'new' && (s.score ?? 0) >= 8 && lists[s.id]?.mark !== 'no')
+  return Array.from({ length: 6 }, () => pool.splice(Math.floor(Math.random() * pool.length), 1)[0])
+}
 
 export function Neighbours() {
   const [query, setQuery] = useState('')
@@ -14,6 +19,7 @@ export function Neighbours() {
   const [open, setOpen] = useState(false)
   const [active, setActive] = useState(-1)
   const [missed, setMissed] = useState('')
+  const [starters] = useState(drawStarters)
   const input = useRef<HTMLInputElement>(null)
   const listId = useId()
   const found = open ? search(query) : []
@@ -131,10 +137,10 @@ export function Neighbours() {
       {seed ? (
         <div className="neighbours__sample" key={seed.id}>
           <div className="seed glass">
-            <Poster show={seed} className="seed__poster" />
+            <Poster show={seed} className="seed__poster" large />
             <div className="seed__text">
               <p>Because you loved</p>
-              <h3>
+              <h3 style={{ '--word': longestWord(seed.title) } as CSSProperties}>
                 <TitleButton show={seed} />
               </h3>
               <button className="btn btn--text" type="button" onClick={clear}>
@@ -169,16 +175,9 @@ export function Neighbours() {
             Or start from one of these
           </p>
           <ul aria-labelledby="starters-label">
-            {STARTERS.map((s) => (
+            {starters.map((s) => (
               <li key={s.id}>
-                <button
-                  className="starter glass"
-                  type="button"
-                  onClick={() => {
-                    pick(s)
-                    goTo('similar')
-                  }}
-                >
+                <button className="starter glass" type="button" onClick={(e) => openShow(s, e.currentTarget)}>
                   <img src={smallPoster(s.poster)} alt="" width={225} height={327} loading="lazy" />
                   {s.title.replace(/: Beyond.*/, '')}
                 </button>
