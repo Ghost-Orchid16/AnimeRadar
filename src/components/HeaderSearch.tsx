@@ -2,7 +2,7 @@ import { flushSync } from 'react-dom'
 import { useEffect, useId, useRef, useState, type CSSProperties } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
-import { isFilm, smallPoster, type Show } from '../data/catalogue'
+import { isFilm, lengthLabel, smallPoster, type Show } from '../data/catalogue'
 import { openShow } from '../lib/panels'
 import { prefersStill } from '../lib/scroll'
 import { search } from '../lib/similar'
@@ -171,7 +171,7 @@ export function HeaderSearch() {
             <span>
               {s.title}
               <small>
-                {s.year}, {isFilm(s) ? 'film' : `${s.episodes} episodes`}
+                {s.year}, {isFilm(s) ? 'film' : lengthLabel(s)}
               </small>
             </span>
           </li>

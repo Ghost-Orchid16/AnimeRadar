@@ -1700,6 +1700,11 @@ img {
   line-height: 1.6;
 }
 
+.match__pitch:empty,
+.details__pitch:empty {
+  min-height: 8lh; /* its place, for the moment until it has come */
+}
+
 .match__why {
   max-width: 34ch;
   font-family: var(--display);
@@ -1854,12 +1859,12 @@ img {
   background: #3a3055;
 }
 
+/* The show that was looked for is the largest card, and the ones like it are a size smaller. */
 .neighbours__sample {
   display: grid;
   grid-template-columns: clamp(306px, 40vw - 198px, 338px) minmax(0, 1fr);
   gap: clamp(28px, 7vw - 60px, 38px);
   align-items: start;
-/* The show that was looked for is the largest card, and the ones like it are a size smaller. */
   margin-top: clamp(44px, 5.5vw, 72px);
   animation: arrive 0.7s var(--ease-out);
 }
@@ -1873,14 +1878,14 @@ img {
 }
 
 .seed__text {
+  min-width: 0;
   padding: 0 6px 4px;
+  overflow-wrap: break-word;
 }
 
 .seed__text p {
   color: var(--muted);
-  min-width: 0;
 }
-  overflow-wrap: break-word;
 
 .seed__text h3 {
   margin: 4px 0 6px;
@@ -2424,11 +2429,6 @@ img {
 
 /* ---------- Smaller screens ---------- */
 
-@media (max-width: 1100px) {
-  .matches__top {
-    grid-template-columns: 1fr;
-  }
-}
 @media (max-width: 1259px) {
   .neighbours__sample {
     grid-template-columns: minmax(0, 37.6fr) minmax(0, 62.4fr);
@@ -2440,6 +2440,11 @@ img {
   }
 }
 
+@media (max-width: 1100px) {
+  .matches__top {
+    grid-template-columns: 1fr;
+  }
+}
 
 @media (max-width: 1000px) {
   .starters ul {
@@ -2447,11 +2452,6 @@ img {
   }
 }
 
-/* The bookmark and its number are enough where the bar gets tight. */
-@media (max-width: 920px), (max-height: 560px) {
-  .bar__list {
-    flex: none;
-    gap: 6px;
 @media (max-width: 959px) {
   .neighbours__sample {
     grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
@@ -2462,6 +2462,11 @@ img {
   }
 }
 
+/* The bookmark and its number are enough where the bar gets tight. */
+@media (max-width: 920px), (max-height: 560px) {
+  .bar__list {
+    flex: none;
+    gap: 6px;
     min-width: 44px;
     justify-content: flex-end;
   }
@@ -2829,7 +2834,7 @@ img {
   }
 
   .match__title {
-    font-size: 2rem;
+    font-size: min(2rem, (88vw - 177px) * 2.2 / var(--word)); /* the width of its line, and at least 2.2 letters fit into an em */
   }
 
   .match__pitch,
@@ -2937,7 +2942,7 @@ img {
   }
 
   .starter {
-    font-size: 1.15rem;
+    font-size: min(1.15rem, 6.9vw - 7.7px); /* room for “Reincarnated” on the narrowest phones */
     gap: 9px;
   }
 

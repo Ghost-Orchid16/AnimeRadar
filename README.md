@@ -25,15 +25,18 @@ intensity, darkness, how approachable it is, themes and a short, plain descripti
 npm run enrich
 ```
 
-This looks every id up on MyAnimeList through the [Jikan API](https://jikan.moe) (about four minutes, because of its
-rate limit), adds the poster, year, studio, episodes and score, and writes `src/data/catalogue.json`. If an id
-belongs to a different title, the script says which one and writes nothing.
+This looks every id up in two public collections. The year, studio, episodes and score are MyAnimeList's own, from a
+[daily copy](https://github.com/LeoRigasaki/Anime-dataset) of its numbers; the posters and other titles come from the
+[anime-offline-database](https://github.com/manami-project/anime-offline-database), which also fills in the few shows
+missing from the first. What both get wrong or leave out is put right in `catalogue/corrections.json`. If an id belongs
+to a different title, the script says which one and writes nothing.
 
-`npm run enrich -- --offline` takes the same facts from the
-[anime-offline-database](https://github.com/manami-project/anime-offline-database) instead. The file in the repository
-was made this way, so its scores are averages across several anime sites rather than MyAnimeList's own.
+It writes `src/data/catalogue.json`, and the descriptions to `src/data/pitches.json`. They are two files because the
+descriptions are the bigger half: the page shows up without them, and they follow right after it.
 
-The season list is fetched live from Jikan when a visitor gets near it, and falls back to recent shows from the catalogue.
+The season list is fetched live from [AniList](https://docs.anilist.co) when a visitor gets near it, and falls back to
+recent shows from the catalogue. AniList's API is free for sites that don't make money, see its
+[terms](https://docs.anilist.co/guide/terms-of-use).
 
 ## The artwork
 
@@ -45,9 +48,10 @@ The scripts that made them are in `art`, with instructions at the top of each fi
 
 ## Credits
 
-- Posters and the season list: [MyAnimeList](https://myanimelist.net), through Jikan.
-- Years, studios, episode counts and scores in `src/data/catalogue.json`: anime-offline-database, under the
-  [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). That file stays under the same licence.
+- Posters, years, studios, episode counts and scores: [MyAnimeList](https://myanimelist.net), in part through the
+  anime-offline-database, which is under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+  `src/data/catalogue.json` stays under the same licence.
+- The season list, with its covers and synopses: [AniList](https://anilist.co).
 - Fonts: Instrument Serif, Zen Kaku Gothic New and Shippori Mincho B1, all under the SIL Open Font License.
 
 AnimeRadar is a fan project and isn't affiliated with any of these.

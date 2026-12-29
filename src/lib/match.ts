@@ -1,4 +1,4 @@
-import { cap, duration, isFilm, listOf, shows, totalMinutes, type Mood, type Show } from '../data/catalogue'
+import { cap, duration, episodeCount, isFilm, listOf, shows, totalMinutes, type Mood, type Show } from '../data/catalogue'
 import { currentLists, type Lists } from './lists'
 import { likeness } from './similar'
 
@@ -155,6 +155,7 @@ const PHRASE: Record<string, string | null> = {
   'geek life': 'geek life', 'making amends': 'making amends', 'kingdom building': 'building a kingdom', revolution: 'a revolution',
   rebellion: 'a rebellion', conspiracy: 'a conspiracy', 'post-apocalypse': 'a ruined world', dystopia: 'a broken future', internet: 'the early internet',
   mentors: 'a good teacher', childhood: 'being a kid', Miyazaki: null, legends: 'legendary heroes',
+  villainess: 'a villainess', 'non-human hero': 'a hero who isn’t human', 'love triangle': 'a love triangle', disaster: 'a disaster',
 }
 
 const phrases = (s: Show) =>
@@ -198,21 +199,21 @@ function whyItFits(s: Show, a: Answers, i: number): string {
 
 /** One practical remark: first anything that doesn't fit, then something useful. */
 function practical(s: Show, a: Answers): string | null {
-  const n = s.episodes ?? 0
+  const n = episodeCount(s)
   if (a.dark && a.dark < s.dark) return s.dark === 3 ? 'Be warned, it gets very dark.' : 'It does have a few heavy moments.'
   if (a.genres.length && a.moods.some((m) => s.moods.includes(m)) && !a.genres.some((g) => s.genres.includes(g)))
     return `It’s outside the ${a.genres.length > 1 ? 'genres' : 'genre'} you picked, though.`
   if (a.length && a.length !== lengthOf(s)) {
     if (isFilm(s)) return `It’s a film, so shorter than you had in mind.`
     const longer = LENGTHS.indexOf(lengthOf(s)) > LENGTHS.indexOf(a.length)
-    return `At ${n} episodes it’s ${longer ? 'longer' : 'shorter'} than you had in mind.`
+    return `At ${n} episode${s.episodes === 1 ? '' : 's'} it’s ${longer ? 'longer' : 'shorter'} than you had in mind.`
   }
   if (a.era && a.era !== eraOf(s.year)) return `It’s from ${s.year}, a little outside the years you picked.`
   if (a.experience === 'first' && s.level !== 'new') return 'It asks for a bit of patience if it’s your first.'
   if (a.length === 'evening') return `It’s all over in ${duration(totalMinutes(s))}.`
   if (a.length === 'weekend') return `${n} episodes, so a weekend covers it.`
   if (a.length === 'weeks') return `${n} episodes should last you a few weeks.`
-  if (a.length === 'long') return `With ${n.toLocaleString('en')} episodes, it’ll keep you company for a good while.`
+  if (a.length === 'long') return `With ${n} episodes, it’ll keep you company for a good while.`
   if (a.experience === 'first' && s.level === 'new') return 'A very good place to start.'
   if (a.experience === 'lots' && s.level === 'deep') return 'There’s a fair chance you haven’t seen it.'
   return null
