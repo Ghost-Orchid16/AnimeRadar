@@ -1,4 +1,4 @@
-import { draw, FIELD, LONG, opensAt, REST } from './circle'
+import { draw, FIELD, LONG, opensAt, pace, REST } from './circle'
 
 /*
   The loading screen. This file is built on its own and put into index.html (see
@@ -31,8 +31,8 @@ type News = 'soon' | 'opening' | 'gone'
 const MOST = 3840 * 2160 // canvas pixels
 const LATE = 40 // milliseconds between two frames
 const SLOW = 10_000 // milliseconds until it says why it takes so long
-const STUCK = 6000 // the most it can take to open, whatever has gone wrong
-const NEWS: [News, number][] = [ // seconds after it begins to open
+const STUCK = 8000 // the most it can take to open, whatever has gone wrong
+const NEWS: [News, number][] = [ // seconds of the story after it begins to open
   ['soon', -0.3],
   ['opening', 0],
   ['gone', LONG],
@@ -55,7 +55,7 @@ function play(canvas: HTMLCanvasElement | OffscreenCanvas, tell: (news: News) =>
   const frame = (now: number) => {
     const spent = last && now - last
     last = now
-    t += Math.min(spent, 66) / 1000 // a long stop holds it up, instead of making it jump
+    t += (Math.min(spent, 66) / 1000) * pace(t, open) // a long stop holds it up, instead of making it jump
     if (spent > LATE && ++late % 6 === 0 && size.density > 0.7) {
       size.density *= 0.7 // too much for this device
       fit()
@@ -133,7 +133,6 @@ function show() {
     canvas.style.background = 'none'
   }
   const begin = () => {
-    window.clearTimeout(slow)
     note.remove()
     bare()
     bar.content = sky
@@ -203,6 +202,7 @@ function show() {
     open() {
       if (ready) return
       ready = true
+      window.clearTimeout(slow)
       obey({ ready })
       watch()
     },

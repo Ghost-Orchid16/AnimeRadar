@@ -263,9 +263,9 @@ export function SkyScene({ opening, closing, panes, onLight }: Props) {
         // Once, on load: the view settles as the loading screen opens, and the title rises into place.
         const arrive = gsap
           .timeline({ paused: true, defaults: { lazy: false } }) // or GSAP can forget where they start, and the words show at once
-          .fromTo('.scenery', { scale: 1.14 }, { scale: 1, duration: 2, ease: 'power3.out', clearProps: 'transform' }, 0.3)
-          .from('.sky__title .line > span', { yPercent: 135, duration: 1.2, ease: 'expo.out', stagger: 0.1 }, 0.97)
-          .from('.sky__lede, .sky__actions, .sky__kana', { y: 16, opacity: 0, duration: 1, ease: 'power3.out', stagger: 0.08 }, 1.28)
+          .fromTo('.scenery', { scale: 1.14 }, { scale: 1, duration: 2.8, ease: 'power3.out', clearProps: 'transform' }, 0.5)
+          .from('.sky__title .line > span', { yPercent: 135, duration: 1.2, ease: 'expo.out', stagger: 0.1 }, 1.55)
+          .from('.sky__lede, .sky__actions, .sky__kana', { y: 16, opacity: 0, duration: 1, ease: 'power3.out', stagger: 0.08 }, 1.95)
         inView.then(() => arrive.play())
       })
 

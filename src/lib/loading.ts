@@ -5,7 +5,7 @@
 
 const PATIENCE = 2000 // milliseconds the words and the picture wait for the moving scene
 
-/** Resolves when the site comes into view, through a window that opens in about a second. */
+/** Resolves when the site comes into view, through a window that opens in about two seconds. */
 export const inView = window.loading?.opening ?? Promise.resolve()
 
 /** Resolves when nothing covers it any more. */

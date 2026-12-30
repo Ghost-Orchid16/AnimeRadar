@@ -20,11 +20,11 @@ const PALE = '#fffbe6' // gold that has just been lit
 const BEAM = '#6fa9f7'
 const RED = '#ee4128'
 
-// The story, in seconds.
+// The story, in seconds of its own: pace() tells it slower than that.
 const START = 0.16 // the beam sets off, drawing
 const ROUND = 1.06 // it has been round once
 const LOCK = 1.62 // and has found the dot on its second round
-const OPEN = 1.92 // the earliest the sun can open
+const WAIT = 1.92 // from here on it turns by itself, until the site is ready
 export const LONG = 1.05 // how long the way through takes
 export const REST = 2 // a good moment for a still
 
@@ -33,8 +33,8 @@ const LOOK = 150 // the beam
 const WORD = 10 // the ring with the name
 const STAR = 16 // the star, the other way
 const GATHER = 0.6 // seconds it takes to get to that speed
-const SHORT = 0.5 // a wait that is over before anybody has noticed it
-const DART = 0.32 // seconds the beam takes to its last find, once the site is ready
+const LEAST = 0.5 // seconds it does that for, however early the site is ready
+const DART = 0.6 // seconds the beam takes to its last find, once the site is ready
 const BEAT = 0.06 // between that and the opening
 
 const EYE = 1500 // how far away the eye is
@@ -58,24 +58,27 @@ const blend = (a: string, b: string, t: number) => {
   return `rgb(${rgb(a).map((v, i) => Math.round(mix(v, to[i], t)))})`
 }
 
-/** When it opens if the site is ready at t: not before its story is told, and not without finding the dot once more after a wait. */
-export const opensAt = (t: number) => (t < OPEN ? OPEN : t < OPEN + SHORT ? t : t + DART + BEAT)
+/** How fast the story goes on at t. Drawing the circle and flying through it take their time. */
+export const pace = (t: number, open: number) => (t < LOCK ? 0.7 : t < open ? 1 : 0.55)
+
+/** When it opens if the site is ready at t: not before the circle has been seen turning, and not without finding the dot once more. */
+export const opensAt = (t: number) => Math.max(t, WAIT + LEAST) + DART + BEAT
 
 /** Seconds it has been turning at full speed while waiting. It gathers way first, and keeps going when it opens. */
 const waited = (t: number, open: number) => {
-  const x = Math.max(0, Math.min(t, open) - OPEN)
+  const x = Math.max(0, Math.min(t, open) - WAIT)
   return (x < GATHER ? x ** 2 / (2 * GATHER) : x - GATHER / 2) + Math.min(1, x / GATHER) * Math.max(0, t - open)
 }
 
-/** The last find after a wait. Never, if there was none. */
-const foundAt = (open: number) => (open > OPEN + SHORT ? open - BEAT : Infinity)
+/** The last find, right before it opens. */
+const foundAt = (open: number) => open - BEAT
 
 /** How far the beam has gone past the dot since the first find. */
 const past = (t: number, open: number) => {
   const found = foundAt(open)
   const free = (LOOK + STAR) * waited(Math.min(t, found), open)
   if (t < found - DART) return free
-  const goal = 360 * Math.ceil(((LOOK + STAR) * waited(found - DART, open) + 60) / 360) // the next round, if this one is all but over
+  const goal = 360 * Math.ceil(((LOOK + STAR) * waited(found - DART, open) + 120) / 360) // the next round, if this one is all but over
   return mix(free, goal, at(t, found - DART, found) ** 2.2)
 }
 
@@ -94,7 +97,7 @@ const sinceFind = (t: number, open: number) => {
   const found = foundAt(open)
   if (t >= found) return t - found
   const rounds = Math.floor(past(t, open) / 360)
-  return t - (rounds ? OPEN + GATHER / 2 + (360 * rounds) / (LOOK + STAR) : LOCK)
+  return Math.max(0, t - (rounds ? WAIT + GATHER / 2 + (360 * rounds) / (LOOK + STAR) : LOCK)) // the last sweep gets there sooner
 }
 
 /** When the beam first gets to something at this angle on a turning ring. */
@@ -133,7 +136,8 @@ export function draw(c: Pen, w: number, h: number, t: number, open: number) {
   // How large it is: a breath in, then past the corners of the screen.
   const fly = at(q, 0.15, LONG)
   const breath = 1 - 0.0375 * (1 - Math.cos(Math.PI * at(q, 0, 0.17)))
-  const through = Math.exp(mix(Math.log(breath), Math.log((cover / 66) * 1.06), 0.32 * fly ** 1.5 + 0.68 * fly ** 3))
+  const way = 0.5 * fly ** 1.4 + 0.5 * fly * fly * (3 - 2 * fly) // even, and softer towards the end
+  const through = Math.exp(mix(Math.log(breath), Math.log((cover / 66) * 1.06), way))
   const jolt = first < 0 ? 1 : 1 + 0.05 * (1 - out4(at(first, 0, 0.32)))
   const nearer = mix(Math.min(1.5, (0.87 * w) / (964 * S)), 1, inOut(at(t, 0.5, 1.58)))
   const k = through * jolt * nearer
@@ -320,7 +324,7 @@ export function draw(c: Pen, w: number, h: number, t: number, open: number) {
       const wave = at(find, 0, 0.7)
       const r = mix(31, 128, out3(wave))
       if (wave < 1) fill(RED, [disc(r), disc(r - 11 * (1 - wave) - 0.5)], 1 - wave)
-      fill(RED, [disc(31 * mix(t < OPEN ? 0.5 : 0.8, 1, back(at(find, 0, 0.3), 3.2)))])
+      fill(RED, [disc(31 * mix(t < WAIT ? 0.5 : 0.8, 1, back(at(find, 0, 0.3), 3.2)))])
     })
   }
 
