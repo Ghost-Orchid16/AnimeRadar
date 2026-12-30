@@ -2,6 +2,7 @@ import { Program, texture } from './gl'
 import painting from './painting.json'
 import { SCENE_FRAG, SCREEN_VERT } from './shaders'
 import type { Dolly, View } from './view'
+import { afterOpening } from '../lib/loading'
 
 /*
   The painting in one graphics context: its pictures, and the one pass that
@@ -254,4 +255,4 @@ export class Landscape {
 }
 
 let turn: Promise<unknown> = Promise.resolve()
-const uploadTurn = () => (turn = turn.then(() => new Promise((r) => requestAnimationFrame(r))))
+const uploadTurn = () => (turn = turn.then(afterOpening).then(() => new Promise((r) => requestAnimationFrame(r))))
