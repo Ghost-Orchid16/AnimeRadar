@@ -9,6 +9,7 @@ import painting from '../scene/painting.json'
 import { Scene } from '../scene/Scene'
 import { lightAt, viewAt } from '../scene/view'
 import { isPopping } from '../hooks/usePopOut'
+import { afterOpening, inView, showSite, uncovered } from '../lib/loading'
 import { isLocked, prefersSolid, prefersStill } from '../lib/scroll'
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
@@ -70,8 +71,13 @@ export function SkyScene({ opening, closing, panes, onLight }: Props) {
   }, [flat, late])
 
   useEffect(() => {
-    if (prefersStill()) return
     const el = root.current!
+    if (prefersStill()) {
+      showSite(el.querySelector<HTMLImageElement>('.sky__evening')!)
+      return
+    }
+    let settled = () => {}
+    showSite(el.querySelector<HTMLImageElement>('.sky__still')!, new Promise((resolve) => (settled = resolve)))
     const stage = el.querySelector<HTMLElement>('.scenery')!
     const open = el.querySelector<HTMLElement>('.sky__copy--open')!
     const close = el.querySelector<HTMLElement>('.sky__copy--close')!
@@ -94,13 +100,18 @@ export function SkyScene({ opening, closing, panes, onLight }: Props) {
       page.classList.remove('is-live')
       dull() // it has nothing left to follow
       setFlat(true)
+      settled()
     }
     const show = async () => {
       page.classList.remove('is-live', 'has-lens')
       placeStills.current()
-      if ((await s!.load()) && !stopped) page.classList.add('is-live')
+      const loaded = await s!.load()
+      await afterOpening()
+      if (!loaded || stopped) return
+      draw(gsap.ticker.time, 0) // or it would fade in empty
+      page.classList.add('is-live')
     }
-    // The glass comes a little later. It is a second painter with pictures of its own, and nobody needs it at the top of the page.
+    // The glass comes once the page has settled. It is a second painter with pictures of its own, and nobody needs it at the top of the page.
     const glaze = async () => {
       if (prefersSolid()) return
       try {
@@ -167,11 +178,14 @@ export function SkyScene({ opening, closing, panes, onLight }: Props) {
         document.fonts.ready.then(placeWords)
         await show()
         if (stopped) return
-        gsap.ticker.add(tick)
+        settled()
         ro.observe(stage)
         moved.observe(evening)
-        glazing = window.setTimeout(glaze, 600)
         if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) window.addEventListener('pointermove', look)
+        await uncovered // until then one picture is enough
+        if (stopped) return
+        gsap.ticker.add(tick)
+        glazing = window.setTimeout(glaze, 1500)
       } catch (err) {
         console.warn('The moving scene could not start, so the still pictures stay.', err)
         if (!stopped) giveUp()
@@ -246,16 +260,13 @@ export function SkyScene({ opening, closing, panes, onLight }: Props) {
           // Nothing moves in the last stretch: the finished scene holds while the page moves on.
           .set({}, {}, 1)
 
-        // The title rises into place once, on load.
-        gsap.from('.sky__title .line > span', { yPercent: 110, duration: 1.2, ease: 'expo.out', stagger: 0.1, delay: 0.2 })
-        gsap.from('.sky__lede, .sky__actions, .sky__kana', {
-          y: 16,
-          opacity: 0,
-          duration: 1,
-          ease: 'power3.out',
-          stagger: 0.08,
-          delay: 0.55,
-        })
+        // Once, on load: the view settles as the loading screen opens, and the title rises into place.
+        const arrive = gsap
+          .timeline({ paused: true, defaults: { lazy: false } }) // or GSAP can forget where they start, and the words show at once
+          .fromTo('.scenery', { scale: 1.14 }, { scale: 1, duration: 2.8, ease: 'power3.out', clearProps: 'transform' }, 0.5)
+          .from('.sky__title .line > span', { yPercent: 135, duration: 1.2, ease: 'expo.out', stagger: 0.1 }, 1.55)
+          .from('.sky__lede, .sky__actions, .sky__kana', { y: 16, opacity: 0, duration: 1, ease: 'power3.out', stagger: 0.08 }, 1.95)
+        inView.then(() => arrive.play())
       })
 
       return () => mm.revert()

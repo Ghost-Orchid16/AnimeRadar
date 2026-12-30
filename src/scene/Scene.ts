@@ -63,6 +63,7 @@ export class Scene {
   private progress = 0
   private light = 0
   private waiting = true
+  private fresh = true // nothing has been painted with these pictures yet
   private next: Shot | null = null // the picture it is painting strips of
   private row = 0 // of its next strip
   private frames = 0
@@ -129,7 +130,7 @@ export class Scene {
     this.petals.use()
     this.petals.vec4s('uSeeds', this.scatter)
     this.light = first
-    this.waiting = true
+    this.waiting = this.fresh = true
     this.next = null
     return true
   }
@@ -160,7 +161,8 @@ export class Scene {
   }
 
   resize() {
-    const box = this.canvas.getBoundingClientRect() // clientWidth is rounded, which can make the canvas a pixel too large and a little blurred
+    // Both canvases have this size, but the landscape itself may be on the move. clientWidth is rounded, which can make them a pixel too large and a little blurred.
+    const box = this.front.getBoundingClientRect()
     const w = box.width || 1
     const h = box.height || 1
     this.size = { w, h }
@@ -277,6 +279,7 @@ export class Scene {
   private paintLand(shot: Shot, hurry: boolean) {
     const { gl, parts, sheet } = this
     const { width, height } = this.canvas
+    if (this.fresh) return this.paintFirst(shot)
     if (parts === 1) {
       this.next = null
       this.land.paint(shot, width, height)
@@ -312,6 +315,30 @@ export class Scene {
     gl.bindFramebuffer(gl.FRAMEBUFFER, null)
     gl.viewport(0, 0, width, height)
     return shown
+  }
+
+  /** Paints the first picture at once, but strip by strip, and times it: a slow device needn't be late first to get its parts. */
+  private paintFirst(shot: Shot) {
+    this.fresh = false
+    const { gl } = this
+    const { width, height } = this.canvas
+    const strip = Math.ceil(height / PARTS)
+    const done = () => {
+      gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4)) // has to wait until everything is painted
+      return performance.now()
+    }
+    let from = 0
+    gl.enable(gl.SCISSOR_TEST)
+    for (let i = 0; i < PARTS; i++) {
+      gl.scissor(0, i * strip, width, strip)
+      this.land.paint(shot, width, height)
+      if (i) gl.flush()
+      else from = done() // the first one also waits for the pictures
+    }
+    gl.disable(gl.SCISSOR_TEST)
+    this.paceInOne = ((done() - from) * PARTS) / (PARTS - 1)
+    this.parts = Math.min(PARTS, Math.ceil(this.paceInOne / LATE) || 1)
+    return shot
   }
 
   /** Paints in more parts while the frames arrive late, and in fewer once they have been on time for a while. */

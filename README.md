@@ -46,6 +46,9 @@ The browser only layers them, fades between times of day, and adds wind, driftin
 page, `src/scene/Glass.ts` bends that landscape through every element with the class `glass`, the way a lens would.
 The scripts that made them are in `art`, with instructions at the top of each file. The site doesn't need them.
 
+The loading screen in `src/opening` is drawn by the browser alone. The build puts it into `index.html` itself, so it is
+there before anything else has loaded, and it opens once the first view is complete.
+
 ## Credits
 
 - Posters, years, studios, episode counts and scores: [MyAnimeList](https://myanimelist.net), in part through the
