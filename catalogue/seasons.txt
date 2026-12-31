@@ -615,7 +615,7 @@ Dominion | 1151 | 1152
 Nurse Witch Komugi | 615 | 921
 Jubei-chan the Ninja Girl: Secret of the Lovely Eyepatch | 635 | 636
 Yes! Precure 5 | 1932 | 3692
-Onegai My Melody | 2489 | 4114 | 5520
+Onegai My Melody | 2489 | 4114 | 5520 | 5938
 Knights of the Zodiac: Saint Seiya | 36040 | 52273 | 53748
 Knight Hunters | 447 | 446
 Hey, Your Cat Ears Are Showing! | 38217 | 39380
@@ -691,6 +691,7 @@ Haitai Nanafa | 15043 | 17727
 Gatchaman | 2389 | 6374 | 6375
 Ketsuekigata-kun! | 17731 | 28207 | 31566 | 32274
 LBX: Little Battlers eXperience | 7081 | 12651 | 17917
+Spellbound! Magical Princess Lilpri | 8206 | 31068
 Future GPX Cyber Formula | 1391 | 1392 | 1393 | 1394 | 1395
 Throne of Seal | 51335 | 52684
 Maya the Bee | 2571 | 8373
@@ -808,3 +809,38 @@ Apotheosis | 52949 | 57264 | 62703
 Qin's Moon: Hundred Steps Flying Sword | 9806 | 11841 | 11835 | 15905 | 29936 | 39023
 Mashin Eiyuuden Wataru | 3837 | 4807 | 3432
 The Magic Chef of Ice and Fire | 50581 | 53477
+Capsules | 50458 | 57233
+The Soul of Soldier Master | 50565 + 54261
+Tales of Dark River | 51727 + 58681
+The Sword Immortal Is Here | 51864 | 57906
+Space Pirate Mito | 2699 | 2700
+Meow Meow Japanese History | 32572 | 35302 | 37369 | 39356 | 41404
+Immortality | 50444 | 55684 | 58448 | 59398 | 62911
+Bomberman B-Daman Bakugaiden | 1672 | 1673
+Lord of the Universe | 39191 | 41210 | 48480
+The Great Ruler | 55151 | 61556
+Star of the Giants | 5834 | 15875 | 16486
+Maple Town | 2223 | 5203
+Yin Yang Shi: Ping An Wu Yu | 37641 | 40568 | 51183
+Tomb of Fallen Gods | 51861 | 59434 | 61921
+Battle Spirits: Sword Eyes | 14913 | 19877
+Rilu Rilu Fairilu: Yousei no Door | 34754 | 34927 | 37328
+Fuuma no Kojirou: Yasha-hen | 4854 | 4855 | 4856
+The Peak of True Martial Arts | 50647 | 55130 | 57351
+Great Journey of Teenagers | 38918 | 40732 + 50629 | 56787 | 60561
+Astral Sutra | 47044 | 51941
+Big Brother | 54123 | 57442 | 61730 | 61753 | 64394
+Barbapapa | 2823 | 19959 | 2824
+Sword Dynasty | 36996 | 37058
+Sword of Coming | 59389 | 62728
+Ariel Visual | 2839 | 2837
+Beyond Time's Gaze | 62340 | 64398
+Bernard | 12145 | 25965 | 25967
+The Island of Siliang | 41918 | 56216
+Shounen Ashibe: Go! Go! Goma-chan | 32571 | 34979 | 37368 | 39457
+Larva | 31534 | 31673 | 31674
+Seizei Ganbare! Mahou Shoujo Kurumi | 35510 | 38175 | 42482
+JX Online 3: The Adventure of Shen Jianxin | 39419 | 44078 | 44079 + 53206
+Purple River | 44389 | 62117
+Garugaku.: Sei Girls Square Gakuin | 41381 | 50495
+Legend of Xianwu | 52522 | 56717
