@@ -780,6 +780,8 @@
 4197 | Blue Dragon: Trials of the Seven Shadows
 42359 | Rakshasa Street 2 Remake
 55790 | Rakshasa Street 3
+59969 | Rakshasa Street 4
+62958 | Rakshasa Street 5
 13145 | Cardfight!! Vanguard Asia Circuit
 15611 | Cardfight!! Vanguard Link Joker
 21729 | Cardfight!! Vanguard Legion Mate
@@ -1024,28 +1026,145 @@
 21851 | Tesagure! Bukatsumono Encore
 28835 | Tesagure! Bukatsumono Spin-off: Purupurun Sharumu to Asobou
 2717 | The Galaxy Railways II
+34552 | Dream Festival! R
 6149 | Chibi Maruko-chan (1995)
+771 | Ginyuu Mokushiroku Meine Liebe Wieder
 49571 | Swallowed Star 2nd Season
 56523 | Swallowed Star 3rd Season
 56524 | Swallowed Star 4th Season
+39078 | Aikatsu Friends!: Kagayaki no Jewel
+1736 | B'T X Neo
+1886 | Fushigiboshi no☆Futagohime Gyu!
+423 | Stratos 4 Advance
+60425 | 0 Years Old Child Starting Dash Story Season 2
+60415 | Left-Hand Layup! Season 2
+56135 | UniteUp! -Uni:Birth-
+1864 | Loving Angel Angelique: Radiant Tomorrow
+20267 | Wooser's Hand-to-Mouth Life: Awakening Arc
+29017 | Wooser's Hand-to-Mouth Life: Phantasmagoric Arc
+37990 | Gurazeni: Money Pitch Season 2
+30039 | Future Card Buddyfight Hundred
+32785 | Future Card Buddyfight Triple D
+34836 | Future Card Buddyfight X
+37611 | Future Card Buddyfight Battsu: All-Star Fight
+37739 | Future Card Buddyfight Ace
+40957 | True Cooking Master Boy 2nd Season
 332 | Magical Circle Guru Guru 2
+2706 | Bakusou Kyoudai Let's & Go WGP
+2709 | Bakusou Kyoudai Let's & Go MAX
+55762 | Monster But Wild 2nd Season
 5832 | Tiger Mask Nisei
+35818 | Love Rice 2
+37388 | Fist of the Blue Sky: Regenesis 2nd Season
+48537 | Memory of Chang'an 2nd Season
+36544 | Black and White Warriors
+49208 | Black and White Warriors 3
+42956 | God Troubles Me 2nd Season
+50401 | God Troubles Me 3rd Season
+53449 | God Troubles Me 4th Season
 6374 | Eagle Riders
 6375 | Eagle Riders (2)
+10348 | Fireball Charming
+36166 | Fireball Humorous
+17727 | Haitai Nanafa Season 2
+28207 | Ketsuekigata-kun! Season 2
+31566 | Ketsuekigata-kun! Season 3
+32274 | Ketsuekigata-kun! Season 4
+12651 | LBX: Little Battlers eXperience Season 2
+17917 | Danball Senki Wars
 1392 | Future GPX Cyber Formula 11
 1393 | Future GPX Cyber Formula Zero
 1394 | Future GPX Cyber Formula Saga
 1395 | Future GPX Cyber Formula Sin
 52684 | Throne of Seal 2nd Season
 8373 | The New Adventures of Honeybee Maya
+35303 | Furusato Meguri: Nippon no Mukashibanashi
+3738 | Usavich II
+5397 | Usavich III
+10513 | Usavich IV
+16347 | Usavich V
+2565 | Jungle Taitei: Susume Leo!
+3501 | Sisters of Wellber Zwei
+2620 | Spider Riders: Resurrected Sun
+36196 | Kaiju Girls: Season 2
 44068 | Legend of Exorcism 2nd Season
+58302 | The iDOLM@STER Shiny Colors Season 2
+57575 | Agate 2
+12715 | The Hakkenden: Legend of the Dog Warriors Part 2
+53905 | Love Between Fairy and Devil Part 2
+61561 | Love Between Fairy and Devil 2
+2518 | Masuda Kousuke Gekijou: Gag Manga Biyori Season 2
+4056 | Masuda Kousuke Gekijou: Gag Manga Biyori Season 3
+7761 | Masuda Kousuke Gekijou: Gag Manga Biyori + (2010)
+60446 | Gag Manga Biyori Go
+2153 | Saint Beast: Angel Chronicles
+59458 | Duel Masters LOST: Gekka no Shinigami
+61119 | Duel Masters LOST: Boukyaku no Taiyou
+15547 | B-Daman Fireblast
+41528 | Stellar Transformation 2
+49386 | Stellar Transformation 3rd Season
+50667 | Stellar Transformation Season 4
+51769 | Stellar Transformation 5th Season
+60787 | Stellar Transformation 6th Season
+62718 | Stellar Transformation Final Season
+1882 | Sasami Magical Girls Club 2
+1277 | Ys II: Castle in the Heavens
+960 | Legend of the Condor Hero II
+5854 | Legend of the Condor Hero III
+59274 | T.P BON Season 2
+42266 | Martial Universe 2
+49570 | Martial Universe 3
+57183 | Martial Universe 4
+60541 | Martial Universe 5
+62249 | Martial Universe 6
+62717 | Martial Universe 7th Season
+37184 | Fighter of the Destiny 2
+37185 | Fighter of the Destiny 3
+38220 | Fighter of the Destiny 4
+41785 | Fighter of the Destiny 5
 42290 | Ling Cage Part 2
 60570 | Ling Cage 2
+49522 | Oh, Suddenly Egyptian God 2
+14693 | Yurumates 3D Plus
+9241 | Super Robot Wars OG: The Inspector
+41405 | Bakugan: Armored Alliance
+48555 | Bakugan: Geogan Rising
+51263 | Bakugan: Evolutions
+54637 | Bakugan: Legends
+59914 | Kinnikuman: Perfect Origin Arc Season 2
+8538 | The Best!! Extremely Cool Student Council President Second Collection
+63047 | Yoroi-Shinden Samurai Troopers Part 2
+37646 | Working Buddies! No 2!
+44273 | Mewkledreamy Mix!
 50207 | A Record Of Mortal's Journey To Immortality 2nd Season
 57067 | A Record Of Mortal's Journey To Immortality 3rd Season
 60557 | A Record Of Mortal's Journey To Immortality 4th Season
 63240 | A Record Of Mortal's Journey To Immortality 5th Season
+63667 | Magical Sisters Lulutto Lilly Part 2
+53448 | Beryl and Sapphire Season 2
+56695 | Beryl and Sapphire Season 3
+57520 | Beryl and Sapphire Season 4
+58325 | Beryl and Sapphire Season 5
+11919 | Zoku Attacker You! Kin Medal e no Michi
+59944 | Pokétoon (2024)
+62863 | Pokétoon (2025)
 48791 | The Legend of Luoxiaohei: The Gate of All Living Beings
+38556 | I'm Joybo 2nd Season
+53231 | KJ File 2nd Season
+33541 | Crane Game Girls Galaxy
+17147 | Gakkatsu! Season 2
+60094 | Lockdown Zone: Lv. X Season 2
+7048 | Crush Gear Nitro
+2405 | Hello! Lady Lynn
+62234 | Slay The Gods 2
+17969 | Tanken Driland: 1000-nen no Mahou
+54854 | Shadowverse Flame: Seven Shadows-hen
+57614 | Shadowverse Flame: Arc-hen
+38804 | Kiratto Pri☆chan Season 2
+40880 | Kiratto Pri☆chan Season 3
+16726 | gdgd Fairies 2
+362 | Memories Off 2nd
+363 | Memories Off 3.5
 
 # Films, OVAs, specials and other extras
 2994 | Death Note: Relight | 1535 | Suspense, Mystery, Supernatural
@@ -1189,6 +1308,7 @@
 43609 | Kaguya-sama: Love is War OVA | 37999 | Comedy, Romance
 33950 | Black Clover: Jump Festa 2016 Special | 34572 | Comedy, Fantasy, Action
 38768 | Black Clover: The All Magic Knights Thanksgiving Festa | 34572 | Comedy, Fantasy
+39864 | Petit Clover Advance | 34572 | Comedy
 40031 | Squishy! Black Clover | 34572 | Comedy, Fantasy
 3603 | JoJo's Bizarre Adventure: Phantom Blood | 14719 | Action, Horror, Adventure, Supernatural
 9982 | Fairy Tail OVA | 6702 | Comedy, Fantasy
@@ -1264,6 +1384,7 @@
 30714 | Seraph of the Endless | 26243 | Comedy, Supernatural
 31918 | Seraph of the Endless: Battle in Nagoya | 26243 | Comedy, Fantasy
 31378 | Seraph of the End: Vampire Shahar | 26243 | Action, Drama, Fantasy, Supernatural
+48735 | Chibi Revenger | 42249 | Comedy, Slice of Life | The hard boys of Tokyo Revengers as small, round figures in silly everyday situations. About two minutes each time, and nobody gets hurt.
 11471 | Dororo Pilot | 37520 | Action, Drama, Historical
 10298 | Maid Sama! Play with Your Husband ♥ | 7054 | Comedy, Romance
 9366 | Maid Sama!: It's an Extra! | 7054 | Comedy, Romance, Slice of Life
@@ -1621,6 +1742,7 @@
 56791 | Shangri-La Frontier Mini Anime | 52347 | Comedy
 49200 | Shiguang Dailiren Fanwai Pian: Biwu Zhaoqin | 44074 | Fantasy, Action
 49652 | Link Click: Troubles of Ordinary People | 44074 | Comedy
+50105 | Link Click: The Daily Life in Lightime | 44074 | Comedy, Slice of Life, Fantasy | Everyday life in the photo studio, with the heroes drawn small and round: quarrels over the last snack, odd customers and a lot of teasing. A rest from the exciting main series.
 56752 | Link Click: Bridon Arc | 44074 | Action, Drama | In one night Lu Guang loses his friend Cheng Xiaoshi. He goes back in time to save him, and the two are drawn into a dangerous game in a foreign city. Six episodes that prepare the next season.
 28105 | Shirobako Specials | 25835 | Comedy, Music
 37884 | Golden Kamuy: The Bodyguards of Barato/Terror! The Mysterious Giant Bird | 36028 | Action, Historical, Adventure, Drama
@@ -1796,6 +1918,7 @@
 1379 | Kino's Journey: In Order to Do Something - Life Goes On | 486 | Fantasy, Adventure, Drama, Slice of Life
 3466 | Kino's Journey: Tower Country | 486 | Drama, Fantasy, Adventure
 2175 | Kino no Tabi: The Beautiful World - Byouki no Kuni - For You | 486 | Fantasy, Adventure, Drama, Slice of Life
+18413 | Puchitto Gargantia | 16524 | Sci-Fi, Action | The characters from the flooded Earth as small figures in tiny scenes that explain how life on the ships works. Barely a minute each time.
 19211 | Gargantia on the Verdurous Planet Specials | 16524 | Sci-Fi, Adventure, Action
 23319 | Gargantia on the Verdurous Planet: Far Beyond the Voyage | 16524 | Sci-Fi, Adventure, Action
 59435 | Undead Unluck: Winter Arc | 52741 | Action
@@ -1812,6 +1935,8 @@
 23225 | Yuru Yuri Nachuyachumi! | 10495 | Comedy, Slice of Life
 30902 | Yuru Yuri Nachuyachumi!+ (special) | 10495 | Comedy, Slice of Life
 37773 | Yuru Yuri, | 10495 | Comedy, Slice of Life
+40369 | Mini Yuri | 10495 | Comedy, Slice of Life | Akari and the others from the Amusement Club as tiny figures, up to their usual nonsense. Four little episodes for the anniversary of the comic.
+56175 | Oomuro-ke: Dear Sisters | 10495 | Comedy, Slice of Life | Sakurako from YuruYuri at home: she lives with a calm older sister who has a secret girlfriend, and a clever little one who has to put up with a lot. Small everyday stories about three sisters.
 7059 | Black★Rock Shooter (2010) | 11285 | Action, Drama, Fantasy
 44586 | Kakushigoto Movie | 40716 | Comedy, Drama, Slice of Life
 57782 | A Sign of Affection Mini Anime | 55866 | Comedy, Slice of Life
@@ -1886,6 +2011,9 @@
 54042 | Fate/Grand Order: You've Lost Ritsuka Fujimaru | 38084 | Comedy, Fantasy
 59465 | Fate/Grand Order: You've Lost Ritsuka Fujimaru Season 2 | 38084 | Comedy, Fantasy
 62149 | Fate/Grand Order: You've Lost Ritsuka Fujimaru Season 3 | 38084 | Comedy, Fantasy
+30290 | Fw:Hamatora | 20689 | Mystery, Comedy | A summary of both seasons about the detectives with superpowers, retold from Birthday's point of view, with a few new scenes. Good as a reminder, too quick for beginners.
+30291 | Mini Hama: Minimum Hamatora | 20689 | Comedy, Mystery
+31923 | Mini Hama: Minimum Hamatora Movies | 20689 | Comedy, Mystery
 656 | Air in Summer | 101 | Romance, Comedy, Drama, Historical
 713 | Air: The Motion Picture | 101 | Romance, Drama, Supernatural
 32410 | Dimension W: W Gate Online - Rose's Counseling Room | 31163 | Sci-Fi
@@ -1973,8 +2101,10 @@
 38835 | Umayon | 35249 | Comedy, Slice of Life | The horse girls of Tracen Academy as round little figures who fool about, eat and hold silly contests. Three-minute episodes.
 52751 | Umayon Shinsaku Short Anime | 35249 | Comedy, Slice of Life
 51225 | Uma Musume: Pretty Derby - 1st Anniversary Special Animation | 35249 | Sports, Comedy
+51772 | Umayuru | 35249 | Comedy, Slice of Life | The racing girls away from the track, small, round and silly: eating contests, bets and misunderstandings in three-minute clips. No racing, but plenty of rivalry.
 51761 | Uma Musume: Pretty Derby - Road to the Top | 35249 | Sports, Comedy, Drama | Narita Top Road has promised her trainer to win the greatest races, and Admire Vega and T.M. Opera O want the same. Four episodes about one season and three rivals, a little more serious than the series.
 58517 | Umamusume: Pretty Derby - Road to the Top (2024) | 35249 | Sports, Comedy, Drama
+61579 | Umayuru: Pretty Gray | 35249 | Comedy, Sports, Slice of Life
 807 | Tsubasa RESERVoir CHRoNiCLE The Movie: The Princess in the Birdcage Kingdom | 177 | Fantasy, Action, Adventure, Romance
 2685 | Tsubasa RESERVoir CHRoNiCLE: Tokyo Revelations | 177 | Action, Fantasy, Adventure, Drama
 4938 | Tsubasa RESERVoir CHRoNiCLE: Spring Thunder Chronicle | 177 | Fantasy, Adventure, Action, Drama
@@ -2002,6 +2132,7 @@
 20423 | Sunday Without God: Memories | 16009 | Mystery, Fantasy, Drama
 7270 | Mobile Suit Gundam 00 Special Edition | 2581 | Sci-Fi, Drama, Action
 51554 | Mobile Suit Gundam 00 Revealed Chronicle | 2581 | Sci-Fi, Action
+7651 | Ningen Shikkaku: Director's Cut-ban | 7193 | Drama, Historical | The four episodes after Osamu Dazai's No Longer Human, cut together as a film: a man who's afraid of people, plays the clown and slowly goes under. With new linking scenes.
 37596 | Pop Team Epic TV Special | 35330 | Comedy
 8063 | Sekaiichi Hatsukoi OVA | 9926 | Romance, Comedy, Drama
 20371 | Sekaiichi Hatsukoi Movie: Yokozawa Takafumi no Baai | 9926 | Romance, Comedy, Drama
@@ -2261,6 +2392,7 @@
 9098 | Mobile Suit SD Gundam Festival | 80 | Comedy, Fantasy, Action
 5723 | Kidou Senshi Gundam: Uchuu Seiki Yowa | 80 | Sci-Fi, Drama, Action
 19977 | The Impression of First Gundam | 80 | Sci-Fi, Action, Drama
+3288 | Gundam Evolve | 80 | Sci-Fi, Action, Drama | Fifteen short films from every corner of the Gundam world, some drawn, some from the computer: other endings, new machines and a few jokes. For those who know the series.
 1967 | Mobile Suit Zeta Gundam: A New Translation - Heir to the Stars | 80 | Sci-Fi, Drama, Action
 18449 | Mobile Suit Gundam Battlefield Record: Avant-Title | 80 | Sci-Fi, Action, Drama
 9040 | Mokei Senshi Gunpla Builders Beginning G | 80 | Sci-Fi, Action
@@ -2299,6 +2431,7 @@
 2174 | Fist of the North Star The legend of the True Savior - Legend of Raoh: Chapter of Firece Fighting | 967 | Action, Adventure, Romance
 3027 | Fist of the North Star: The Legend of Yuria | 967 | Action, Adventure, Drama
 4312 | Fist of the North Star: The Legend of Toki | 967 | Action, Adventure
+4549 | Legends of the Dark King: A Fist of the North Star Story | 967 | Action, Drama | The time before Kenshiro: Raoh, the eldest of the brothers, wants to conquer the ruined world and bring order to it by force. Told from the side of the man who later becomes the great enemy.
 5291 | Fist of the North Star: Legend of Kenshiro | 967 | Action
 62987 | Elegy for the Henchmen: Fist of the North Star | 967 | Comedy
 64378 | Elegy for the Henchmen: Fist of the North Star Part 2 | 967 | Comedy
@@ -2496,6 +2629,8 @@
 23229 | Meshimase Lodoss-tou Senki: Sorette Oishii no? | 207 | Comedy, Fantasy
 3392 | Kiniro no Corda: Primo Passo - Hitonatsu no Encore | 1579 | Music, Romance
 5717 | Kiniro no Corda: Secondo Passo | 1579 | Music, Romance
+60336 | Star Wars: Visions Volume 3 | 49357 | Sci-Fi, Action, Adventure | The third volume: nine short films by Japanese studios, each with a style of its own. Some go on with stories from the first volume, such as the duel and the ninth Jedi.
+61546 | Star Wars: Visions Presents - The Ninth Jedi | 49357 | Sci-Fi, Action, Adventure | Kara, a swordsmith's daughter with a great gift for the Force, goes on learning from an old master, while her father is held prisoner. A whole series that carries on one of the best short films.
 60295 | Welcome to Japan, Ms. Elf! Mini Anime | 57648 | Comedy
 16646 | Hanamaru Youchien: Panda Neko Taisou | 6574 | Music, Comedy, Slice of Life
 6772 | Broken Blade (2010) | 22433 | Action, Sci-Fi, Fantasy, Drama
@@ -2638,8 +2773,12 @@
 38676 | Macross Δ Movie: Gekijou no Walküre Specials | 28013 | Comedy, Slice of Life
 38373 | Macross Delta: Zettai Live!!!!!! | 28013 | Sci-Fi, Music, Action, Drama
 53671 | Love Live! Nijigasaki High School Idol Club: Next Sky | 40879 | Music, Slice of Life, Comedy
+54117 | Nijiyon Animation Specials | 40879 | Comedy, Music, Slice of Life
 55748 | Love Live! Nijigasaki High School Idol Club The Movie – Finale – | 40879 | Music, Slice of Life, Comedy
+58623 | Nijiyon Animation 2 Specials | 40879 | Comedy, Music, Slice of Life
 60159 | Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen Part 2 | 40879 | Music, Comedy, Slice of Life
+53077 | Nijiyon Animation | 40879 | Comedy, Music, Slice of Life | The girls of the Nijigasaki club as little figures in very short, silly everyday stories. Who cooks, who sleeps, who's jealous again. Three minutes each time.
+57623 | Nijiyon Animation 2 | 40879 | Comedy, Music, Slice of Life
 37483 | Bean Bandit | 650 | Action, Comedy
 3421 | Kodomo no Omocha | 1486 | Romance, Comedy, Drama
 5072 | Dragonaut: The Resonance - Kotou - Tozasareta Kyousou | 2795 | Sci-Fi, Comedy, Romance, Action
@@ -2660,7 +2799,6 @@
 38767 | THE IDOLM@STER Cinderella Girls Theater 4th Season | 23587 | Comedy, Music, Slice of Life
 39654 | THE IDOLM@STER CINDERELLA GIRLS Theater (Web) 4th Season | 23587 | Comedy
 7435 | Dragon Quest: Great Adventure of Dai | 40906 | Fantasy, Action, Adventure
-7491 | Dragon Quest - Emblem of Roto | 40906 | Fantasy, Action, Adventure
 3468 | Maria Watches Over Us: Specials | 158 | Comedy, Romance, Slice of Life
 27907 | Gundam Build Fighters Specials | 19319 | Comedy, Action
 30533 | Gundam Build Fighters Try: Island Wars | 19319 | Sci-Fi, Action, Sports
@@ -2668,6 +2806,7 @@
 35982 | Gundam Build Fighters: GM no Gyakushuu | 19319 | Sci-Fi, Action
 54902 | Gundam Build Metaverse | 19319 | Sci-Fi, Action
 39382 | Midnight Occult Civil Servants: The Blind Alley, the Boy, and I | 37964 | Mystery, Supernatural
+39972 | Midnight Occult Civil Servants: Lonely Vampire/Beneath the Cherry Tree Forest in Full Bloom | 37964 | Mystery, Supernatural | Two more night cases for the officials who deal with spirits: a vampire who's all alone, and a wood full of cherry trees that doesn't let people go again.
 5332 | Library Wars: Situation Love Handicap | 3613 | Action, Romance, Drama, Comedy
 11001 | Library Wars: The Wings of Revolution | 3613 | Action, Romance, Drama
 11635 | Sacred Seven: Wings of the Silver Moon | 10156 | Action, Sci-Fi
@@ -2739,20 +2878,6 @@
 2655 | Doraemon the Movie: Nobita in the Robot Kingdom | 2471 | Comedy, Adventure, Fantasy
 2393 | Doraemon the Movie: Nobita and the Windmasters | 2471 | Comedy, Adventure, Fantasy
 2656 | Doraemon the Movie: Nobita in the Wan-Nyan Spacetime Odyssey | 2471 | Comedy, Adventure, Sci-Fi
-2392 | Doraemon the Movie: Nobita's Dinosaur 2006 | 2471 | Comedy, Adventure
-2673 | Doraemon the Movie: Nobita's New Great Adventure into the Underworld | 2471 | Comedy, Fantasy, Adventure
-5096 | Doraemon the Movie: Nobita and the Green Giant Legend | 2471 | Comedy, Adventure, Fantasy
-6930 | Doraemon the Movie: The Record of Nobita's Spaceblazer | 2471 | Comedy, Adventure, Fantasy
-6988 | Doraemon the Movie: Nobita's Great Battle of the Mermaid King | 2471 | Comedy, Fantasy, Adventure
-10534 | Doraemon: Nobita and the Steel Troops - The New Age | 2471 | Comedy, Sci-Fi, Adventure, Action
-11053 | Doraemon Movie 32: Nobita to Kiseki no Shima - Animal Adventure | 2471 | Comedy, Adventure, Fantasy
-15925 | Doraemon the Movie: Nobita's Secret Gadget Meseum | 2471 | Comedy, Adventure, Fantasy
-19645 | Doraemon the Movie: Nobita in the New Haunts of Evil -Peko and the Five Explorers- | 2471 | Comedy, Adventure
-25383 | Doraemon the Movie: Nobita's Space Heroes | 2471 | Comedy, Sci-Fi
-31201 | Doraemon the Movie: Nobita and the Birth of Japan 2016 | 2471 | Comedy, Adventure, Sci-Fi
-33672 | Doraemon the Movie 2017: Great Adventure in the Antarctic Kachi Kochi | 2471 | Comedy, Adventure, Fantasy
-44025 | Doraemon the Movie 2021: Nobita's Space War (Little Star Wars) | 2471 | Comedy, Sci-Fi, Adventure
-62508 | Doraemon the Movie 2026: New Nobita and the Castle of the Undersea Devil | 2471 | Comedy, Sci-Fi
 2937 | Sailor Moon R: Make Up! Sailor Guardians | 531 | Fantasy
 28861 | Takamiya Nasuno desu! Teekyuu Spin-off | 15125 | Comedy, Slice of Life
 704 | Kanon Kazahana | 144 | Drama, Romance, Supernatural
@@ -2768,6 +2893,7 @@
 21575 | Koukaku Kidoutai Arise: Ghost in the Shell - Logicoma Specials | 17187 | Sci-Fi, Action
 19193 | Ghost in the Shell: Arise - Border 3: Ghost Tears | 17187 | Sci-Fi, Mystery, Drama, Action
 19195 | Ghost in the Shell: Arise - Border 4: Ghost Stands Alone | 17187 | Sci-Fi, Mystery, Suspense, Drama
+22013 | Koukaku Kidoutai Nyuumon Arise | 17187 | Comedy | Two little robots explain the words and machines from Ghost in the Shell as if on children's television. Four cheeky minutes at a time, shown together with the series.
 29325 | Ghost in the Shell: Arise - Alternative Architecture | 17187 | Sci-Fi, Mystery, Action, Suspense | The four Arise films about the young Motoko Kusanagi, cut into a series, with two new episodes at the end that lead on to the next film.
 7972 | Chi's Sweet Home: Chi to Kocchi, Deau. | 3841 | Slice of Life, Comedy
 13245 | The Prince of Tennis II Specials | 11371 | Sports, Comedy, Drama
@@ -2811,6 +2937,7 @@
 21031 | Precure All Stars Movie New Stage 3: Eien no Tomodachi | 603 | Fantasy, Action, Comedy
 28511 | Precure All Stars Movie: Haru no Carnival♪ | 603 | Fantasy, Action, Music, Comedy
 37501 | Hug tto! Precure♡Futari wa Precure Movie: All Stars Memories | 603 | Fantasy, Action
+38664 | FINAL FANTASY XV: EPISODE ARDYN – PROLOGUE | 33082 | Action, Fantasy | How Ardyn, a healer who took other people's sickness upon himself, was betrayed by his brother and became the enemy of the whole royal family. Thirteen dark minutes that belong to the game.
 41206 | Digimon Adventure: 20th Memorial Story | 38088 | Adventure, Drama
 37760 | Mechanical Arms | 53033 | Sci-Fi, Action
 59363 | Mayonaka Punch Short Anime | 57947 | Comedy, Supernatural
@@ -2846,6 +2973,8 @@
 7308 | Future Boy Conan Movie | 302 | Sci-Fi, Adventure, Drama
 2614 | Mirai Shounen Conan: Kyodaiki Gigant no Fukkatsu | 302 | Sci-Fi, Adventure, Drama
 33024 | Majestic Prince Episode 25 – Wings to the Future | 15863 | Sci-Fi, Action, Drama
+33025 | Majestic Prince The Movie: Genetic Awakening | 15863 | Sci-Fi, Action | A new, even stronger enemy attacks the Earth, and Izuru, who's hardly well again, takes command of Team Rabbits. The film finishes what the series left open, with splendid robot battles.
+40733 | Rakshasa Street 2 | 33350 | Action, Supernatural, Drama | The first attempt at a second season: Cao Yanbing and Xia Ling go on after the great battle and find out more about the spirits' street. It was later made again and finished.
 1211 | Macross Plus Movie Edition | 474 | Sci-Fi, Action, Drama, Romance
 23991 | Cardfight!! Vanguard Movie: Neon Messiah | 9539 | Action, Adventure, Fantasy
 40151 | Girls' Frontline (2019) | 46604 | Comedy, Sci-Fi, Action
@@ -2886,6 +3015,10 @@
 9055 | Tamayura | 10232 | Slice of Life, Comedy
 11793 | Tamayura: Hitotose - Attakai Kaze no Omoide, nanode | 10232 | Slice of Life
 21737 | Tamayura: More Aggressive - Ichinichi dake no Shuugakuryokou, nanode | 10232 | Slice of Life, Comedy
+25729 | Tamayura: Sotsugyou Shashin Part 1 - Kizashi | 10232 | Slice of Life, Comedy | School is nearly over, and Fu and her friends have to decide what comes next. The first of four quiet films in which the photo club says goodbye to its small town by the sea.
+29829 | Tamayura: Sotsugyou Shashin Part 2 - Hibiki | 10232 | Slice of Life, Comedy
+29830 | Tamayura: Sotsugyou Shashin Part 3 - Akogare | 10232 | Slice of Life, Comedy
+29831 | Tamayura: Sotsugyou Shashin Part 4 - Ashita | 10232 | Slice of Life, Comedy
 40762 | Special 7: Special Crime Investigation Unit Episode 0.5 | 39567 | Mystery, Action, Fantasy
 560 | Soukyuu no Fafner: Dead Aggressor - Right of Left | 75 | Sci-Fi, Drama, Action
 8098 | Fafner: Heaven and Earth | 75 | Sci-Fi, Drama, Action
@@ -2925,6 +3058,7 @@
 41555 | Aikatsu on Parade! (2020) | 15061 | Music, Slice of Life, Comedy
 52993 | Aikatsu! 10th Story: Mirai e no Starway | 15061 | Music, Comedy
 61558 | Aikatsu! x PriPara the Movie: Deai no Kiseki! | 15061 | Music, Comedy, Slice of Life
+45782 | D4DJ Petit Mix | 39681 | Comedy, Music, Slice of Life | The girls of the disc jockey groups as small figures with small problems: hunger, tiredness, a lost record. One-minute sketches for fans of the series.
 51251 | D4DJ Double Mix | 39681 | Music, Slice of Life
 25719 | Locodol: We Tried Giving a Tour of Nagarekawa | 22189 | Comedy, Music, Slice of Life
 30988 | Locodol OVA | 22189 | Comedy, Music, Slice of Life
@@ -2938,6 +3072,7 @@
 6734 | Galaxy Express 999: Eternal Traveller Emeraldas | 1491 | Sci-Fi, Drama
 6735 | Galaxy Express 999: Can You Love Like a Mother?!! | 1491 | Sci-Fi, Drama
 1302 | Adieu Galaxy Express 999 | 1491 | Sci-Fi, Adventure, Drama
+3602 | Galaxy Express 999: Eternal Fantasy | 1491 | Sci-Fi, Drama, Action
 28733 | Ginga Tetsudou 999 | 1491 | Sci-Fi, Adventure, Drama
 7285 | Galaxy Express 999: Beyond the Diamond Ring | 1491 | Sci-Fi, Adventure, Drama
 10923 | Tantei Opera Milky Holmes: Summer Special | 7768 | Mystery, Comedy
@@ -3005,6 +3140,8 @@
 4162 | You're Under Arrest: Diverting Traffic at the Beach | 1577 | Comedy, Action
 2010 | You're Under Arrest: No Mercy!! | 1577 | Comedy, Action, Mystery
 6312 | You're Under Arrest: Full Throttle Special | 1577 | Comedy, Action
+5624 | Resident Evil 4D Executor | 3446 | Action, Horror, Sci-Fi
+8278 | Biohazard 4: Incubate | 3446 | Action, Horror, Mystery, Sci-Fi | Leon's search for the president's kidnapped daughter in a Spanish village, told entirely in scenes from the fourth Resident Evil game. A film for those who'd like to see the story without playing it.
 24591 | Yo-kai Watch the Movie: It's the Secret of Birth, Meow! | 19157 | Comedy, Supernatural, Fantasy
 28257 | Youkai Watch Movie 2: Enma Daiou to Itsutsu no Monogatari da Nyan! | 19157 | Comedy, Supernatural, Fantasy
 32222 | Youkai Watch Movie 3: Soratobu Kujira to Double Sekai no Daibouken da Nyan! | 19157 | Comedy, Supernatural
@@ -3079,6 +3216,7 @@
 37600 | Frame Arms Girl Movie: Kyakkya Ufufu na Wonderland | 34427 | Sci-Fi, Action
 58883 | Dead Dead Demon's Dededede Destruction (series) | 51358 | Sci-Fi, Drama | The two films about Kadode, Ouran and the alien ship over Tokyo, told as a series of short episodes and with a number of new scenes.
 58920 | Dead Dead Demons Dededede Destruction Episode 0 | 51358 | Sci-Fi, Drama
+52551 | Futsal Boys!!!!! Short Anime | 40488 | Sports, Comedy
 1400 | Macross 7: The Galaxy is Calling Me | 1397 | Sci-Fi, Music, Drama, Action
 6209 | Macross 7 Plus | 1397 | Sci-Fi, Music, Slice of Life, Action
 1399 | Macross 7 Encore | 1397 | Sci-Fi, Music, Comedy, Drama
@@ -3094,8 +3232,10 @@
 43206 | Gundam Reconguista in G V: Beyond the Peril of Death | 23259 | Sci-Fi, Drama, Action
 17357 | Dokidoki! Precure Movie: Mana Kekkon!!? Mirai ni Tsunagu Kibou no Dress | 16419 | Fantasy, Action
 3138 | Solty Rei: Surechigau Kimochi de, Omoi Au Kokoro de. | 152 | Comedy, Drama
+608 | Sakura Wars: The Movie | 561 | Sci-Fi, Action, Drama, Fantasy | The women of the Flower Division are to be replaced by machines without pilots that an American company sells. Then one after another disappears. A magnificent adventure in the cinema, with a premiere on stage.
 1165 | Sakura Wars (1997) | 561 | Sci-Fi, Action
 1964 | Sakura Taisen: Ecole de Paris | 561 | Sci-Fi
+2168 | Sakura Wars:New York | 561 | Sci-Fi, Fantasy, Action
 1166 | Sakura Wars 2: Return of the Spirit Warriors | 561 | Sci-Fi, Action
 562 | Sakura Wars: The New Paris | 561 | Sci-Fi, Adventure, Action
 9100 | Umi Monogatari: Marin's "What Is This?" | 6129 | Comedy, Fantasy
@@ -3103,6 +3243,7 @@
 6883 | Umi Monogatari: Faithful Hearts | 6129 | Fantasy, Comedy
 259 | Happy☆Lesson (2001) | 260 | Comedy, Romance
 7579 | Happy☆Lesson: Hokahoka★Kanna to Futari Kiri | 260 | Comedy, Romance
+262 | Happy☆Lesson The Final | 260 | Comedy, Romance | The old school building is to be torn down, and with it all the memories. While the teachers fight for it, it finally becomes clear whom Chitose loves. The end of the series in three episodes.
 3147 | Daigo of Fire Company | 53848 | Drama, Action
 15847 | Iron Man: Rise of Technovore | 6875 | Action, Sci-Fi
 1754 | Di Gi Charat Summer Special 2000 | 293 | Comedy
@@ -3111,6 +3252,7 @@
 1755 | Di Gi Charat Ohanami Special | 293 | Comedy
 1756 | Di Gi Charat Natsuyasumi Special | 293 | Comedy
 1758 | Di Gi Charat Tsuyu Specials | 293 | Comedy, Slice of Life
+1597 | Panyo Panyo Di Gi Charat | 293 | Comedy
 1753 | Di Gi Charat: Kuchi Kara Bazooka | 293 | Comedy, Slice of Life
 1718 | Di Gi Charat: Winter Garden | 293 | Romance, Drama, Slice of Life
 49179 | Reiwa no Di Gi Charat | 293 | Comedy, Fantasy
@@ -3153,6 +3295,7 @@
 6513 | Ravex in Tezuka World | 971 | Sci-Fi, Music
 12727 | Thermae Romae (special) | 12321 | Comedy, Historical
 2452 | Space Adventure Cobra: The Movie | 2451 | Sci-Fi, Action, Adventure
+5032 | Cobra The Animation | 2451 | Action, Sci-Fi, Adventure | Cobra is back, with the gun in his arm, a cigar and Lady at his side. Several short adventures among treasure hunters, guards and prisoners on far-off planets.
 3401 | A Traveller's Diary Specials | 1205 | Fantasy, Adventure
 38667 | W'z: Hand Shakers with W'z | 37509 | Music, Action
 6748 | Modern Magic Made Simple: Cruncha Cruncha Cruncha | 5454 | Comedy
@@ -3172,7 +3315,6 @@
 10936 | Cat God: Ohanami Ghostbusters | 9934 | Comedy
 7364 | Dragon Quest Great Adventure of Dai! Destroy!! The Reborn 6 Commanders | 2229 | Fantasy, Action, Adventure
 7436 | Dragon Quest Great Adventure of Dai! Disciple of Aban. | 2229 | Fantasy, Action, Adventure
-39274 | Dragon Quest: Your Story | 2229 | Fantasy, Adventure, Action
 1014 | Sugar: A Little Snow Fairy Summer Special | 831 | Comedy, Fantasy, Slice of Life
 33546 | Monster Strike: Mermaid Rhapsody | 30757 | Action, Fantasy
 33724 | Monster Strike The Movie: To The Place of Beginnings | 30757 | Fantasy, Action
@@ -3196,6 +3338,7 @@
 4524 | Shenmue: The Movie | 42808 | Action, Adventure
 11911 | Pretty Rhythm: Aurora Dream - Prism Shougekijou | 10257 | Comedy, Music
 21707 | Pretty Rhythm Movie: All Star Selection - Prism Show☆Best Ten | 10257 | Music, Sports
+22215 | Pretty Rhythm: All Star Selection | 10257 | Music, Sports
 25857 | PriPara Movie: Mi~nna Atsumare! Prism☆Tours | 23135 | Music
 31055 | Tobidasu PriPara: Mi~nna de Mezase! Idol☆Grand Prix | 23135 | Music, Comedy, Slice of Life
 31919 | PriPara Movie: Mi~nna no Akogare♪ Let's Go☆Prix Paris | 23135 | Music, Fantasy, Comedy
@@ -3211,6 +3354,7 @@
 10471 | Ie Naki Ko Remy Specials | 2829 | Drama, Adventure, Historical
 7366 | Please Save My Earth Movie: From Alice to Rin-kun | 526 | Romance, Drama, Sci-Fi
 118 | El Hazard 2: The Magnificent World | 117 | Fantasy, Comedy, Adventure
+115 | El Hazard: The Alternative World | 117 | Fantasy, Comedy, Adventure | Makoto and the others are thrown into yet another world with a grey city that knows nothing about them. The funny villain Jinnai has come along too and wants to be a general again.
 1409 | IGPX: Immortal Grand Prix (2003) | 3270 | Sports, Sci-Fi, Action
 8042 | Taishou Yakyuu Musume. Specials | 5141 | Sports, Comedy
 6959 | GA: Geijutsuka Art Design Class - Aozora ga Kakitai | 5670 | Slice of Life, Comedy
@@ -3218,6 +3362,26 @@
 31485 | Aikatsu Stars! Movie | 32717 | Music, Slice of Life
 33820 | Aooni the Movie | 33814 | Horror, Mystery
 35686 | Doraemon (2005) Specials | 8687 | Comedy
+2392 | Doraemon the Movie: Nobita's Dinosaur 2006 | 8687 | Comedy, Adventure
+2673 | Doraemon the Movie: Nobita's New Great Adventure into the Underworld | 8687 | Comedy, Fantasy, Adventure
+5096 | Doraemon the Movie: Nobita and the Green Giant Legend | 8687 | Comedy, Adventure, Fantasy
+6930 | Doraemon the Movie: The Record of Nobita's Spaceblazer | 8687 | Comedy, Adventure, Fantasy
+6988 | Doraemon the Movie: Nobita's Great Battle of the Mermaid King | 8687 | Comedy, Fantasy, Adventure
+10534 | Doraemon: Nobita and the Steel Troops - The New Age | 8687 | Comedy, Sci-Fi, Adventure, Action
+11053 | Doraemon Movie 32: Nobita to Kiseki no Shima - Animal Adventure | 8687 | Comedy, Adventure, Fantasy
+15925 | Doraemon the Movie: Nobita's Secret Gadget Meseum | 8687 | Comedy, Adventure, Fantasy
+19645 | Doraemon the Movie: Nobita in the New Haunts of Evil -Peko and the Five Explorers- | 8687 | Comedy, Adventure
+25383 | Doraemon the Movie: Nobita's Space Heroes | 8687 | Comedy, Sci-Fi
+31201 | Doraemon the Movie: Nobita and the Birth of Japan 2016 | 8687 | Comedy, Adventure, Sci-Fi
+33672 | Doraemon the Movie 2017: Great Adventure in the Antarctic Kachi Kochi | 8687 | Comedy, Adventure, Fantasy
+35740 | Doraemon the Movie 2018: Nobita's Treasure Island | 8687 | Adventure, Comedy, Fantasy, Sci-Fi
+38530 | Doraemon the Movie 2019: Chronicle of the Moon Exploration | 8687 | Sci-Fi, Adventure, Comedy
+40044 | Doraemon the Movie 2020: Nobita's New Dinosaur | 8687 | Comedy, Adventure, Sci-Fi
+44025 | Doraemon the Movie 2021: Nobita's Space War (Little Star Wars) | 8687 | Comedy, Sci-Fi, Adventure
+52318 | Doraemon Movie 42: Nobita to Sora no Utopia | 8687 | Comedy, Adventure, Sci-Fi
+55874 | Doraemon the Movie: Nobita's Earth Symphony | 8687 | Comedy, Adventure, Music, Sci-Fi
+59980 | Doraemon the Movie 2025: Nobita's Art World Tales | 8687 | Adventure, Fantasy, Action
+62508 | Doraemon the Movie 2026: New Nobita and the Castle of the Undersea Devil | 8687 | Comedy, Sci-Fi
 34734 | Minami Kamakura High School Girls Cycling Club: We're In Taiwan!! | 31422 | Sports, Slice of Life, Comedy, Drama
 3292 | Potemayo Specials | 2744 | Comedy, Slice of Life
 60544 | Ne Zha 2 | 40111 | Fantasy, Action, Comedy
@@ -3227,6 +3391,7 @@
 38203 | THE IDOLM@STER SideM Wakeatte Mini! | 34915 | Comedy, Music, Slice of Life
 62518 | Milky☆Subway: The Galactic Limited Express Movie | 61274 | Comedy, Sci-Fi, Action
 1135 | Munto 2: Beyond the Walls of Time | 1174 | Fantasy, Action, Sci-Fi
+6169 | Tenjoubito to Akutobito Saigo no Tatakai | 1174 | Fantasy, Action, Adventure | The end of the story about Yumemi and the realm in the sky as a film for the cinema: the last fight against the being that wants to put out both worlds, with new scenes.
 24763 | Robot Girls Z Specials | 19799 | Comedy, Sci-Fi, Action
 36298 | Robot Girls Z: Fukkatsu no Chika Teikoku!? Robot Girls Z vs. Nazo no Sandai Shuyaku Robo! | 19799 | Comedy
 37562 | Robot Girls Neo | 19799 | Comedy, Sci-Fi, Action
@@ -3249,6 +3414,7 @@
 60294 | Sakuna: Of Rice and Ruin - Kokorowa Rice Cultivation Diary | 58357 | Fantasy, Action
 3051 | Yes! Precure 5 Movie: Kagami no Kuni no Miracle Daibouken! | 1932 | Fantasy, Romance, Music
 4703 | Yes! Precure 5 GoGo! Movie: Okashi no Kuni no Happy Birthday | 1932 | Fantasy, Action, Romance, Comedy
+54716 | Power of Hope ~Precure Full Bloom~ | 1932 | Fantasy, Drama, Action, Slice of Life | Nozomi and the others from Yes! PreCure 5 are grown up, work too much and have given up some of their dreams. When dark creatures appear in the city, they have to transform once more. For those who grew up with them.
 35416 | Kabuki-bu!: Oogiri "Chiyocolate-gassen" | 33840 | Drama, Slice of Life
 993 | Dual! Parallel Runrun Monogatari Special | 992 | Sci-Fi, Comedy, Romance, Drama
 3898 | Mazinger Z vs. Devilman | 2253 | Sci-Fi, Action, Supernatural, Adventure
@@ -3344,8 +3510,12 @@
 3274 | Kinnikuman: Ooabare! Seigi Choujin | 3272 | Sports, Comedy, Action
 3280 | Kinnikuman: Kessen! Shichinin no Choujin tai Uchuu Nobushi | 3272 | Comedy, Sports, Action, Sci-Fi
 3275 | Kinnikuman: Seigi Choujin vs. Kodai Choujin | 3272 | Sports, Comedy, Action
+3276 | Kinnikuman: Gyakushuu! Uchuu Kakure Choujin | 3272 | Sports, Comedy, Action
+3277 | Kinnikuman: Haresugata! Seigi Choujin | 3272 | Sports, Comedy, Action
+3278 | Kinnikuman: New York Kiki Ippatsu! | 3272 | Sports, Action, Comedy
 10689 | Appleseed XIII Remix Movie 1: Yuigon | 9737 | Sci-Fi, Action, Mystery
 10693 | Appleseed XIII Remix Movie 2: Yogen | 9737 | Sci-Fi, Mystery, Action
+669 | Kujibiki Unbalance (2004) | 1591 | Comedy, Romance, Fantasy | Three separate episodes of the series that the club in Genshiken is so mad about. They jump right into the middle of the story, with elections, mushrooms and an angry chairwoman.
 12965 | Jewelpet Movie: Sweets Dance Princess | 6008 | Fantasy, Comedy
 32707 | Jewelpet: Attack Chance!? | 6008 | Fantasy, Comedy
 54796 | Eternal Boys Next Stage | 51293 | Music, Slice of Life, Comedy
@@ -3358,30 +3528,141 @@
 3854 | The Galaxy Railways: A Letter from the Abandoned Planet | 1490 | Sci-Fi, Drama, Action
 5620 | Uchuu Enban Dai-Sensou | 1985 | Sci-Fi, Romance, Action
 4387 | UFO Robo Grendizer tai Great Mazinger | 1985 | Sci-Fi, Action
+1268 | Aquarian Age: The Movie | 1224 | Action, Fantasy
+38393 | Senjuushi: Kijuushi-tachi no Happy Birthday! | 37571 | Action, Drama
 3203 | Chibi Maruko-chan Movie | 951 | Comedy, Slice of Life
 9348 | Chibi Maruko-chan: Watashi no Suki na Uta | 951 | Romance, Music, Slice of Life, Drama
+33659 | Fushigi na Somera-chan: Hajimatteru yo! Sono Ato no Somera-chan!! | 30746 | Comedy, Slice of Life
+1248 | Zone of the Enders: 2167 Idolo | 1249 | Sci-Fi, Drama, Action, Romance
+629 | Magic User's Club OVA | 630 | Comedy, Fantasy, Sci-Fi, Romance
 59939 | Swallowed Star The Movie: Xueluo Continent | 44218 | Fantasy, Sci-Fi, Action, Adventure
+378 | eX-Driver the Movie | 377 | Action, Comedy, Adventure, Sci-Fi
+1733 | eX-Driver: Nina & Rei Danger Zone | 377 | Action, Sci-Fi, Sports
+12351 | eX-Driver the Movie Specials | 377 | Comedy, Slice of Life
+49471 | Argonavis the Movie: Ryusei no Obligato | 40677 | Music, Drama
+45731 | Argonavis Movie: Axia | 40677 | Music, Drama
 60279 | Renegade Immortal: Divine Descent | 55809 | Fantasy, Action, Adventure, Historical
 64445 | Renegade Immortal Movie: Slaying the Blood Progenitor | 55809 | Fantasy, Action, Adventure, Historical
+3864 | Fist of the Blue Sky Specials | 1541 | Action, Historical
+422 | Stratos 4 OVA | 421 | Sci-Fi, Comedy
+1584 | Stratos 4 Advance Kanketsu-hen | 421 | Sci-Fi, Comedy
+59406 | Cute High Earth Defense Club Eternal Love! | 37036 | Comedy, Fantasy
+848 | Jinki: Extend (2006) | 141 | Sci-Fi, Action
+5652 | Glass Fleet Specials | 973 | Sci-Fi, Adventure
+6872 | Cyborg 009 (1966) | 4690 | Action, Sci-Fi, Adventure, Drama
+7290 | Cyborg 009 and the Monster Wars | 4690 | Sci-Fi, Action, Adventure
+7333 | Loving Angel Angelique: Radiant Tomorrow Special | 1578 | Romance, Fantasy
 4926 | Marco: Haha wo Tazunete Sanzenri | 1663 | Drama, Adventure, Historical
+2114 | Tenkuu Senki Shurato: Sousei e no Antou | 2113 | Fantasy, Action
+2015 | Wind: A Breath of Heart (2002) | 546 | Comedy, Romance
+547 | Wind: A Breath of Heart OVA | 546 | Drama, Romance, Supernatural
+2027 | Wind: A Breath of Heart Specials | 546 | Romance, Drama, Supernatural
 2734 | Mazinkaiser VS Great General of Darkness | 1064 | Sci-Fi, Action
 8666 | Mazinkaiser SKL | 1064 | Action, Sci-Fi
+8079 | Tamala 2010: A Punk Cat in Space OVA | 2033 | Sci-Fi, Comedy
+31476 | Wake up!! Tamala | 2033 | Fantasy, Drama
 796 | Magical Circle Guruguru Movie | 331 | Fantasy, Comedy, Adventure
+9857 | Bakusou Kyoudai Let's & Go Special | 2705 | Sports, Adventure
+9858 | Bakusou Kyoudai Let's & Go!! WGP Bousou Mini Yonku Daitsuiseki | 2705 | Sports, Action, Adventure
+5238 | Chocolate Underground: Bokura no Chocolate Sensou | 3962 | Adventure, Comedy
+50963 | Delicious Party♡Precure Movie: Yume Miru Oko-sama Lunch! | 50281 | Fantasy, Action
 18061 | Tiger Mask: The Movie | 3009 | Sports, Drama
+61156 | The iDOLM@STER Million Live! Itsuka, Mannaka de | 42385 | Music
 3153 | Kagaku Ninja-tai Gatchaman | 2389 | Sci-Fi, Action, Adventure
+12689 | Kiss Dum R: Meguriahi | 2106 | Sci-Fi, Action, Drama
+11505 | Kiss Dum: Omokage | 2106 | Sci-Fi, Action, Drama
+43506 | Alice Gear Aegis Expansion: Heart Pounding! Actress Packed Mermaid Grand Prix! | 50871 | Sci-Fi, Action
+2998 | The Phoenix -Space- | 1371 | Sci-Fi, Mystery, Adventure, Drama
+2999 | The Phoenix: Chapter of Yamato | 1371 | Drama, Historical
+3028 | Cluster Edge Specials | 69 | Action, Sci-Fi, Fantasy
 2272 | Magical Princess Minky Momo: La Ronde in my Dream | 518 | Fantasy
 3462 | Minky Momo in the Bridge Over Dreams | 518 | Fantasy, Drama, Slice of Life
 6492 | Minky Momo: The Station of Your Memories | 518 | Fantasy, Drama
+10313 | Dallos Special | 3060 | Sci-Fi, Action
 20463 | Little Nemo Pilot | 2286 | Adventure, Fantasy, Drama
+3190 | The Boy Who Carried a Guitar: Kikaider vs. Inazuman | 598 | Sci-Fi, Action, Drama
 61508 | Throne of Seal The Movie: The Crownless God | 51335 | Fantasy, Adventure, Action
+13993 | Goulart Knights: Evoked the Beginning White | 6787 | Fantasy, Action, Drama
+4827 | _Summer Specials | 1692 | Comedy, Romance
+2696 | Crusher Joe: The OVAs | 2722 | Sci-Fi, Action, Adventure
+1798 | Animation Runner Kuromi 2 | 1797 | Comedy, Drama, Slice of Life
+12663 | Patalliro! Stardust Keikaku | 2835 | Comedy, Romance, Adventure, Drama
+30751 | Usavich Zero | 3737 | Comedy
+20381 | Jungle Taitei Movie | 1572 | Adventure, Action, Drama
+13047 | Symphonic Poem: Jungle Emperor Leo | 1572 | Adventure
+2264 | Jungle Emperor Leo | 1572 | Adventure, Fantasy, Drama
+6909 | Jungle Emperor Leo (2009) | 1572 | Adventure, Drama
+7549 | Quiz Magic Academy: The Original Animation 2 | 5080 | Comedy, Fantasy, Action
+9163 | Attack No.1 (1970) | 1550 | Sports, Drama
+9165 | Attack No.1: Namida no Kaiten Receive | 1550 | Sports, Drama
+9164 | Attack No.1: Namida no Fushichou | 1550 | Sports, Drama
+7571 | Diamond Daydreams Special | 148 | Drama, Romance, Slice of Life
+9365 | Sisters of Wellber - Elegy for a Sad Warrior | 2032 | Adventure, Fantasy, Action
+37586 | Kaiju Girls Black | 33011 | Comedy, Action, Fantasy
 57801 | White Snake: Afloat | 38740 | Fantasy, Action, Adventure, Historical
+3671 | Genesis Climber Mospeada: Love, Live, Alive | 3670 | Sci-Fi, Music, Action
+20969 | Buddha 2: The Endless Journey | 7014 | Drama, Historical, Supernatural
+60045 | The iDOLM@STER Shiny Colors 2nd Season: SHHis | 54758 | Music, Drama
+660 | Denshin Mamotte Shugogetten! | 626 | Comedy, Romance, Fantasy
+5865 | Nanaka the Distraction | 776 | Romance, Comedy, Drama
+10262 | Gag Manga Biyori: Jump Festa 2002 Special | 1196 | Comedy
+3232 | Bannou Bunka Neko-Musume Specials | 375 | Sci-Fi, Comedy, Adventure, Action
+3004 | Saint Beast: Ikusen no Hiru to Yoru-hen | 1037 | Fantasy, Drama
+3805 | Kaitou Tenshi Twin Angel | 10217 | Fantasy, Action, Comedy, Drama
+27997 | Kaitou Tenshi Twin Angel: Kyunkyun☆Tokimeki Paradise!! OVA | 10217 | Fantasy, Comedy
+56601 | Geu Yeoreum Movie | 49982 | Drama
+56552 | I'm in Love with the Villainess Mini Anime | 53833 | Comedy, Fantasy
+58549 | 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii Movie | 55973 | Romance, Comedy, Slice of Life | Adachi and Kurosawa have been a couple for a while and are planning a future together. Then one of them is to be sent to a branch far away. The quiet, happy end of the story.
+5157 | Reign: The Conqueror Movie | 1442 | Action, Mystery, Historical, Adventure
+4385 | Great Mazinger tai Getter Robo | 3579 | Sci-Fi, Action
+62079 | Cyborg 009: Nemesis | 8394 | Sci-Fi, Action, Adventure
 63903 | Star Detective Precure! The Movie: The Mysterious Garden and a Secret Pair | 63042 | Mystery, Fantasy, Action
+55709 | Me & Roboco: The Movie | 51940 | Comedy, Sci-Fi
+2289 | Cyber Team in Akihabara: 2011 Summer Vacations | 2288 | Sci-Fi, Comedy, Adventure, Action
+1503 | Magical Project S Specials | 1502 | Comedy, Fantasy, Adventure
+58462 | Wonderful Precure! Movie: Dokidoki Game no Sekai de Daibouken! | 57390 | Fantasy, Action, Comedy
+6068 | Sensei no Ojikan: Dokidoki School Hours OVA | 533 | Comedy, Slice of Life
+16345 | Ninkuu: Knife no Bohyou | 912 | Action, Adventure, Comedy
+2851 | Ninkuu: The Movie | 912 | Action, Comedy, Adventure, Historical
+32989 | King of Prism by Pretty Rhythm Short Anime | 31762 | Music, Comedy, Fantasy
+12881 | Tsuki wa Higashi ni Hi wa Nishi ni: Operation Sanctuary OVA | 648 | Romance, Sci-Fi, Comedy, Drama
 42985 | Ling Cage: Middle Chapter | 39675 | Sci-Fi, Horror, Action, Suspense
 44090 | Ling Cage: Final Chapter | 39675 | Sci-Fi, Horror, Action, Supernatural
 48890 | Ling Cage: Final Chapter Special | 39675 | Sci-Fi, Horror, Action, Suspense
+6148 | Yurumates | 12123 | Comedy, Slice of Life
+11699 | Yurumates wa? | 12123 | Comedy, Slice of Life
+402 | Otogi Juushi Akazukin OVA | 607 | Fantasy, Adventure, Comedy
+1544 | Super Robot Wars Original Generation: The Animation | 1603 | Sci-Fi, Action
+4075 | Super Robot Wars Original Generation: Divine Wars Special | 1603 | Sci-Fi, Comedy, Action
+59162 | Kinnikuman: Perfect Origin Arc Episode 0 | 54730 | Sports, Comedy, Action
+36197 | Infini-T Force: Farewell, Friend | 33027 | Action, Sci-Fi
+2599 | Juusenki L-Gaim I: Pentagona Window + Lady Gavlet | 2598 | Sci-Fi, Drama, Adventure, Action
+2600 | Juusenki L-Gaim II: Farewell My Lovely + Pentagona Dolls | 2598 | Sci-Fi, Drama, Adventure, Action
+2601 | Juusenki L-Gaim III: Full Metal Soldier | 2598 | Sci-Fi, Action, Drama
 45558 | Fanren Xiu Xian Zhuan: Yan Jia Bao Dazhan | 41219 | Fantasy, Action, Adventure, Historical
 55993 | A Record Of Mortal's Journey To Immortality: Speeding in the Sea of Stars Prologue | 41219 | Fantasy, Action, Adventure
+1001 | Tide-Line Blue: Kyoudai | 473 | Adventure, Drama, Sci-Fi, Action
+37886 | I'm Joybo OVA | 36775 | Romance, Drama
+34032 | King of Prism: Pride the Hero | 39699 | Sports, Music, Comedy
+41360 | ARP Backstage Pass: Celebrate Good Time - Short Stories | 40137 | Music, Comedy, Slice of Life
+41568 | ARP Backstage Pass: Paradise | 40137 | Music, Drama
 2258 | Choro Q Dougram | 2257 | Sci-Fi, Comedy, Action
+5755 | Blue Comet SPT Layzner (1986) | 3079 | Sci-Fi, Drama, Action
+60773 | You and Idol Precure♪ Movie | 60407 | Fantasy, Music, Action
+7621 | Chuumon no Ooi Ryouriten | 4095 | Horror, Fantasy, Supernatural
+30967 | Chuumon no Ooi Ryouriten (1993) | 4095 | Horror, Supernatural
+515 | Legend of Crystania: The Motion Picture | 1150 | Fantasy, Action, Adventure
+19271 | Crush Gear Turbo The Movie - Kaiservern's Ultimate Challenge | 3012 | Sports
+2090 | The Super Dimension Century Orguss 02 | 2089 | Sci-Fi, Action, Romance, Drama
+5492 | Platonic Chain: Web | 611 | Slice of Life, Sci-Fi
+2207 | Hamelin no Violin Hiki: The Movie | 1325 | Fantasy, Comedy, Adventure
+9773 | Lady Lady!! (1988) | 2227 | Drama, Romance
+23897 | Lovely Movie: Lovely Muuuuuuuco! | 30651 | Slice of Life, Comedy
+23901 | Lovely Movie: Lovely Muuuuuuuco! Season 2 | 30651 | Slice of Life, Comedy
+9264 | Hana no Ko Lunlun: Konnichiwa Sakura no Kuni | 2230 | Drama, Fantasy
+1671 | Starship Girl Yamamoto Yohko II | 1100 | Sci-Fi, Adventure, Action
+24071 | gdgd Fairies Movie: tte Iu Eiga wa Dou kana...? | 11809 | Comedy, Fantasy
+1071 | Memories Off #5 Togireta Film The Animation | 361 | Romance, Drama
 10701 | Ulysses 31 Pilot | 2331 | Sci-Fi, Adventure, Action
 2428 | Unico: Black Cloud White Feather | 2427 | Fantasy, Adventure
 2429 | Unico in the Island of Magic | 2427 | Fantasy, Adventure

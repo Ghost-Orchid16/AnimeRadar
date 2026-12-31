@@ -505,7 +505,7 @@ Active Raid | 31790 + 32301
 Tenchi Muyo! Ryo-Ohki | 539 | 540 | 541 | 31861 | 40097
 Saiyuki | 129 | 130 | 131 | 33726 | 45783
 Blue Dragon | 2142 + 4197
-Rakshasa Street | 33350 | 42359 | 55790
+Rakshasa Street | 33350 | 42359 | 55790 | 59969 | 62958
 Cardfight!! Vanguard | 9539 | 13145 | 15611 | 21729
 Summer Storm! | 5597 | 6712
 Crest of the Stars | 290 | 396 | 397
@@ -634,8 +634,8 @@ GUNDAM BUILD DIVERS Re:RISE | 40192 | 40942
 Code-E | 2564 | 4209
 Ultimate Muscle | 1707 | 5967 | 5968
 Cardfight!! Vanguard: overDress | 42516 + 48862 | 49819 | 49820 | 52079
-Tales of Demons and Gods | 35626 | 37164 | 38435 | 40734 | 50274 | 59891 | 54285 | 58744 | 62026 | 64455
 Witchy Pretty Cure! | 31884 | 54717
+Tales of Demons and Gods | 35626 | 37164 | 38435 | 40734 | 50274 | 59891 | 54285 | 58744 | 62026 | 64455
 Megaton Musashi | 33737 | 50559
 How Dare You!? | 59001 | 60191
 Cardfight!! Vanguard G | 27815 | 31196 | 32802 | 34077 | 36022
@@ -660,15 +660,89 @@ Megaman Star Force | 1835 | 3493
 Battle B-Daman | 2789 | 4667
 Tesagure! Bukatsumono | 19919 | 21851 | 28835
 The Galaxy Railways | 1490 | 2717
+Dream Festival! | 33045 | 34552
 Chibi Maruko-chan | 951 | 6149
+Meine Liebe | 336 | 771
 Swallowed Star | 44218 | 49571 | 56523 | 56524
+Aikatsu Friends! | 37204 | 39078
+B'T X | 286 | 1736
+Twin Princess of Wonder Planet | 505 | 1886
+Stratos 4 | 421 | 423
+0 Years Old Child Starting Dash Story | 58985 | 60425
+Left-Hand Layup! | 51288 | 60415
+Virtua Fighter | 961 x2
+UniteUp! | 53132 | 56135
+Loving Angel Angelique: When Hearts Awaken | 1578 | 1864
+Gurazeni: Money Pitch | 35183 | 37990
+Wooser's Hand-to-Mouth Life | 15313 | 20267 | 29017
+True Cooking Master Boy | 39194 | 40957
+Future Card Buddyfight | 19067 | 30039 | 32785 | 34836 | 37611 | 37739
 Magical Circle Guru Guru | 331 | 332
+Bakusou Kyoudai Let's & Go | 2705 | 2706 | 2709
+Monster But Wild | 54772 | 55762
+Love Rice | 34402 | 35818
 Tiger Mask | 3009 | 5832
+Memory of Chang'an | 41223 | 48537
+Fist of the Blue Sky: Regenesis | 36655 | 37388
+The Unparalleled Black & White | 33562 | 36544 | 49208
+God Troubles Me | 39676 | 42956 | 50401 | 53449
+Fireball | 4362 | 10348 | 36166
+Haitai Nanafa | 15043 | 17727
 Gatchaman | 2389 | 6374 | 6375
+Ketsuekigata-kun! | 17731 | 28207 | 31566 | 32274
+LBX: Little Battlers eXperience | 7081 | 12651 | 17917
 Future GPX Cyber Formula | 1391 | 1392 | 1393 | 1394 | 1395
 Throne of Seal | 51335 | 52684
 Maya the Bee | 2571 | 8373
+Folktales from Japan | 13163 x5 | 35303
+Usavich | 3737 | 3738 | 5397 | 10513 | 16347
+Kimba the White Lion | 1572 | 2565
+Wellber no Monogatari: Sisters of Wellber | 2032 | 3501
+KAIJU GIRLS | 33011 | 36196
+Spider Riders | 2619 | 2620
 Legend of Exorcism | 40735 | 44068
+The iDOLM@STER Shiny Colors | 54758 | 58302
+Agate | 55731 | 57575
+The Hakkenden: Legend of the Dog Warriors | 1822 | 12715
+Love Between Fairy and Devil | 51280 + 53905 | 61561
+Masuda Kousuke Gekijou: Gag Manga Biyori | 1196 | 2518 | 4056 | 7761 | 60446
+Saint Beast: Seijuu Kourin-hen | 1037 | 2153
+Duel Masters LOST | 58275 | 59458 | 61119
+SD Gundam Force | 2391 x2
+B-Daman Crossfire | 11177 | 15547
+Stellar Transformation | 38491 | 41528 | 49386 | 50667 | 51769 | 60787 | 62718
+Sasami Magical Girls Club | 1881 | 1882
+Ys | 1276 | 1277
+Legend of the Condor Hero | 959 | 960 | 5854
+T.P BON | 56840 | 59274
+Martial Universe | 39024 | 42266 | 49570 | 57183 | 60541 | 62249 | 62717
+Fighter of the Destiny | 31838 | 37184 | 37185 | 38220 | 41785
 Ling Cage | 39675 + 42290 | 60570
+Oh, Suddenly Egyptian God | 41688 | 49522
+Yurumates 3D | 12123 | 14693
+Kinnikuman: Perfect Origin Arc | 54730 | 59914
+Super Robot Wars The Original Generation: The Divine Wars | 1603 | 9241
+Bakugan: Battle Planet | 39622 | 41405 | 48555 | 51263 | 54637
+Yoroi-Shinden Samurai Troopers | 61830 + 63047
+The Best!! Extremely Cool Student Council President | 6117 | 8538
+Working Buddies! | 36784 | 37646
+Mewkledreamy | 40327 | 44273
 A Record of a Mortal's Journey to Immortality | 41219 | 50207 | 57067 | 60557 | 63240
+Magical Sisters Lulutto Lilly | 59176 + 63667
+Beryl and Sapphire | 38250 | 53448 | 56695 | 57520 | 58325
+Attacker You! | 3081 | 11919
+Pokétoon | 42161 | 59944 | 62863
 The Legend of Luoxiaohei | 33443 + 48791
+I'm Joybo | 36775 | 38556
+KJ File | 51773 | 53231
+Crane Game Girls | 32906 | 33541
+Gakkatsu! | 13139 | 17147
+Lockdown Zone: Lv. X | 59505 | 60094
+Crush Gear Turbo | 3012 | 7048
+Lady Lady!! | 2227 | 2405
+Slay The Gods | 59306 | 62234
+Tanken Driland | 14333 | 17969
+Shadowverse Flame | 50060 | 54854 | 57614
+Kiratto Pri☆chan | 37178 | 38804 | 40880
+gdgd Fairies | 11809 | 16726
+Memories Off | 361 | 362 | 363
