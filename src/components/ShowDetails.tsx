@@ -1,5 +1,6 @@
-import { useEffect, useState, type CSSProperties } from 'react'
-import { cap, largePoster, listOf, showById, smallPoster, type Card } from '../data/catalogue'
+import { memo, useEffect, useState, type CSSProperties } from 'react'
+import { cap, isFilm, largePoster, listOf, showById, smallPoster, type Card, type Show } from '../data/catalogue'
+import { entryById, namedSeasons, useExtras, type Extra } from '../data/extras'
 import { usePitch } from '../data/pitches'
 import { surpriseMe, turnTo } from '../lib/panels'
 import { oneShow, type LiveShow } from '../lib/season'
@@ -11,15 +12,68 @@ const INTENSITY = ['Very calm', 'Easy-going', 'Somewhere in the middle', 'Intens
 const DARKNESS = ['Light', 'Some heavy moments', 'Very dark']
 const LEVEL = { new: 'Anyone, even a first anime', some: 'Anyone who has seen a few', deep: 'People who like to dig' }
 
+/** What a later season is, or an extra without a description of its own. The show's description follows. */
+function Belongs({ extra, show, name }: { extra: Extra; show: Show; name?: string }) {
+  const n = extra.episodes ?? 1
+  const short = (extra.minutes ?? 24) <= 15 ? 'short ' : ''
+  const kinds: Record<string, string> = {
+    OVA: n > 1 ? `an OVA of ${n} episodes` : 'an OVA',
+    ONA: n > 1 ? `a web series of ${n} ${short}episodes` : `a ${short}web special`,
+    Special: n > 1 ? `a set of ${n} ${short}specials` : `a ${short}special`,
+    TV: n > 1 ? `a series of ${n} ${short}episodes` : 'a TV special',
+  }
+  return (
+    <p className="details__belongs">
+      This is {name?.toLowerCase() ?? (isFilm(extra) ? 'a film' : kinds[extra.type])}.{' '}
+      {name ? (
+        <>
+          If you haven’t seen <TitleButton show={show} onOpen={turnTo} /> yet, begin with season&nbsp;1. Here’s what the show is about:
+        </>
+      ) : (
+        `Here’s what the ${isFilm(show) ? 'film' : 'show'} it belongs to is about:`
+      )}
+    </p>
+  )
+}
+
+/** Worked out again only for another show, as it means comparing it with every one on the list. */
+const Near = memo(function Near({ show }: { show: Show }) {
+  return (
+    <section className="details__near" aria-labelledby="near-title">
+      <h3 id="near-title">More like this</h3>
+      <ul>
+        {neighboursOf(show, 4).map((n) => (
+          <li key={n.show.id}>
+            <Poster show={n.show} className="poster--tiny" onOpen={turnTo} />
+            <div>
+              <h4>
+                <TitleButton show={n.show} onOpen={turnTo} />
+              </h4>
+              <p>{listOf(n.traits.map((t, i) => (i ? t.charAt(0).toLowerCase() + t.slice(1) : t)))}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+})
+
 export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean }) {
-  const show = showById(card.id)
-  const pitch = usePitch(card.id)
+  useExtras()
+  const entry = entryById(card.id)
+  const extra = entry && 'of' in entry ? entry : undefined
+  // The show that it is, or that it belongs to.
+  const show = entry && showById(entry.part?.of ?? extra?.of ?? entry.id)
+  const seasons = show && (!extra || extra.part) ? namedSeasons(show) : []
+  // A later season is as intense, as dark and about the same as its show. A film may not be.
+  const traits = showById(card.id) ?? (extra?.part && show)
+  const pitch = usePitch(extra?.bare ? extra.of : entry?.id)
   // A card from the live season brings its own score, genres and synopsis. One from the watchlist has to ask for them again.
   const [live, setLive] = useState<Partial<LiveShow>>(card)
-  const bare = !show && live.synopsis === undefined
+  const unknown = !entry && live.synopsis === undefined
 
   useEffect(() => {
-    if (!bare) return
+    if (!unknown) return
     let current = true
     oneShow(card.id).then(
       (found) => current && setLive(found),
@@ -28,10 +82,10 @@ export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean
     return () => {
       current = false
     }
-  }, [card.id, bare])
+  }, [card.id, unknown])
 
-  const { score, genres = [] } = show ?? live
-  const [digits, source] = !show ? [1, 'on AniList'] : show.average ? [1, 'average rating across anime sites'] : [2, 'on MyAnimeList']
+  const { score, genres = [] } = entry ?? live
+  const [digits, source] = !entry ? [1, 'on AniList'] : entry.average ? [1, 'average rating across anime sites'] : [2, 'on MyAnimeList']
 
   return (
     <article className="details">
@@ -61,8 +115,8 @@ export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean
             <h2 className="details__title" tabIndex={-1} style={{ '--fit': Math.min(1, Math.sqrt(32 / card.title.length)) } as CSSProperties}>
               {card.title}
             </h2>
-            {show?.romaji && <p className="details__romaji">{show.romaji}</p>}
-            <Facts show={show ?? card} />
+            {entry?.romaji && <p className="details__romaji">{entry.romaji}</p>}
+            <Facts show={entry ?? card} />
             {score && (
               <p className="details__score">
                 <span className="meter__num">{score.toFixed(digits)}</span>
@@ -71,8 +125,9 @@ export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean
             )}
           </div>
 
-          {show && <p className="details__pitch">{pitch}</p>}
-          {!show && live.synopsis && (
+          {extra?.bare && <Belongs extra={extra} show={show!} name={seasons.find((s) => s.entry === extra)?.name} />}
+          {entry && <p className="details__pitch">{pitch}</p>}
+          {!entry && live.synopsis && (
             <p className="details__pitch">
               {live.synopsis}{' '}
               <a className="details__source" href={live.page} target="_blank" rel="noreferrer">
@@ -81,31 +136,56 @@ export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean
             </p>
           )}
 
-          {show && <Moods moods={show.moods} />}
+          {traits && <Moods moods={traits.moods} />}
           <dl className="details__list">
+            {seasons.length > 1 && (
+              <div>
+                <dt>Seasons</dt>
+                <dd>
+                  <ul className="seasons">
+                    {seasons.map(({ entry: s, name }) => (
+                      <li key={s.id} aria-current={s.id === card.id || undefined}>
+                        {s.id === card.id ? name : <TitleButton show={s} onOpen={turnTo}>{name}</TitleButton>}
+                        <span>
+                          {s.episodes ? `${s.episodes} episode${s.episodes === 1 ? '' : 's'}` : 'Still airing'}, {s.year}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
+              </div>
+            )}
+            {extra && !extra.part && (
+              <div>
+                <dt>Part of</dt>
+                <dd>
+                  <TitleButton show={show!} onOpen={turnTo} />
+                </dd>
+              </div>
+            )}
             {genres.length > 0 && (
               <div>
                 <dt>Genres</dt>
                 <dd>{listOf(genres)}</dd>
               </div>
             )}
-            {show && (
+            {traits && (
               <>
                 <div>
                   <dt>How intense</dt>
-                  <dd>{INTENSITY[show.intensity - 1]}</dd>
+                  <dd>{INTENSITY[traits.intensity - 1]}</dd>
                 </div>
                 <div>
                   <dt>How dark</dt>
-                  <dd>{DARKNESS[show.dark - 1]}</dd>
+                  <dd>{DARKNESS[traits.dark - 1]}</dd>
                 </div>
                 <div>
                   <dt>Good for</dt>
-                  <dd>{LEVEL[show.level]}</dd>
+                  <dd>{LEVEL[traits.level]}</dd>
                 </div>
                 <div>
                   <dt>It’s about</dt>
-                  <dd>{cap(listOf(show.themes))}</dd>
+                  <dd>{cap(listOf(traits.themes))}</dd>
                 </div>
               </>
             )}
@@ -118,24 +198,7 @@ export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean
         </div>
       </div>
 
-      {show && (
-        <section className="details__near" aria-labelledby="near-title">
-          <h3 id="near-title">More like this</h3>
-          <ul>
-            {neighboursOf(show, 4).map((n) => (
-              <li key={n.show.id}>
-                <Poster show={n.show} className="poster--tiny" onOpen={turnTo} />
-                <div>
-                  <h4>
-                    <TitleButton show={n.show} onOpen={turnTo} />
-                  </h4>
-                  <p>{listOf(n.traits.map((t, i) => (i ? t.charAt(0).toLowerCase() + t.slice(1) : t)))}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      {show && <Near show={show} />}
     </article>
   )
 }

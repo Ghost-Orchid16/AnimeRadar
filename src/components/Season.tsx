@@ -1,16 +1,27 @@
 import { useEffect, useRef, useState } from 'react'
-import { shows, showById, type Card } from '../data/catalogue'
+import { shows, type Card } from '../data/catalogue'
+import { entryById, useExtras } from '../data/extras'
+import { draw } from '../lib/luck'
 import { thisSeason, type LiveShow } from '../lib/season'
 import { Facts, MarkButtons, Poster, TitleButton } from './ShowBits'
 
 type State = { status: 'waiting' } | { status: 'live'; shows: LiveShow[] } | { status: 'away'; shows: Card[] }
 
-/** If AniList can't be reached: the newest shows from our own list. */
+/** Another dozen of the season's shows on every visit, still the best rated first. */
+const aDozen = (found: LiveShow[]) => {
+  const drawn = draw(found, 12)
+  return found.filter((s) => drawn.includes(s))
+}
+
+/** If AniList can't be reached: some of the newest shows from our own list. */
 const recent = () =>
-  shows
-    .filter((s) => s.type === 'TV')
-    .sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || (b.score ?? 0) - (a.score ?? 0))
-    .slice(0, 8)
+  draw(
+    shows
+      .filter((s) => s.type === 'TV' && s.score)
+      .sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || b.score! - a.score!)
+      .slice(0, 48),
+    8,
+  )
 
 export function Season() {
   const root = useRef<HTMLElement>(null)
@@ -22,7 +33,7 @@ export function Season() {
     let current = true
     const ask = () =>
       thisSeason().then(
-        (found) => current && setState({ status: 'live', shows: found }),
+        (found) => current && setState({ status: 'live', shows: aDozen(found) }),
         () => current && setState({ status: 'away', shows: recent() }),
       )
     if (tries > 0) {
@@ -46,6 +57,7 @@ export function Season() {
     }
   }, [tries])
 
+  useExtras() // so the later seasons among them are known as such
   const away = state.status === 'away'
 
   return (
@@ -57,7 +69,7 @@ export function Season() {
         <p className="section-note">
           {away
             ? 'We couldn’t reach AniList for this season’s list, so these are recent picks from our own catalogue.'
-            : 'What’s on TV in Japan this season, best rated first, straight from AniList.'}
+            : 'What’s on TV in Japan this season, a different dozen on every visit, straight from AniList.'}
           {away && (
             <button
               className="btn btn--text"
@@ -84,12 +96,12 @@ export function Season() {
             ))
           : state.shows.map((s) => (
               <li className="card glass" key={s.id}>
-                <Poster show={showById(s.id) ?? s} className="poster--card" />
+                <Poster show={entryById(s.id) ?? s} className="poster--card" />
                 <div className="card__body">
                   <h3 className="card__title">
-                    <TitleButton show={showById(s.id) ?? s}>{s.title}</TitleButton>
+                    <TitleButton show={entryById(s.id) ?? s}>{s.title}</TitleButton>
                   </h3>
-                  <Facts show={s} />
+                  <Facts show={{ ...entryById(s.id), ...s }} />
                   {'genres' in s && (
                     <p className="card__why">
                       {state.status === 'live' && (s as LiveShow).score ? `Scored ${(s as LiveShow).score!.toFixed(1)}. ` : ''}

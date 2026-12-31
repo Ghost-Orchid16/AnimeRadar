@@ -36,7 +36,7 @@ export function surpriseMe(e: { currentTarget: Element }) {
   const open = stack.get()
   const top = open[open.length - 1]
   if (top?.kind === 'show' && top.surprise) {
-    stack.set([...open.slice(0, -1), { kind: 'show', card: surprise(top.card.id), turned: true, surprise: true }])
+    stack.set([...open.slice(0, -1), { kind: 'show', card: surprise(), turned: true, surprise: true }])
   } else {
     stack.set([...open, { kind: 'show', card: surprise(), from: originOf(e.currentTarget), surprise: true }])
   }

@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
 import { showById } from '../data/catalogue'
-import { moments } from '../data/moments'
+import { moments as all } from '../data/moments'
+import { shuffle as mix } from '../lib/luck'
 import { openShow } from '../lib/panels'
 import seaTall from '../assets/scene/sea-tall.webp'
 import seaWide from '../assets/scene/sea-wide.webp'
@@ -12,9 +13,17 @@ gsap.registerPlugin(useGSAP)
 
 const DWELL = 9 // seconds on each moment while playing
 
+/** In another order on every visit. Nobody is met by a spoiler warning first. */
+function inAnyOrder() {
+  const mixed = mix(all)
+  const first = mixed.findIndex((m) => !m.spoiler)
+  return [...mixed.slice(first), ...mixed.slice(0, first)]
+}
+
 export function MomentPlayer() {
   const root = useRef<HTMLElement>(null)
   const bar = useRef<HTMLDivElement>(null)
+  const [moments] = useState(inAnyOrder)
   const [index, setIndex] = useState(0)
   const [playing, setPlaying] = useState(false)
   const [revealed, setRevealed] = useState(false)

@@ -2,7 +2,8 @@ import { flushSync } from 'react-dom'
 import { useEffect, useId, useRef, useState, type CSSProperties } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
-import { isFilm, lengthLabel, smallPoster, type Show } from '../data/catalogue'
+import { isFilm, lengthLabel, smallPoster, type Card } from '../data/catalogue'
+import { useExtras } from '../data/extras'
 import { openShow } from '../lib/panels'
 import { prefersStill } from '../lib/scroll'
 import { search } from '../lib/similar'
@@ -23,6 +24,7 @@ export function HeaderSearch() {
   const [active, setActive] = useState(-1)
   const [room, setRoom] = useState<Room>({ width: 400, after: 0, over: '' })
   const listId = useId()
+  useExtras()
   const found = open ? search(query) : []
 
   // Towards the logo where there is room for it, over the links where there isn't, and on a phone over the whole bar.
@@ -51,7 +53,7 @@ export function HeaderSearch() {
     if (root.current!.contains(document.activeElement)) button.current!.focus({ preventScroll: true })
     setOpen(false)
   }
-  const pick = (s: Show, i: number) => {
+  const pick = (s: Card, i: number) => {
     openShow(s, document.getElementById(`${listId}-${i}`)!)
     hide()
   }

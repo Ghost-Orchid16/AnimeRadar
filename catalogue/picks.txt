@@ -1,4 +1,4 @@
-# The hand-picked catalogue. One show per line, fields separated by " | ":
+# The shows. One per line, fields separated by " | ":
 #
 #   MAL id | title | genres | moods | intensity 1-5 | darkness 1-3 | level | themes | pitch
 #
@@ -9,10 +9,12 @@
 #           deep = for people who have seen a lot
 # themes:   used by "More like this" and shown to visitors, so no spoilers
 # pitch:    what the show is about, in plain words anyone can follow: who it is about, what
-#           happens to them, what kind of show it is. 65 to 95 words, no spoilers, no riddles
+#           happens to them, what kind of show it is. 65 to 95 words for the best known and
+#           25 to 40 for the others. No spoilers, no riddles
 #
-# After changing this file run `npm run enrich`. It checks that every id really is the
-# show you meant, then rebuilds src/data/catalogue.json and src/data/pitches.json.
+# Later seasons, films and other extras of these shows are in extras.txt, and seasons.txt says
+# which entries are the seasons of one show. After changing any of the three run `npm run enrich`.
+# It checks that every id really is the one you meant, then rebuilds the files in src/data.
 
 # Series, 1969 to 1999
 338 | The Rose of Versailles | Drama, Romance, Historical | romantic, epic, emotional | 4 | 2 | deep | royal court, revolution, history, duels, tragedy | France, in the years before the Revolution. Oscar is born a girl, but her father raises her as a son so that she can lead the royal guard. She protects the young queen Marie Antoinette and sees how rich life in the palace is, while ordinary people in Paris go hungry. As the anger in the city grows, Oscar has to decide which side she belongs on.

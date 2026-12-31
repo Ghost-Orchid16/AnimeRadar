@@ -66,7 +66,7 @@ const KEEP = 'animeradar.season'
 const HOUR = 3_600_000
 const SEASONS = ['WINTER', 'SPRING', 'SUMMER', 'FALL']
 
-/** Of the season's 25 best-known shows the twelve with the best ratings. Remembered for an hour. */
+/** The season's 36 best-known shows, the best rated first. Remembered for an hour. */
 export async function thisSeason(): Promise<LiveShow[]> {
   try {
     const kept = JSON.parse(sessionStorage.getItem(KEEP) ?? 'null') as { at: number; shows: LiveShow[] } | null
@@ -77,7 +77,7 @@ export async function thisSeason(): Promise<LiveShow[]> {
   const today = new Date()
   const { Page } = await ask<{ Page: { media: Media[] } }>(
     `query ($season: MediaSeason, $year: Int) {
-      Page(perPage: 25) {
+      Page(perPage: 36) {
         media(season: $season, seasonYear: $year, type: ANIME, format: TV, isAdult: false, genre_not_in: ["Ecchi"], sort: POPULARITY_DESC) {
           ${FIELDS}
         }
@@ -89,7 +89,6 @@ export async function thisSeason(): Promise<LiveShow[]> {
     .filter((a) => a.idMal)
     .map(liveShow)
     .sort((a, b) => (b.score ?? 0) - (a.score ?? 0)) // at the start of a season nothing is rated, and the best known come first
-    .slice(0, 12)
   if (!shows.length) throw new Error('AniList sent an empty season')
   try {
     sessionStorage.setItem(KEEP, JSON.stringify({ at: Date.now(), shows }))

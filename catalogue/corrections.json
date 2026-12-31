@@ -40,5 +40,7 @@
   "714": { "studio": "Studio Comet" },
   "30806": { "studio": "ixtl" },
   "548": { "studio": "Tin House" },
-  "63431": { "romaji": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru" }
+  "63431": { "romaji": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru" },
+  "33010": { "type": "TV", "episodes": 6, "minutes": 24 },
+  "35842": { "type": "TV", "episodes": 6, "minutes": 24 }
 }

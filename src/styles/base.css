@@ -2196,6 +2196,29 @@ img {
   white-space: pre-line;
 }
 
+.details__belongs {
+  color: var(--muted);
+}
+
+/* The description it leads into. */
+.details__belongs + .details__pitch {
+  margin-top: -14px;
+}
+
+.details__belongs .title-button,
+.details__list .title-button {
+  color: var(--cream);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.details__belongs .title-button:hover,
+.details__list .title-button:hover {
+  color: var(--pink);
+}
+
 .details__source {
   color: var(--muted);
   font-size: 0.94rem;
@@ -2219,6 +2242,30 @@ img {
 
 .details__list dd {
   margin: 0;
+}
+
+.seasons {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 18px;
+}
+
+.seasons li {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: 1 / -1;
+}
+
+.seasons li[aria-current] {
+  font-weight: 700;
+}
+
+.seasons li[aria-current] span {
+  font-weight: 400;
+}
+
+.seasons span {
+  color: var(--muted);
 }
 
 .details__main > .link {
@@ -2601,8 +2648,13 @@ img {
     grid-column: 2;
   }
 
+  .details__belongs,
   .details__pitch {
     order: 3;
+  }
+
+  .details__belongs + .details__pitch {
+    margin-top: -12px;
   }
 
   .details__side .marks {
@@ -2651,6 +2703,12 @@ img {
 
   .details__list > div {
     grid-template-columns: 6.6em 1fr;
+  }
+
+  /* The list of seasons is too wide to stand beside its name. */
+  .details__list > div:has(.seasons) {
+    grid-template-columns: 1fr;
+    gap: 4px;
   }
 
   .details__near > ul {

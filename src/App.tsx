@@ -12,7 +12,7 @@ import { Season } from './components/Season'
 import { Logo } from './components/Logo'
 import { Panels } from './components/Panels'
 import { BookmarkIcon, SparkIcon } from './components/Icons'
-import { shows } from './data/catalogue'
+import { total } from './data/catalogue'
 import { STEPS } from './data/steps'
 import { useSmoothScroll } from './hooks/useSmoothScroll'
 import { cardsOn, currentLists, useLists } from './lib/lists'
@@ -151,8 +151,8 @@ export default function App() {
                 </span>
               </h1>
               <p className="sky__lede">
-                Tell us how you feel and how much time you have, and we’ll find your anime. We pick from{' '}
-                {shows.length.toLocaleString('en')} series and films chosen by hand.
+                Tell us how you feel and how much time you have, and we’ll find your anime. Our list holds{' '}
+                {total.toLocaleString('en')} series, seasons and films.
               </p>
               <div className="sky__actions">
                 <button className="btn btn--white" type="button" onClick={() => goTo('mood-match')}>

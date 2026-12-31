@@ -1,17 +1,26 @@
 /*
-  Builds src/data/catalogue.json and src/data/pitches.json from the hand-written list in catalogue/picks.txt.
+  Builds everything the site knows about its 10,000 anime, from three lists in catalogue/:
+
+    picks.txt      the shows, with genres, moods, themes and a description of each
+    extras.txt     later seasons, films and other extras, and the show each of them belongs to
+    seasons.txt    which entries are the seasons of one show
 
     npm run enrich                                             downloads what it needs
     npm run enrich -- --facts FILE.csv --posters FILE.json     uses copies you already have
 
-  Two public collections know the rest. Every show is looked up in both by its MyAnimeList id:
+  Two public collections know the rest. Every entry is looked up in both by its MyAnimeList id:
   - https://github.com/LeoRigasaki/Anime-dataset, a daily copy of MyAnimeList's own numbers:
     episodes, year, studio and score;
   - https://github.com/manami-project/anime-offline-database: posters and other titles, and the
-    numbers of the few shows the first one doesn't have.
+    numbers of the entries the first one doesn't have.
 
-  Every id is checked: if the title behind it isn't the show named in picks.txt,
+  Every id is checked: if the title behind it isn't the one named in the list,
   the script lists the mismatches and writes nothing.
+
+  It writes to src/data/:
+    catalogue.json    the shows. The page waits for this one, so it holds only what it needs to begin
+    extras.json       comes right after it: Japanese titles, later seasons and extras
+    pitches/          the descriptions, spread over 64 files. Each is fetched when somebody wants to read it
 */
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
@@ -19,10 +28,8 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const PICKS = path.join(ROOT, 'catalogue/picks.txt')
-const CORRECTIONS = path.join(ROOT, 'catalogue/corrections.json')
-const CATALOGUE = path.join(ROOT, 'src/data/catalogue.json')
-const PITCHES = path.join(ROOT, 'src/data/pitches.json')
+const LISTS = path.join(ROOT, 'catalogue')
+const DATA = path.join(ROOT, 'src/data')
 const CACHE = path.join(ROOT, 'node_modules/.cache/animeradar')
 const FACTS = 'https://raw.githubusercontent.com/LeoRigasaki/Anime-dataset/main/data/raw/anime_seasonal_'
 const POSTERS =
@@ -30,48 +37,85 @@ const POSTERS =
 
 const MOODS = ['hype', 'cozy', 'emotional', 'dark', 'funny', 'mind-bending', 'romantic', 'epic', 'chill']
 const LEVELS = ['new', 'some', 'deep']
+const FILES = 64 // of descriptions. src/data/pitches.ts counts on this number
 
-// ---------- the hand-written list
+// ---------- the three lists
+
+const problems = []
+
+/** The lines of a list as cells, without comments and empty lines. */
+const rowsOf = (name, text) =>
+  text.split('\n').flatMap((raw, i) => {
+    const line = raw.trim()
+    return line && !line.startsWith('#') ? [{ at: `${name} line ${i + 1}`, cells: line.split(' | ').map((c) => c.trim()) }] : []
+  })
 
 /** Straight quotes in the text file, proper ones on the site. */
 const typeset = (s) =>
   s.replace(/(^|[\s(])"/g, '$1“').replace(/"/g, '”').replace(/(^|[\s(“])'/g, '$1‘').replace(/'/g, '’')
 
-function parsePicks(text) {
-  const problems = []
-  const seen = new Set()
-  const picks = []
-  text.split('\n').forEach((raw, i) => {
-    const line = raw.trim()
-    if (!line || line.startsWith('#')) return
-    const cells = line.split(' | ').map((c) => c.trim())
-    const at = `picks.txt line ${i + 1}`
-    if (cells.length !== 9) return problems.push(`${at}: expected 9 fields, found ${cells.length}`)
+const words = (cell = '') => cell.split(',').map((w) => w.trim()).filter(Boolean)
+
+const seen = new Set()
+function idFrom(cell, at) {
+  const id = Number(cell)
+  if (!Number.isInteger(id) || id < 1) problems.push(`${at}: "${cell}" is not a MyAnimeList id`)
+  if (seen.has(id)) problems.push(`${at}: id ${id} is listed twice`)
+  seen.add(id)
+  return id
+}
+
+/** id | title | genres | moods | intensity | darkness | level | themes | pitch */
+const parsePicks = (text) =>
+  rowsOf('picks.txt', text).flatMap(({ at, cells }) => {
+    if (cells.length !== 9) {
+      problems.push(`${at}: expected 9 fields, found ${cells.length}`)
+      return []
+    }
     const [id, title, genres, moods, intensity, dark, level, themes, pitch] = cells
-    const list = (s) => s.split(',').map((x) => x.trim()).filter(Boolean)
     const pick = {
-      id: Number(id),
+      id: idFrom(id, at),
       title,
-      genres: list(genres),
-      moods: list(moods),
+      genres: words(genres),
+      moods: words(moods),
       intensity: Number(intensity),
       dark: Number(dark),
       level,
-      themes: list(themes),
+      themes: words(themes),
       pitch: typeset(pitch),
     }
-    if (!Number.isInteger(pick.id) || pick.id < 1) problems.push(`${at}: "${id}" is not a MyAnimeList id`)
-    if (seen.has(pick.id)) problems.push(`${at}: id ${id} is listed twice`)
-    seen.add(pick.id)
     for (const m of pick.moods) if (!MOODS.includes(m)) problems.push(`${at}: unknown mood "${m}"`)
     if (!(pick.intensity >= 1 && pick.intensity <= 5)) problems.push(`${at}: intensity must be 1 to 5`)
     if (!(pick.dark >= 1 && pick.dark <= 3)) problems.push(`${at}: darkness must be 1 to 3`)
     if (!LEVELS.includes(level)) problems.push(`${at}: level must be one of ${LEVELS.join(', ')}`)
-    picks.push(pick)
+    return [pick]
   })
-  if (problems.length) throw new Error(`Please fix these first:\n  ${problems.join('\n  ')}`)
-  return picks
-}
+
+/** id | title for a season, and id | title | id of the show | genres | pitch for the others. Not all of them have a pitch. */
+const parseExtras = (text) =>
+  rowsOf('extras.txt', text).map(({ at, cells: [id, title, of, genres, pitch, ...more] }) => {
+    if (!title || more.length || (of && !genres)) problems.push(`${at}: expected 2, 4 or 5 fields`)
+    return { at, id: idFrom(id, at), title, of: of ? Number(of) : undefined, genres: words(genres), pitch: pitch && typeset(pitch) }
+  })
+
+/** title | season 1 | season 2 … A season in two halves is 1 + 2, and an entry that holds five seasons is 1 x5. */
+const parseSeasons = (text) =>
+  rowsOf('seasons.txt', text).map(({ at, cells: [title, ...cells] }) => {
+    let number = 1
+    let open = false
+    const entries = cells.flatMap((cell) => {
+      const [, ids, holds, plus] = /^(\d+(?: \+ \d+)*)(?: x(\d+)(\+?))?$/.exec(cell) ?? []
+      if (!ids) {
+        problems.push(`${at}: can't read "${cell}"`)
+        return []
+      }
+      const season = number
+      number += Number(holds ?? 1)
+      open ||= Boolean(plus)
+      return ids.split(' + ').map((id) => ({ id: Number(id), season, holds: Number(holds ?? 1) }))
+    })
+    return { at, title, entries, count: number - 1, open }
+  })
 
 // ---------- does the id really belong to that title?
 
@@ -83,11 +127,12 @@ const plain = (s) =>
     .replace(/\(.*?\)/g, '')
     .replace(/[^\p{L}\p{N}]/gu, '')
 
-function titleMatches(wanted, names) {
+/** The same title, or one that only goes on after it. Short ones have to be the same. */
+function titleMatches(wanted, names, short = 6) {
   const w = plain(wanted)
   return names.some((n) => {
     const p = plain(n)
-    return p === w || (w.length > 6 && p.length > 6 && (p.startsWith(w) || w.startsWith(p)))
+    return p === w || (w.length > short && p.length > short && (p.startsWith(w) || w.startsWith(p)))
   })
 }
 
@@ -208,16 +253,41 @@ async function fromOfflineDatabase(ids, file) {
   return { found, updated: db.lastUpdate }
 }
 
-// ---------- put it together
+// ---------- do the lists fit together?
 
 const args = process.argv.slice(2)
 const option = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined)
+const list = (name) => readFile(path.join(LISTS, name), 'utf8')
 
-const picks = parsePicks(await readFile(PICKS, 'utf8'))
-const corrections = JSON.parse(await readFile(CORRECTIONS, 'utf8'))
-console.log(`${picks.length} shows in the list`)
+const picks = parsePicks(await list('picks.txt'))
+const extras = parseExtras(await list('extras.txt'))
+const runs = parseSeasons(await list('seasons.txt'))
+const corrections = JSON.parse(await list('corrections.json'))
+console.log(`${picks.length} shows and ${extras.length} extras in the lists`)
 
-const offline = await fromOfflineDatabase(new Set(picks.map((p) => p.id)), option('--posters'))
+const showById = new Map(picks.map((p) => [p.id, p]))
+const place = new Map() // where the seasons after the first belong
+const holds = {} // the entries that are more than one season of a show, and how many
+for (const { at, title, entries, ...run } of runs) {
+  const show = showById.get(entries[0]?.id)
+  if (show?.title !== title) problems.push(`${at}: "${title}" should begin with its first season from picks.txt`)
+  else show.run = { ...run, ids: entries.map((e) => e.id) }
+  for (const { id, season } of entries.slice(1)) {
+    if (!seen.has(id) || place.has(id)) problems.push(`${at}: ${id} is ${place.has(id) ? 'in another line as well' : 'in none of the lists'}`)
+    place.set(id, { of: entries[0].id, season })
+  }
+  if (entries.length > 1) for (const e of entries) if (e.holds > 1) holds[e.id] = e.holds
+}
+for (const e of extras) {
+  if (place.has(e.id) === Boolean(e.of)) problems.push(`${e.at}: needs either a show it belongs to or a place in seasons.txt`)
+  Object.assign(e, place.get(e.id))
+  if (!showById.has(e.of)) problems.push(`${e.at}: belongs to ${e.of}, which isn't in picks.txt`)
+}
+if (problems.length) throw new Error(`Please fix these first:\n  ${problems.join('\n  ')}`)
+
+// ---------- put it together
+
+const offline = await fromOfflineDatabase(seen, option('--posters'))
 let { updated } = offline
 let facts = new Map()
 try {
@@ -231,38 +301,119 @@ try {
   console.warn(`MyAnimeList's numbers can't be had (${err.message}), so all of them are averages across several sites.`)
 }
 
+const namesOf = (id) => [...(facts.get(id)?.names ?? []), ...(offline.found.get(id)?.names ?? [])]
 const wrong = []
-const shows = picks.map((pick) => {
-  const spare = offline.found.get(pick.id)
-  const own = facts.get(pick.id)
+for (const entry of [...picks, ...extras]) {
+  const { id, title, of } = entry
+  const spare = offline.found.get(id)
+  const own = facts.get(id)
   if (!spare) {
-    wrong.push(`${pick.id}: no such id (wanted "${pick.title}")`)
-    return null
+    wrong.push(`${id}: no such id (wanted "${title}")`)
+    continue
   }
-  const names = [...(own?.names ?? []), ...spare.names]
-  if (!titleMatches(pick.title, names)) wrong.push(`${pick.id}: is "${names[0]}", not "${pick.title}"`)
-  const show = {
-    ...pick,
-    ...(own ?? spare),
-    poster: spare.poster,
+  const names = namesOf(id)
+  // A later season often has a title made from the show's.
+  if (!titleMatches(title, names) && !(of && namesOf(of).some((n) => titleMatches(n, names, 4)))) wrong.push(`${id}: is "${names[0]}", not "${title}"`)
+  Object.assign(entry, own ?? spare, {
+    poster: /anime\/(.+)\.jpg$/.exec(spare.poster)[1],
     episodes: own?.episodes ?? spare.episodes, // a show still on air has as many as were counted last
     // The Japanese title helps people who search for "Shingeki no Kyojin".
-    romaji: plain(names[0]) === plain(pick.title) ? undefined : names[0],
-    ...corrections[pick.id],
-  }
-  delete show.names
-  delete show.pitch // these have a file of their own
-  return show
-})
+    romaji: plain(names[0]) === plain(title) ? null : names[0],
+    ...corrections[id],
+  })
+}
 if (wrong.length) {
   console.error(`\nThese ids don't match, so nothing was written:\n  ${wrong.join('\n  ')}`)
   process.exit(1)
 }
 
-const lines = (rows) => rows.map((r) => `    ${r}`).join(',\n')
+/** Every word that is used, the most common first. The columns hold only its place in here. */
+function dictionary(rows, key) {
+  const uses = new Map()
+  for (const word of rows.flatMap((r) => r[key] ?? [])) uses.set(word, (uses.get(word) ?? 0) + 1)
+  const all = [...uses.keys()].sort((a, b) => uses.get(b) - uses.get(a))
+  const at = new Map(all.map((w, i) => [w, i]))
+  return { all, code: (r) => (Array.isArray(r[key]) ? r[key].map((w) => at.get(w)) : (at.get(r[key]) ?? null)) }
+}
+
+/** Column by column instead of show by show, which takes far less room. One line each. */
+const written = (value) =>
+  `{\n${Object.entries(value)
+    .map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`)
+    .join(',\n')}\n}\n`
+const column = (rows, key) => rows.map((r) => r[key] ?? null)
+const idsWith = (rows, key) => rows.filter((r) => r[key]).map((r) => r.id)
+
+picks.sort((a, b) => a.id - b.id)
+extras.sort((a, b) => a.id - b.id)
+const all = [...picks, ...extras]
+const types = dictionary(all, 'type')
+const studios = dictionary(all, 'studio')
+const genres = dictionary(all, 'genres')
+const moods = dictionary(picks, 'moods')
+const themes = dictionary(picks, 'themes')
+const byId = new Map(all.map((e) => [e.id, e]))
+const basics = (rows) => ({
+  step: rows.map((r, i) => r.id - (rows[i - 1]?.id ?? 0)), // from one id to the next
+  title: column(rows, 'title'),
+  type: rows.map(types.code),
+  episodes: column(rows, 'episodes'),
+  minutes: column(rows, 'minutes'),
+  year: column(rows, 'year'),
+  studio: rows.map(studios.code),
+  score: column(rows, 'score'),
+  poster: column(rows, 'poster'),
+  average: idsWith(rows, 'average'),
+  airing: idsWith(rows, 'airing'),
+})
+
 await writeFile(
-  CATALOGUE,
-  `{\n  "updated": ${JSON.stringify(updated)},\n  "shows": [\n${lines(shows.map((s) => JSON.stringify(s)))}\n  ]\n}\n`,
+  path.join(DATA, 'catalogue.json'),
+  written({
+    updated,
+    total: all.length,
+    types: types.all,
+    studios: studios.all,
+    allGenres: genres.all,
+    allMoods: moods.all,
+    allThemes: themes.all,
+    ...basics(picks),
+    genres: picks.map(genres.code),
+    moods: picks.map(moods.code),
+    intensity: column(picks, 'intensity'),
+    dark: column(picks, 'dark'),
+    level: picks.map((p) => LEVELS.indexOf(p.level)),
+    themes: picks.map(themes.code),
+    // Only for the shows of more than one season: how many there are, how many episodes that makes, and 1 if there's no end in sight.
+    runs: Object.fromEntries(
+      picks.filter((p) => p.run).map(({ id, run }) => {
+        const episodes = run.ids.reduce((n, i) => n + (byId.get(i).episodes ?? 0), 0)
+        return [id, [run.count, episodes, ...(run.open ? [1] : [])]]
+      }),
+    ),
+    // The later seasons that have a description of their own: the show, and which season of it they are.
+    later: Object.fromEntries(picks.filter((p) => place.has(p.id)).map(({ id }) => [id, [place.get(id).of, place.get(id).season]])),
+    // The entries that are several of its seasons in one, and how many.
+    holds,
+  }),
 )
-await writeFile(PITCHES, `{\n${lines(picks.map((p) => `"${p.id}": ${JSON.stringify(p.pitch)}`))}\n}\n`)
-console.log(`All ${shows.length} ids match. Wrote the catalogue as of ${updated}.`)
+await writeFile(
+  path.join(DATA, 'extras.json'),
+  written({
+    romaji: column(picks, 'romaji'),
+    ...basics(extras),
+    originals: column(extras, 'romaji'),
+    of: column(extras, 'of'),
+    season: extras.map((e) => e.season ?? 0),
+    genres: extras.map((e) => (e.season ? 0 : genres.code(e))), // a season has those of the show
+    bare: extras.filter((e) => !e.pitch).map((e) => e.id),
+  }),
+)
+await mkdir(path.join(DATA, 'pitches'), { recursive: true })
+await Promise.all(
+  Array.from({ length: FILES }, (_, n) => {
+    const some = all.filter((e) => e.pitch && e.id % FILES === n)
+    return writeFile(path.join(DATA, `pitches/${String(n).padStart(2, '0')}.json`), written(Object.fromEntries(some.map((e) => [e.id, e.pitch]))))
+  }),
+)
+console.log(`All ${all.length} ids match. Wrote the catalogue as of ${updated}.`)
