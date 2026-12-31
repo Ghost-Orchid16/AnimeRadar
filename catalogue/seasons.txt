@@ -710,6 +710,7 @@ Saint Beast: Seijuu Kourin-hen | 1037 | 2153
 Duel Masters LOST | 58275 | 59458 | 61119
 SD Gundam Force | 2391 x2
 B-Daman Crossfire | 11177 | 15547
+Getter Robo | 3579 | 4486
 Stellar Transformation | 38491 | 41528 | 49386 | 50667 | 51769 | 60787 | 62718
 Sasami Magical Girls Club | 1881 | 1882
 Ys | 1276 | 1277
@@ -738,6 +739,7 @@ KJ File | 51773 | 53231
 Crane Game Girls | 32906 | 33541
 Gakkatsu! | 13139 | 17147
 Lockdown Zone: Lv. X | 59505 | 60094
+Chi's Sweet Adventure | 33240 | 36418 | 58196
 Crush Gear Turbo | 3012 | 7048
 Lady Lady!! | 2227 | 2405
 Slay The Gods | 59306 | 62234
@@ -746,3 +748,63 @@ Shadowverse Flame | 50060 | 54854 | 57614
 Kiratto Pri☆chan | 37178 | 38804 | 40880
 gdgd Fairies | 11809 | 16726
 Memories Off | 361 | 362 | 363
+Soulmate Adventure | 36184 | 55692
+Zoids Wild | 37395 | 40166
+Stitch! | 5027 | 6899 | 8964
+White Cat Legend | 38742 | 50240 | 60598
+Bureau of Paranormal Investigation | 41917 | 59180
+Maji de Otaku na English! Ribbon-chan: Eigo de Tatakau Mahou Shoujo | 14563 | 19207
+Busted! Darklord. | 50411 | 51645
+SENGOKUCHOJYUGIGA | 33803 | 34738
+Minna Atsumare! Falcom Gakuen | 21427 | 25999
+My Family | 3006 | 30649
+Galaxy Fraulein Yuna | 2473 | 2474
+The Journey of Wugeng | 33758 | 36910 | 38467 | 49398 + 52680
+Nanashi Kaidan | 52814 | 56105 | 59649
+The Ancient Welkin | 36148 | 37294 | 39572 | 42158
+Marvel Future Avengers | 34975 | 37151
+The Demon Hunter | 55655 | 60420 | 62651
+Grimm's Fairy Tale Classics | 4060 | 4061
+Marie & Gali | 6130 | 8409
+Flowering Heart | 32691 | 36618
+Jade Dynasty | 49759 | 58509 | 61784 | 62990
+Non-Human | 37292 | 52523 | 61950 + 63788
+Lu Shidai | 31233 | 32543
+Legendary Overlord | 38741 | 45599 | 49569
+Sally the Witch | 3356 | 3875
+Spirit Sword Sovereign | 39080 | 40062 | 40966 | 41884
+DD Fist of the North Star | 10177 | 17705 + 31018
+Hyakushou Kizoku | 53426 | 57562 | 60551
+Kuruneko | 6604 | 9013
+Ring ni Kakero 1 | 23 | 1771 | 7793 | 10346
+Super Fishing Grander Musashi | 2415 | 2416
+What's Wrong with My Big Brother | 37293 | 42950 | 50400
+Ling Yu | 36291 | 36790 | 36791 | 37894 | 37895 | 37896
+Wonderland | 37937 | 39912 | 40909 | 42898 | 49305
+Dae Jang Geum: Jang Geum's Dream | 1778 | 9200
+Time Bokan 24 | 33026 | 35254
+Gregory Horror Show | 6069 | 12481 | 12483
+Future Folktales | 41558 | 59499
+Cardfight!! Vanguard: Divinez | 54142 | 54143 | 54144 | 54145 | 62649 | 63938
+Bullet Train Transforming Robot Shinkalion The Animation | 36531 | 46381 | 57798
+Carp Reborn | 42284 | 44071 | 50406
+The Furious Yama | 41286 | 42302
+Massugu ni Ikou. | 1617 | 3182
+Baku Tech! Bakugan | 13143 | 21523
+Battle Spirits: Shounen Gekiha Dan | 6901 | 9346
+Catman | 4419 | 4418 | 4383
+Re:STARS | 40969 | 41503
+Are You OK? | 41916 | 48964
+Calimero | 2827 | 7004
+Neko Ramen | 3535 + 14519
+Kaiketsu Zorori | 3638 | 2707 | 40045 | 43778 | 50193
+Ten Thousand Worlds | 48684 | 52765 | 60418
+Forest Fairy Five | 34223 | 35383
+Supreme God Emperor | 42187 | 48956
+Cute Executive Officer | 43001 | 53079
+Himitsu no AiPri | 57946 | 61092
+Popolocrois Monogatari | 4191 | 592
+Apotheosis | 52949 | 57264 | 62703
+Qin's Moon: Hundred Steps Flying Sword | 9806 | 11841 | 11835 | 15905 | 29936 | 39023
+Mashin Eiyuuden Wataru | 3837 | 4807 | 3432
+The Magic Chef of Ice and Fire | 50581 | 53477
