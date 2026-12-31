@@ -1,12 +1,14 @@
-import { cap, duration, episodeCount, isFilm, listOf, shows, totalMinutes, type Mood, type Show } from '../data/catalogue'
+import { allEpisodes, cap, duration, episodeCount, isFilm, listOf, seasonCount, shows, totalMinutes, type Mood, type Show } from '../data/catalogue'
 import { currentLists, type Lists } from './lists'
-import { likeness } from './similar'
+import { draw, remember, wasShown } from './luck'
+import { likenessTo } from './similar'
 
 /*
   Mood Match. Every answered question gives each show a score from 0 to 1, and the
   weighted average of those is its fit. Skipped questions don't count. The percentage
   is 93 parts fit and 6 parts how well loved the show is, which is what separates
-  shows that fit equally well.
+  shows that fit equally well. Which of the many good ones are offered is partly luck,
+  so the same answers bring up other shows the next time.
 */
 
 export type Length = 'evening' | 'weekend' | 'weeks' | 'long'
@@ -44,7 +46,7 @@ const portion = (wanted: string[], has: string[]) => {
 
 export function lengthOf(s: Show): Length {
   if (isFilm(s) || totalMinutes(s) <= 170) return 'evening'
-  const n = s.episodes ?? 12
+  const n = allEpisodes(s) ?? 12
   return n <= 14 ? 'weekend' : n <= 30 ? 'weeks' : 'long'
 }
 
@@ -76,17 +78,36 @@ function parts(s: Show, a: Answers): [weight: number, fit: number][] {
 
 export type Match = { show: Show; percent: number | null; why: string }
 
-/** From 0 for an average score of 6.5 or less to 1 for 9 or more. */
-const loved = (s: Show) => Math.min(1, Math.max(0, ((s.score ?? 7.5) - 6.5) / 2.5))
+/** From 0 for an average score of 6.5 or less, or none at all, to 1 for 9 or more. */
+const loved = (s: Show) => Math.min(1, Math.max(0, ((s.score ?? 0) - 6.5) / 2.5))
 
 /** Shows the visitor has already dealt with never come back as a suggestion. */
 const fresh = (lists: Lists) => shows.filter((s) => !lists[s.id])
 
+/** So many are shown at once: one big, two beside it, then rows of four. */
+export const FIRST = 11
+
+/**
+  What the rank has on top of the percentage, at most: something for being well loved,
+  and luck. Shows that were among the first ones lately leave their place to others.
+  Where nothing was asked for, any good place to begin will do, so luck counts for more.
+*/
+const LOVED = 0.15
+const LUCK = 0.16
+const LUCK_IF_BLANK = 0.3
+const SHOWN = 0.14
+
+/** How close a show comes to the closest of some others, from 0 for nothing in common to 1. */
+const closenessTo = (others: Show[]) => {
+  const likeness = others.map(likenessTo)
+  return (s: Show) => Math.min(1, Math.max(0, ...likeness.map((to) => to(s))) / 6)
+}
+
 export function findMatches(answers: Answers, lists: Lists, limit = 12): Match[] {
   const blank = isBlank(answers)
-  const liked = shows.filter((s) => ['saved', 'seen'].includes(lists[s.id]?.mark ?? ''))
-  const disliked = shows.filter((s) => lists[s.id]?.mark === 'no')
-  const closest = (s: Show, to: Show[]) => Math.min(1, Math.max(0, ...to.map((t) => likeness(s, t))) / 6)
+  const liked = closenessTo(shows.filter((s) => ['saved', 'seen'].includes(lists[s.id]?.mark ?? '')))
+  const disliked = closenessTo(shows.filter((s) => lists[s.id]?.mark === 'no'))
+  const best = (a: { rank: number }, b: { rank: number }) => b.rank - a.rank
 
   const ranked = fresh(lists)
     .map((show) => {
@@ -96,31 +117,30 @@ export function findMatches(answers: Answers, lists: Lists, limit = 12): Match[]
       const barred = answers.dark === 1 && show.dark === 3 ? 0.5 : 1
       const fit = total ? (barred * p.reduce((n, [w, f]) => n + w * f, 0)) / total : 0
       const percent = Math.round(fit * 93 + loved(show) * 6)
-      // Between two that come out equal, the one closer to the visitor's own taste.
-      const taste = closest(show, liked) * 0.03 - closest(show, disliked) * 0.05
-      const start = blank ? (show.level === 'new' ? 0.2 : 0) + ((show.score ?? 7.5) - 7.5) * 0.1 : 0
-      return { show, percent, rank: percent / 100 + taste + start }
+      const start = blank && show.level === 'new' ? 0.2 : 0
+      const luck = Math.random() * (blank ? LUCK_IF_BLANK : LUCK) - (wasShown(show.id) ? SHOWN : 0)
+      return { show, percent, rank: percent / 100 + loved(show) * LOVED + start + luck, near: 0 }
     })
-    .sort((a, b) => b.rank - a.rank)
+    .sort(best)
+    .slice(0, 400)
+  // Between those that come out nearly equal, the ones closer to the visitor's own taste.
+  for (const c of ranked) c.rank += liked(c.show) * 0.03 - disliked(c.show) * 0.05
 
   // Keep the list varied: a show much like one already picked waits its turn.
+  const pool = ranked.sort(best).slice(0, 150)
   const picked: typeof ranked = []
-  const pool = ranked.slice(0, 60)
   while (picked.length < limit && pool.length) {
-    let best = 0
-    let bestValue = -Infinity
-    pool.forEach((c, i) => {
-      const value = c.rank - closest(c.show, picked.map((p) => p.show)) * 0.07
-      if (value > bestValue) {
-        bestValue = value
-        best = i
-      }
-    })
-    picked.push(pool.splice(best, 1)[0])
+    const next = pool.reduce((a, b) => (b.rank - b.near * 0.07 > a.rank - a.near * 0.07 ? b : a))
+    pool.splice(pool.indexOf(next), 1)
+    picked.push(next)
+    const near = closenessTo([next.show])
+    for (const c of pool) c.near = Math.max(c.near, near(c.show))
   }
-  if (!blank) picked.sort((a, b) => b.percent - a.percent || b.rank - a.rank)
+  // Which ones come first was partly luck, but among those the best fit is on top.
+  const byFit = (some: typeof picked) => (blank ? some : some.sort((a, b) => b.percent - a.percent || b.rank - a.rank))
 
-  return picked.map(({ show, percent }, i) => ({
+  remember(picked.slice(0, FIRST).map((p) => p.show.id))
+  return [...byFit(picked.slice(0, FIRST)), ...byFit(picked.slice(FIRST))].map(({ show, percent }, i) => ({
     show,
     percent: blank ? null : percent,
     why: whyItFits(show, answers, i),
@@ -128,10 +148,9 @@ export function findMatches(answers: Answers, lists: Lists, limit = 12): Match[]
 }
 
 /** One good show at random, for people who don't want to answer anything. */
-export function surprise(except?: number): Show {
-  const pool = fresh(currentLists()).filter((s) => s.id !== except && s.level !== 'deep' && (s.score ?? 0) >= 7.4)
-  const from = pool.length ? pool : shows
-  return from[Math.floor(Math.random() * from.length)]
+export function surprise(): Show {
+  const pool = fresh(currentLists()).filter((s) => s.level !== 'deep' && (s.score ?? 0) >= 7.4)
+  return draw(pool.length ? pool : shows, 1)[0]
 }
 
 // ---------- the "why this fits" line
@@ -199,21 +218,22 @@ function whyItFits(s: Show, a: Answers, i: number): string {
 
 /** One practical remark: first anything that doesn't fit, then something useful. */
 function practical(s: Show, a: Answers): string | null {
-  const n = episodeCount(s)
+  const one = allEpisodes(s) === 1
+  const n = `${episodeCount(s)} episode${one ? '' : 's'}${!s.part && s.run && s.run.seasons > 1 ? ` in ${seasonCount(s.run)}` : ''}`
   if (a.dark && a.dark < s.dark) return s.dark === 3 ? 'Be warned, it gets very dark.' : 'It does have a few heavy moments.'
   if (a.genres.length && a.moods.some((m) => s.moods.includes(m)) && !a.genres.some((g) => s.genres.includes(g)))
     return `It’s outside the ${a.genres.length > 1 ? 'genres' : 'genre'} you picked, though.`
   if (a.length && a.length !== lengthOf(s)) {
     if (isFilm(s)) return `It’s a film, so shorter than you had in mind.`
     const longer = LENGTHS.indexOf(lengthOf(s)) > LENGTHS.indexOf(a.length)
-    return `At ${n} episode${s.episodes === 1 ? '' : 's'} it’s ${longer ? 'longer' : 'shorter'} than you had in mind.`
+    return `At ${n} it’s ${longer ? 'longer' : 'shorter'} than you had in mind.`
   }
   if (a.era && a.era !== eraOf(s.year)) return `It’s from ${s.year}, a little outside the years you picked.`
   if (a.experience === 'first' && s.level !== 'new') return 'It asks for a bit of patience if it’s your first.'
   if (a.length === 'evening') return `It’s all over in ${duration(totalMinutes(s))}.`
-  if (a.length === 'weekend') return `${n} episodes, so a weekend covers it.`
-  if (a.length === 'weeks') return `${n} episodes should last you a few weeks.`
-  if (a.length === 'long') return `With ${n} episodes, it’ll keep you company for a good while.`
+  if (a.length === 'weekend') return `${n}, so a weekend covers it.`
+  if (a.length === 'weeks') return `${n} should last you a few weeks.`
+  if (a.length === 'long') return `With ${n}, it’ll keep you company for a good while.`
   if (a.experience === 'first' && s.level === 'new') return 'A very good place to start.'
   if (a.experience === 'lots' && s.level === 'deep') return 'There’s a fair chance you haven’t seen it.'
   return null

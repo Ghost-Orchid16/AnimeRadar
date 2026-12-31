@@ -6,12 +6,13 @@ import { markWithNote } from '../lib/toast'
 import { BookmarkIcon, CheckIcon, CloseIcon } from './Icons'
 
 /** Year, length and studio. */
-export function Facts({ show }: { show: Card & { minutes?: number | null } }) {
+export function Facts({ show }: { show: Card }) {
+  const film = isFilm(show)
   return (
     <ul className="facts" aria-label="Details">
       {show.year && <li>{show.year}</li>}
-      {isFilm(show) && <li>Film</li>}
-      <li>{lengthLabel(show)}</li>
+      {film && <li>Film</li>}
+      {(!film || show.minutes) && <li>{lengthLabel(show)}</li>}
       {show.studio && <li>{show.studio}</li>}
     </ul>
   )

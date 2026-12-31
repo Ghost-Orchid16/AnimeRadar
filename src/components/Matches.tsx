@@ -5,7 +5,7 @@ import { longestWord } from '../data/catalogue'
 import { usePitch } from '../data/pitches'
 import { summary } from '../data/steps'
 import { useLists } from '../lib/lists'
-import { isBlank, type Answers, type Match } from '../lib/match'
+import { FIRST, isBlank, type Answers, type Match } from '../lib/match'
 import { prefersStill } from '../lib/scroll'
 import { Facts, MarkButtons, Meter, Moods, Poster, TitleButton } from './ShowBits'
 
@@ -13,7 +13,6 @@ gsap.registerPlugin(useGSAP)
 
 type Props = { answers: Answers; matches: Match[]; onChange: () => void; onRestart: () => void }
 
-const FIRST = 11 // one big, two beside it, then rows of four
 const MORE = 12
 
 function MatchCard({ match: { show, percent, why }, side }: { match: Match; side?: boolean }) {

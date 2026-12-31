@@ -1,30 +1,33 @@
 import { useId, useRef, useState, type CSSProperties } from 'react'
-import { longestWord, shows, smallPoster, type Show } from '../data/catalogue'
+import { longestWord, showById, shows, smallPoster, type Show } from '../data/catalogue'
+import { useExtras, type Extra } from '../data/extras'
 import { currentLists } from '../lib/lists'
+import { draw } from '../lib/luck'
 import { openShow } from '../lib/panels'
 import { neighboursOf, search } from '../lib/similar'
 import { SearchIcon } from './Icons'
 import { Facts, MarkButtons, Poster, TitleButton } from './ShowBits'
 
-/** Six much-loved shows that are easy to get into, drawn anew each time the site is opened. */
+/** Six well-loved shows that are easy to get into, others each time the site is opened. */
 function drawStarters(): Show[] {
   const lists = currentLists()
-  const pool = shows.filter((s) => s.level === 'new' && (s.score ?? 0) >= 8 && lists[s.id]?.mark !== 'no')
-  return Array.from({ length: 6 }, () => pool.splice(Math.floor(Math.random() * pool.length), 1)[0])
+  const from = { new: 7.3, some: 7.8, deep: Infinity } // the score they need
+  return draw(shows.filter((s) => (s.score ?? 0) >= from[s.level] && !s.part && lists[s.id]?.mark !== 'no'), 6)
 }
 
 export function Neighbours() {
   const [query, setQuery] = useState('')
-  const [seed, setSeed] = useState<Show | null>(null)
+  const [seed, setSeed] = useState<Show | Extra | null>(null)
   const [open, setOpen] = useState(false)
   const [active, setActive] = useState(-1)
   const [missed, setMissed] = useState('')
   const [starters] = useState(drawStarters)
   const input = useRef<HTMLInputElement>(null)
   const listId = useId()
+  useExtras()
   const found = open ? search(query) : []
 
-  const pick = (show: Show) => {
+  const pick = (show: Show | Extra) => {
     setSeed(show)
     setQuery(show.title)
     setOpen(false)
@@ -149,7 +152,8 @@ export function Neighbours() {
             </div>
           </div>
           <ul className="neighbours__list">
-            {neighboursOf(seed).map((n) => (
+            {/* A film or a later season has the neighbours of its show. */}
+            {neighboursOf(showById('of' in seed ? seed.of : seed.id)!).map((n) => (
               <li className="neighbour glass" key={n.show.id}>
                 <Poster show={n.show} className="poster--card" />
                 <div className="neighbour__body">
@@ -177,7 +181,12 @@ export function Neighbours() {
           <ul aria-labelledby="starters-label">
             {starters.map((s) => (
               <li key={s.id}>
-                <button className="starter glass" type="button" onClick={(e) => openShow(s, e.currentTarget)}>
+                <button
+                  className="starter glass"
+                  type="button"
+                  style={{ '--word': longestWord(s.title) } as CSSProperties}
+                  onClick={(e) => openShow(s, e.currentTarget)}
+                >
                   <img src={smallPoster(s.poster)} alt="" width={225} height={327} loading="lazy" />
                   {s.title.replace(/: Beyond.*/, '')}
                 </button>

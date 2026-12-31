@@ -1,9 +1,11 @@
 import { showById, type Card } from '../data/catalogue'
+import { entryById } from '../data/extras'
 import { createStore } from './store'
 
 /*
   The visitor's three lists, kept in this browser only.
-  Shows from the live season list aren't in the catalogue, so their card is stored with them.
+  Later seasons and extras come after the page, and what is only on the live season list
+  isn't in the catalogue at all, so the card of those is stored with them.
 */
 
 export type Mark = 'saved' | 'seen' | 'no'
@@ -66,6 +68,6 @@ export function cardsOn(all: Lists, mark: Mark): Card[] {
   return Object.entries(all)
     .filter(([, e]) => e.mark === mark)
     .sort(([, a], [, b]) => b.at - a.at)
-    .map(([id, e]) => showById(Number(id)) ?? e.card)
+    .map(([id, e]) => entryById(Number(id)) ?? e.card)
     .filter((c): c is Card => Boolean(c))
 }

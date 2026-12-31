@@ -2,10 +2,11 @@ import { flushSync } from 'react-dom'
 import { useEffect, useId, useRef, useState, type CSSProperties } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
-import { isFilm, lengthLabel, smallPoster, type Show } from '../data/catalogue'
+import { isFilm, lengthLabel, smallPoster, type Card } from '../data/catalogue'
+import { useExtras } from '../data/extras'
 import { openShow } from '../lib/panels'
 import { prefersStill } from '../lib/scroll'
-import { search } from '../lib/similar'
+import { getReady, search } from '../lib/similar'
 import { CloseIcon, SearchIcon } from './Icons'
 
 /** How wide the field gets, how much of that lies to the right of the button it opens from, and what it lies over. */
@@ -23,7 +24,9 @@ export function HeaderSearch() {
   const [active, setActive] = useState(-1)
   const [room, setRoom] = useState<Room>({ width: 400, after: 0, over: '' })
   const listId = useId()
+  const extras = useExtras()
   const found = open ? search(query) : []
+  useEffect(() => (extras.length ? getReady() : undefined), [extras])
 
   // Towards the logo where there is room for it, over the links where there isn't, and on a phone over the whole bar.
   const measure = (): Room => {
@@ -51,7 +54,7 @@ export function HeaderSearch() {
     if (root.current!.contains(document.activeElement)) button.current!.focus({ preventScroll: true })
     setOpen(false)
   }
-  const pick = (s: Show, i: number) => {
+  const pick = (s: Card, i: number) => {
     openShow(s, document.getElementById(`${listId}-${i}`)!)
     hide()
   }
