@@ -128,6 +128,7 @@ D.Gray-man | 1482 x2 | 32370
 March Comes in Like a Lion | 31646 | 35180
 Kamisama Kiss | 14713 | 25681
 Himouto! Umaru-chan | 28825 | 35376
+OreImo | 8769 | 13659
 Saekano: How to Raise a Boring Girlfriend | 23277 | 30727
 Hajime no Ippo | 263 | 5258 | 19647
 The Asterisk War | 30544 | 31737
@@ -169,7 +170,7 @@ Moriarty the Patriot | 40911 + 43325
 My Next Life as a Villainess: All Routes Lead to Doom! | 38555 | 42282
 Chihayafuru | 10800 | 14397 | 37379
 Cardcaptor Sakura | 232 x3 | 33354
-Baki | 34443 | 39555 | 42940 | 51318
+Baki | 34443 | 39555 | 42940 | 51318 | 58573 + 63833
 Dagashi Kashi | 31636 | 36049
 We Never Learn: BOKUBEN | 38186 | 40004
 Sound! Euphonium | 27989 | 31988 | 39894
@@ -222,6 +223,7 @@ Space Dandy | 20057 | 23327
 Gantz | 384 | 395
 Ascendance of a Bookworm | 39468 | 40815 | 42429 | 57466
 Real Girl | 36793 | 37956
+Diabolik Lovers | 17513 | 29974
 Arakawa Under the Bridge | 7647 | 9074
 Nyaruko: Crawling with Love! | 11785 | 15699
 Nanbaka | 30016 | 34414
@@ -254,6 +256,7 @@ Higurashi: When They Cry - Gou | 41006 | 48488
 Dead Mount Death Play | 53613 + 54743
 Hi Score Girl | 21877 | 39570
 Restaurant to Another World | 34012 | 48804
+I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability | 53516 | 59095
 Medaka Box | 11761 | 14527
 You and I Are Polar Opposites | 60371 | 63832
 Mobile Suit Gundam: Iron-Blooded Orphans | 31251 | 33051
@@ -270,6 +273,7 @@ Junjo Romantica | 3092 | 4814 | 25649
 Ace of Diamond | 18689 | 30230 | 38731 | 58877 + 64505
 Kingdom | 12031 | 17389 | 40682 | 50160 | 53223 | 61517
 Hetalia: Axis Powers | 5060 x2 | 8479 x2 | 15195 | 28607 | 43591
+The Fruit of Evolution: Before I Knew It, My Life Had It Made | 46985 | 51495
 Knights of Sidonia | 19775 | 24893
 Yowamushi Pedal | 18179 | 24277 | 31783 | 35789 | 50552
 By the Grace of the Gods | 41312 | 49109
@@ -288,6 +292,7 @@ Yu-Gi-Oh! GX | 482 x4
 Mobile Suit Gundam 00 | 2581 | 3927
 Shugo Chara! | 2923 | 5262 | 7082
 Pop Team Epic | 35330 | 50663
+The Iceblade Sorcerer Shall Rule the World | 51711 | 64254
 Clevatess | 59205 | 62513
 Sekai Ichi Hatsukoi: The World's Greatest First Love | 9926 | 11123
 Radiant | 37202 | 39355
@@ -338,6 +343,7 @@ Mobile Suit Gundam SEED | 93 | 94
 Princess Tutu | 721 x2
 Utawarerumono | 856 | 30901 | 40590
 Tsurune: Kazemai High School Kyudo Club | 36653 | 52826
+Beatless | 36516 + 38020
 Aria the Animation | 477 | 962 | 3297
 Mr. Osomatsu | 31174 | 35067 | 42391 | 58996
 Magia Record: Puella Magi Madoka Magica Side Story | 38256 | 41530 | 49291
@@ -346,6 +352,7 @@ Valvrave the Liberator | 16668 | 18295
 Mission: Yozakura Family | 53865 | 60055 + 64503
 Hakuoki: Demon of the Fleeting Blossom | 6895 | 9065 | 13115
 Magical Girl Raising Project | 33003 | 54344
+Fairy Gone | 39063 | 39811
 Tougen Anki | 58811 | 63181
 The Café Terrace and Its Goddesses | 52973 | 55749
 Ron Kamonohashi's Forbidden Deductions | 53879 | 57635
@@ -365,10 +372,11 @@ Slayers | 534 | 535 | 1172 | 4028 | 5233
 JoJo's Bizarre Adventure (1993) | 666 | 665
 Full-Time Magister | 34300 | 36318 | 38528 | 40005 | 48941 | 49572 | 62719
 Yu-Gi-Oh! 5D's | 3972 x5
+Dies irae | 32271 + 36515
 Ace Attorney | 31630 | 37490
 7 Seeds | 38735 | 40602
 Gunbuster | 949 | 1002
-Scissor Seven | 38409 | 40784 | 45556 | 54029
+Scissor Seven | 38409 | 40784 | 45556 | 54029 | 59150
 The Morose Mononokean | 32696 | 37958
 High Card | 49154 | 54869
 Fist of the North Star | 967 x4 | 1356
@@ -377,8 +385,10 @@ Haruka Nogizaka's Secret | 3467 | 6023 | 10928
 Ishura | 54449 | 58484
 Hozuki's Coolheadedness | 20431 | 35075 + 37029
 Dropkick on My Devil! | 36906 | 39049 | 42994
+Forest of Piano | 36652 | 37975
 Zatch Bell! | 250 x3
 Pokémon the Series: Sun & Moon | 34034 x3
+One Room | 34392 | 36431 | 41364
 Orient | 45560 + 51368
 White Album | 4720 | 6165
 Yashahime: Princess Half-Demon | 41911 | 48505
@@ -390,6 +400,7 @@ Symphogear | 11751 | 15793 | 21573 | 32836 | 32843
 Star Blazers: Space Battleship Yamato 2199 | 12029 | 33064 | 40389
 Sasaki and Peeps | 52482 | 58518
 Fushigi Yugi: The Mysterious Play | 123 x2
+The Silver Guardian | 32936 | 35757
 Bakugan Battle Brawlers | 2156 | 5337 | 7334 | 10330
 Beyblade | 288 | 1669 | 1668
 The Tower of Druaga: The Aegis of Uruk | 3230 | 4726
@@ -404,10 +415,13 @@ Yamishibai: Japanese Ghost Stories | 19383 | 22537 | 31994 | 34467 | 35714 | 378
 Umamusume: Cinderella Gray | 59636 + 61930
 Saint Seiya: The Lost Canvas | 6171 | 9130
 Chitose Is in the Ramune Bottle | 59517 | 62484
+Pokémon: Black & White | 9107 + 14093 + 17115 + 17873 x3
 Phi-Brain: Puzzle of God | 9981 | 12753 | 15651
+Lupin III | 1412 | 1425 | 1426 | 27947 | 35857 | 49040
 Magical Girl Lyrical Nanoha | 76 | 77 | 1915
 Hell Mode: The Hardcore Gamer Dominates in Another World with Garbage Balancing | 60460 | 63817
 Take My Brother Away | 35015 | 37924 | 39959 | 42238 | 49599
+Legend of the Galactic Heroes: Die Neue These | 31433 | 36369 + 36370 + 36371 | 42886 | 51805
 Major | 627 | 558 | 1842 | 3226 | 5028 | 7655
 BanG Dream! | 33573 | 37869 | 37870
 Big Windup! | 2159 | 7720
@@ -416,10 +430,12 @@ Birdy the Mighty: Decode | 3974 | 5074
 Pokémon Journeys: The Series | 40351 x3
 The Story of Saiunkoku | 957 | 1914
 Asura Cryin' | 5342 | 6676
+Cupid's Chocolate | 32323 | 36848
 La Corda d'Oro: Primo Passo | 1579 | 20971
 The Vampire Dies in No Time | 41833 | 50287
 The Seven Deadly Sins: Four Knights of the Apocalypse | 51794 | 58511
 Medalist | 55318 | 61335
+Tokyo Majin | 1860 | 2683
 Urusei Yatsura (1981) | 1293 x4
 Reikenzan: Hoshikuzu-tachi no Utage | 32094 | 33019
 Saki | 5671 | 10884 | 16123
@@ -435,6 +451,7 @@ Sonic X | 1816 x3
 Kaleido Star | 427 x2
 Show by Rock!! | 27441 | 32038 | 40763 | 41520
 Encouragement of Climb | 14355 | 21435 | 35672 | 48491
+Inazuma Eleven Go | 10507 | 13261 | 18097
 Vandread | 180 | 181
 Touken Ranbu: Hanamaru | 33023 | 34863
 Mermaid Melody: Pichi Pichi Pitch | 521 | 1110
@@ -443,81 +460,206 @@ You're Being Summoned, Azazel | 10216 | 16241
 Cute High Earth Defense Club LOVE! | 27727 | 31417
 Kemono Friends | 33089 | 35313
 Shy | 53237 | 57567
+Captain Tsubasa (2018) | 36934 | 54803
 Sgt. Frog | 516 x7
 Yu-Gi-Oh! Zexal | 10015 | 15489
 Love Live! Nijigasaki High School Idol Club | 40879 | 48916
 Malevolent Spirits: Mononogatari | 50384 | 54883
 Kodocha | 1486 x2
+THE IDOLM@STER CINDERELLA GIRLS | 23587 | 30344
 Maria Watches Over Us | 158 | 444 | 1729 | 3750
 Gundam Build Fighters | 19319 | 24625
 Magic Knight Rayearth | 435 | 1563
+Sorcerous Stabber Orphen | 37576 | 41573 | 53162 | 54738
 Lagrange: The Flower of Rin-ne | 11227 | 12281
 Moyashimon | 3001 | 13409
+Sword Gai The Animation | 27783 | 37655
 Love Live! Superstar!! | 41169 | 50203 | 53287
+D.C.~Da Capo~ | 62 | 291
 IDOLiSH7 | 33899 | 37962 | 45577 + 46654
 Fog Hill of Five Elements | 37936 | 50407
+Bye Bye, Earth | 53626 | 59819
 Bananya | 32664 | 40228 | 59666
 Birdie Wing: Golf Girls' Story | 50248 | 52229
+BBK/BRNK | 32023 | 33041
 Blue Orchestra | 51614 | 56877
 Sengoku Youko | 56242 | 58488
 Teekyu | 15125 | 18121 | 20473 | 26395 | 30567 | 31440 | 32228 | 33811 | 35370
 Yu-Gi-Oh! Arc-V | 21639 x3
 Dragon Raja: The Blazing Dawn | 44408 | 59662
 Chi's Sweet Home | 3841 | 6024
+The Prince of Tennis II | 11371 | 21755 | 50099 | 55570 | 62534
 Hypnosis Mic: Division Rap Battle - Rhyme Anima | 40803 | 54858
 Bubblegum Crisis | 1347 | 1348
 Emma: A Victorian Romance | 345 | 2035
 Mobile Suit Gundam Thunderbolt | 31973 | 34391
 Pretty Cure | 603 | 1929
 Medabots | 1138 | 4052
+Build-Divide -#000000- Code Black | 48776 | 48777
 AKB0048 | 12149 | 14941
 Ojamajo Doremi | 350 | 351 | 352 | 353
 Psychic Princess | 38917 | 60577
+Synduality: Noir | 53026 + 56731
+Lostorage incited WIXOSS | 33197 | 34607
+Active Raid | 31790 + 32301
 Tenchi Muyo! Ryo-Ohki | 539 | 540 | 541 | 31861 | 40097
+Saiyuki | 129 | 130 | 131 | 33726 | 45783
+Blue Dragon | 2142 + 4197
 Rakshasa Street | 33350 | 42359 | 55790
+Cardfight!! Vanguard | 9539 | 13145 | 15611 | 21729
 Summer Storm! | 5597 | 6712
 Crest of the Stars | 290 | 396 | 397
+Muhyo & Roji's Bureau of Supernatural Investigation | 37487 | 39948
+Wake Up, Girls! | 19023 | 34522
+Digimon Fusion | 8624 | 10444 | 11385
+Tales of Symphonia The Animation: Sylvarant-hen | 1731 | 5306 | 8995
+Saint Seiya Omega | 12929 x2
+Orphen | 1017 | 1018
+Let's Make a Mug Too | 42568 | 49263
 Tamayura: Hitotose | 10232 | 15731
+Yu-Gi-Oh! VRAINS | 34866 x3
 Haré+Guu | 253 | 254 | 255
 Fafner | 75 | 17080 + 30549
+Miss Monochrome The Animation | 20033 | 30384 | 31560
+The Fire Hunter | 43760 | 54754
 Zoids | 763 x2
 Yokohama Kaidashi Kikou | 975 | 976
 Monster Rancher | 1469 x2 | 13201
+Operation Han-Gyaku-Sei Million Arthur | 37555 | 38268
 Blades of the Guardians | 44388 | 62241
+Tokyo Mew Mew New | 41589 | 53097
+Obey Me! | 48641 | 52045
 Patlabor: The TV Series | 324 | 1289
 D4DJ First Mix | 39681 | 51586
 Aikatsu! | 15061 x4
+Inazuma Eleven: Ares | 33733 | 38235
+B-Project: Kodou*Ambitious | 33046 | 36483 | 44081
+Detective Opera Milky Holmes | 7768 | 11341 | 17267 | 27629
+Muv-Luv Alternative | 40608 | 50638
+Starmyu | 30375 | 33362 | 36536
+Anyway, I'm Falling in Love with You. | 58259 | 61325
 Fox Spirit Matchmaker | 31499 | 33209 | 33446 + 36823 | 36545 | 36824 | 38533 | 40806 | 42176 | 44097 | 48694 | 55009 | 59291 | 60426
+Hana-Kimi | 58861 | 63780
+Pingu in the City | 36259 | 38262
 MegaMan NT Warrior | 1710 | 2108 | 2109 | 2110 | 2713
+Black Jack (2004) | 2213 | 2214
+Disney Twisted-Wonderland: The Animation - Episode of Heartslabyul | 50139 | 60348
+Beyblade Burst | 31049 | 34901 | 37283 | 39282 | 41439 | 48455
+Neo Angelique Abyss | 3615 | 4662
 Yo-kai Watch | 19157 | 37324 | 39277 | 48365
 You're Under Arrest | 1577 + 1372 | 2014 | 3000
+Dirty Pair | 424 + 1803
 Magilumiere Magical Girls Inc. | 57360 | 60552
+A3! Season Spring & Summer | 39184 | 40272
+D.C.II: Da Capo II | 2595 | 3627
+12-sai.: Chicchana Mune no Tokimeki | 32601 | 33419
+Ghost in the Shell: SAC_2045 | 38799 | 41750
+A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized | 50421 | 58779
 Soul Land | 37150 | 37822
 Cinderella Chef | 37618 | 49847 | 51203
+Kagewani | 30524 | 32682
+Strange+ | 21067 | 23433
 All Saints Street | 41611 | 42640 | 49587 | 53859
 Saber Marionette J | 573 | 1231
 Moomin | 2150 | 5712
+Yatogame-chan Kansatsu Nikki | 37940 | 39960 | 42959 | 50438
 Space Battleship Yamato (1974) | 1650 | 1651 | 1652
+Anime de Training! Ex | 31519 | 33746
+A Day Before Us | 42632 | 42629
+AMAIM Warrior at the Borderline | 48466 + 50678
+Hero Mask | 38628 | 40154
 The File of Young Kindaichi | 2076 | 22817 | 31227
 Major 2nd | 36565 | 40504
+Blue Miburo | 56647 | 61333
+Happy☆Lesson | 260 | 261
 Ultraman | 36871 | 39935 | 51653
+To Heart | 472 | 685
+3x3 Eyes | 300 | 1225
+Rail Romanesque | 40958 | 44583
+Galaxy Angel | 383 | 652 | 653 | 655
+Polyphonica | 1727 | 5504
+Dinosaur King | 3576 | 5725
+Ai-Mai-Mi | 16169 | 23551 | 34295
+Space Battleship Tiramisu | 36267 | 37988
+Kaginado | 48775 | 50685
 Ninja Girl & Samurai Master | 32829 | 34978 | 37126
 Someday's Dreamers | 273 | 4483
+Be My Wife | 39188 | 44221 | 48962
+Rainy Cocoa | 28981 | 31139 | 33245 | 35923 | 37747
+TSUKIUTA. The Animation | 33037 | 38669
+Hotel Inhumans | 60260 | 62590
+Hell Teacher: Jigoku Sensei Nube | 59342 + 61608
 MIX | 38098 | 52614
 ClassicaLoid | 31157 | 35334
 Cat's Eye | 2043 x2
+Sister Princess | 836 | 835
+Monster List | 29089 | 36160
+Monster Strike | 30757 | 34670 + 36246 | 38022
+Morita-san wa Mukuchi. | 10671 | 11615
+Himawari! | 910 | 1988
+Bakumatsu | 37584 | 38860
 The King of Braves GaoGaiGar | 890 | 1382
 Pretty Rhythm: Aurora Dream | 10257 | 12863 | 17249
 PriPara | 23135 x3 | 34787
+Duel Masters | 1685 | 4443 | 4444 | 10526 | 10527 | 10528 | 10524 | 21997 | 21999 | 23409 | 29687 | 32582
 A Will Eternal | 41923 | 49574 | 56215 | 62248
 Rising Impact | 57487 | 59497
+With Vengeance, Sincerely, Your Broken Saintess | 59961 | 64180
+National Husband Bring Home | 34602 | 37044 | 37181 | 38677
 IGPX: Immortal Grand Prix | 3270 | 1410
+Aikatsu Stars! | 32717 x2
 Astro Fighter Sunred | 5005 | 6582
+Robot Girls Z | 19799 | 29035
+Comic Party | 289 | 706
+Dominion | 1151 | 1152
+Nurse Witch Komugi | 615 | 921
+Jubei-chan the Ninja Girl: Secret of the Lovely Eyepatch | 635 | 636
+Yes! Precure 5 | 1932 | 3692
+Onegai My Melody | 2489 | 4114 | 5520
+Knights of the Zodiac: Saint Seiya | 36040 | 52273 | 53748
+Knight Hunters | 447 | 446
+Hey, Your Cat Ears Are Showing! | 38217 | 39380
+Fairies Album | 41224 | 44067 | 50537 | 57995 | 60562
+KamiErabi GOD.app | 54798 | 56967
+Shoshimin: How to Become Ordinary | 57810 | 59828
+Ranma ½ (2024) | 59145 | 60564
+Mahjong Soul Pong | 50789 | 57753
+Pucca | 6609 | 10810
 Pui Pui Molcar | 44235 | 51986
+Kizuna no Allele | 51139 | 55775
+Pokémon Concierge | 54633 + 58953
+Tsukipro The Animation | 34474 | 37008
+Urawa no Usagi-chan | 27927 | 35335
+GUNDAM BUILD DIVERS Re:RISE | 40192 | 40942
+Code-E | 2564 | 4209
+Ultimate Muscle | 1707 | 5967 | 5968
+Cardfight!! Vanguard: overDress | 42516 + 48862 | 49819 | 49820 | 52079
+Tales of Demons and Gods | 35626 | 37164 | 38435 | 40734 | 50274 | 59891 | 54285 | 58744 | 62026 | 64455
+Witchy Pretty Cure! | 31884 | 54717
+Megaton Musashi | 33737 | 50559
 How Dare You!? | 59001 | 60191
+Cardfight!! Vanguard G | 27815 | 31196 | 32802 | 34077 | 36022
+Battle Through the Heavens | 36491 | 37176 | 38436 | 44412 | 51039
+The Guyver: Bio-Booster Armor | 6016 | 1336
 Nights with a Cat | 51692 | 54198 | 58199
+Buzzer Beater | 406 | 2684
+Project ARMS | 1492 | 1493
+Angel Tales | 682 | 684
+Beet the Vandel Buster | 8 | 1123
+Puniru is a Kawaii Slime | 57517 | 60603
+Super Heavy God Gravion | 833 | 1149
+Cooking with Valkyries | 40100 | 42206
+Shounen Hollywood: Holly Stage for 49 | 23151 | 27741
+Mysterious Joker | 24909 | 28869 | 31670 | 33490
+Cardfight!! Vanguard (2018) | 37476 | 39244 | 40167 | 41283
 Kinnikuman | 3272 | 3281
+Tonbo! | 55194 | 59175
+Eat-Man | 1704 | 1599
 No Doubt in Us | 41221 | 50403
+Megaman Star Force | 1835 | 3493
+Battle B-Daman | 2789 | 4667
+Tesagure! Bukatsumono | 19919 | 21851 | 28835
+The Galaxy Railways | 1490 | 2717
 Chibi Maruko-chan | 951 | 6149
 Swallowed Star | 44218 | 49571 | 56523 | 56524
 Magical Circle Guru Guru | 331 | 332
