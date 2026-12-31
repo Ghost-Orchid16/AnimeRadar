@@ -1838,7 +1838,7 @@
 40416 | Date A Bullet: Dead or Bullet | 15583 | Fantasy, Action, Sci-Fi
 42423 | Date A Bullet: Nightmare or Queen | 15583 | Action, Fantasy, Sci-Fi
 38349 | Wotakoi: Love is Hard for Otaku OVA | 35968 | Comedy, Romance, Slice of Life | How did the grumpy Kabakura and the loud Koyanagi become a couple? The first extra episode tells of their time at school, when they fought on the volleyball court. The others stay with the four friends at the office.
-51135 | Rent-a-Girlfriend: Date Movie | 40839 | Romance, Comedy
+51135 | Rent-a-Girlfriend: Date Movie | 40839 | Romance, Comedy | Thirty-two tiny scenes, hardly a minute each, in which the girls from the series go on dates with you.
 52289 | Rent-a-Girlfriend Season 2: Date Movie | 40839 | Romance, Comedy, Slice of Life
 58369 | Rent-a-Girlfriend Season 3: Kanokari Call | 40839 | Comedy, Romance
 42867 | Rent-a-Girlfriend Petit | 40839 | Comedy, Slice of Life
@@ -1932,7 +1932,7 @@
 12113 | Berserk: The Golden Age Arc II - The Battle for Doldrey | 33 | Action, Horror, Fantasy, Drama | The fortress of Doldrey is thought to be impossible to conquer, and Griffith's band of mercenaries, of all people, is supposed to do it. At the height of their fame things begin to crack between him and Guts. The second of three films.
 12115 | Berserk: The Golden Age Arc III - The Advent | 33 | Action, Horror, Drama, Fantasy | Guts returns after a year and finds the Band of the Hawk hunted and in ruins. He helps to free Griffith from the dungeon, and then the sky goes dark. The third film is extremely brutal and also shows sexual violence.
 52657 | Ranking of Kings: The Treasure Chest of Courage | 40834 | Fantasy, Adventure, Drama | Short stories about Bojji, Kage and the others. They tell what happened before, between and after the events of the series: small moments of courage and friendship.
-60480 | Minute! Kaiju No. 8 | 52588 | Comedy, Sci-Fi, Action
+60480 | Minute! Kaiju No. 8 | 52588 | Comedy, Sci-Fi, Action | What do the members of the defence force do when there's no monster to be fought? Thirty-one tiny scenes from their everyday life, with Kafka and all the others.
 59490 | Kaiju No. 8: Hoshina's Day Off | 52588 | Slice of Life, Comedy, Action, Sci-Fi
 63138 | Kaiju No. 8: Narumi's Week at Work | 52588 | Sci-Fi
 882 | Yu Yu Hakusho: The Movie | 392 | Action, Supernatural, Fantasy
@@ -1951,7 +1951,7 @@
 18661 | Kamisama Kiss OVA | 14713 | Romance, Comedy, Supernatural, Fantasy
 30709 | Kamisama Hajimemashita: Kako-hen | 14713 | Romance, Comedy, Fantasy, Supernatural | Tomoe falls seriously ill because of an old curse. To save him, Nanami travels five hundred years into the past, where he was still a wild demon who loved another woman. Four long episodes that answer a lot of questions.
 33323 | Kamisama Hajimemashita: Kamisama, Shiawase ni Naru | 14713 | Romance, Comedy, Supernatural, Fantasy
-38154 | 3-gatsu no Lion: Ugoku! Nya Shogi | 31646 | Comedy, Slice of Life
+38154 | 3-gatsu no Lion: Ugoku! Nya Shogi | 31646 | Comedy, Slice of Life | Ten very short lessons in which cats show how the pieces of the Japanese board game shogi are allowed to move. Cheerful and really easy to understand.
 10020 | OreImo Specials | 8769 | Comedy, Romance, Drama | Four episodes that branch off near the end of the first season and tell it differently, closer to the novels. Whoever wants to go on with the second season should watch this version.
 18857 | OreImo 2 Specials | 8769 | Comedy, Romance, Slice of Life | The last three episodes of the second season, which only appeared later. Here Kyosuke has to give all the girls an answer. The ending is about brother and sister and is still argued over by fans today.
 19845 | Ore no Imouto ga Konnani Kawaii Wake ga Nai.: SD Chara ni Yoru Short Movie | 8769 | Comedy, Slice of Life | Thirteen little sketches in which the characters have big heads and short legs and make fun of themselves.
@@ -2039,7 +2039,7 @@
 36275 | Natsume's Book of Friends Season 6 Specials | 4081 | Slice of Life, Supernatural | The spirit of a felled tree asks Natsume for water every day until it dies. In the second story a little girl loses her way in a strange forest and tells of a white owl. Two quiet, touching episodes.
 60302 | Natsume's Book of Friends Season 7: The Outstretched Hand | 4081 | Slice of Life, Supernatural, Drama
 8532 | Reborn! Here Comes a Vongola Family-Style School Trip! | 1604 | Action, Comedy
-37265 | GOD EATER Reso Somehow Theatre | 27631 | Comedy, Sci-Fi, Fantasy
+37265 | GOD EATER Reso Somehow Theatre | 27631 | Comedy, Sci-Fi, Fantasy | Eight short, silly episodes with the hunters of monsters from the mobile game, who'd really much rather eat, sleep and tease each other.
 37663 | God Eater Reso Nantoka Gekijou: Nagerareta Shokupan | 27631 | Comedy, Fantasy, Sci-Fi
 31757 | Kizumonogatari Part 2: Hot-Blooded | 9260 | Action, Supernatural, Mystery, Horror | Koyomi has to win back the limbs of the vampire he saved. Three hunters are in his way: a vampire, a half-vampire and a priest who's more dangerous than both of them. The second of three films, with splendid fights.
 31758 | Kizumonogatari Part 3: Cold-Blooded | 9260 | Supernatural, Action, Mystery, Horror | Araragi has won back the vampire Kiss-Shot's arms and legs, and she could make him human again. Then he sees what she really is. The last and bloodiest part of the story.
@@ -2132,7 +2132,7 @@
 35135 | Anemone: Eureka Seven Hi-Evolution | 237 | Sci-Fi, Adventure, Drama, Action | Anemone lost her father in the fight against a power called Eureka. Years later she's sent right into the middle of it and finds a girl who keeps dreaming up the same boy. The second of three films.
 35136 | Eureka Seven Hi-Evolution 3 | 237 | Sci-Fi, Adventure, Drama, Action | Eureka has lost her powers and is a soldier now. She's supposed to protect little Iris, who has the same gift that she once had, and at first the two can't stand each other. The last of three films.
 20745 | Love Live! School Idol Project OVA | 15051 | Music, Slice of Life, Comedy
-61806 | Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | 15051 | Music, Slice of Life, Comedy
+61806 | Love Live! Hasunosora Jogakuin School Idol Club Movie: Bloom Garden Party | 15051 | Music, Slice of Life, Comedy | The great garden party is just ahead, the stage that Kaho and the others have been working towards for a whole year. It's also the last day with the oldest girls before they leave school. A film about singing and saying goodbye.
 21667 | Non Non Biyori: We're Going to Okinawa | 17549 | Slice of Life, Comedy
 32547 | Non Non Biyori Repeat: Hotaru Had Fun | 17549 | Slice of Life, Comedy
 49521 | Non Non Biyori Nonstop: Our Club Worked Hard | 17549 | Slice of Life, Comedy
@@ -2205,7 +2205,7 @@
 36468 | Girls' Last Class | 35838 | Comedy, Slice of Life
 49507 | Shuumatsu no Walküre Mini Anime | 44942 | Fantasy
 55977 | Record of Ragnarok Mini Anime (Cartoon Network Nite) | 44942 | Comedy, Action
-54990 | Shuumatsu no Walküre II Mini Anime | 44942 | Comedy, Action
+54990 | Shuumatsu no Walküre II Mini Anime | 44942 | Comedy, Action | Eighteen tiny scenes in which gods and human beings make fools of themselves as small round figures, instead of fighting to the death.
 56906 | I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too: Real World | 52830 | Fantasy, Adventure, Action | Yuya used to be bullied, and since his visits to another world he's been strong, good-looking and still just as kind. A long new episode that goes on after the series and stays in the real world.
 51243 | Aharen-san wa Hakarenai Mini | 49520 | Comedy, Slice of Life
 61903 | Kaguya-sama: Love Is War - Stairway to Adulthood | 52198 | Comedy, Romance, Drama | Years after leaving school Kaguya finds an old photo album and thinks back to the first months with Miyuki. A long special that's all about the two as a couple, funny and very fond.
@@ -2218,7 +2218,7 @@
 37078 | The King's Avatar (2018) | 33926 | Action, Drama | The big All-Star tournament is on, and the retired champion Ye Xiu only wanted to watch. Three episodes that go on from the series, with a duel that shows everybody who the old master still is.
 60513 | Quanzhi Gaoshou: Rongyao Xiao Juchang | 33926 | Comedy, Sports | The players as small children at a sports day: tug-of-war, three-legged races and snowball fights instead of computer games. Twelve tiny, cute episodes for fans.
 40841 | Ascendance of a Bookworm: Side Story | 39468 | Fantasy, Slice of Life, Comedy
-42831 | Talentless Nana Mini Anime | 41619 | Comedy, Supernatural
+42831 | Talentless Nana Mini Anime | 41619 | Comedy, Supernatural | Twelve tiny comic episodes about the pupils on the island, in which things are a good deal more harmless than in the series.
 27417 | Diabolik Lovers OVA | 17513 | Romance, Supernatural
 33148 | Detective Conan: Let's Experience the Jomon Period! | 235 | Mystery, Historical, Slice of Life
 1369 | Detective Conan OVA 01: Conan VS KID VS Yaiba | 235 | Mystery, Comedy, Adventure, Action
@@ -2320,7 +2320,7 @@
 4918 | xxxHOLiC Shunmuki | 861 | Mystery, Supernatural, Drama, Comedy | Watanuki has a dream from which he can't find his way out by himself. He's supposed to look for something, and Domeki comes along. Two episodes with ties to the series Tsubasa.
 6864 | xxxHOLiC Rou | 861 | Mystery, Supernatural, Drama | Years later Watanuki runs the wish shop in Yuuko's place and waits for her to come back. He never leaves the house and doesn't grow any older, while his friends do.
 40013 | Carole & Tuesday Specials | 37435 | Comedy
-51738 | Kakkou no Iikagen | 48675 | Comedy, Fantasy
+51738 | Kakkou no Iikagen | 48675 | Comedy, Fantasy | Twenty-two tiny comic scenes with the two who were swapped at birth, and everybody who makes their lives more complicated.
 1764 | Slam Dunk: The Movie | 170 | Sports, Drama
 1861 | Slam Dunk: National Domination! Sakuragi Hanamichi | 170 | Sports, Drama | During the qualifying rounds Shohoku have to play against a team whose trainer learnt from their own. Hanamichi thinks he's a genius, of course. A short film with a match that doesn't happen in the series.
 2498 | Slam Dunk: Shohoku Maximum Crisis! Burn Sakuragi Hanamichi | 170 | Sports, Drama | After a painful defeat Hanamichi has shaved off his hair, and the trainer arranges a match against a school nobody knows. They turn out to be much too good. A short film with a story of its own.
@@ -2390,7 +2390,7 @@
 59465 | Fate/Grand Order: You've Lost Ritsuka Fujimaru Season 2 | 38084 | Comedy, Fantasy | The second round of tiny sketches: Ritsuka still doesn't get it, and the heroes from history despair of him all over again.
 62149 | Fate/Grand Order: You've Lost Ritsuka Fujimaru Season 3 | 38084 | Comedy, Fantasy | What's this thing for? What's for lunch today? In the third round, too, Ritsuka asks the simplest questions and causes chaos among the legendary heroes.
 30290 | Fw:Hamatora | 20689 | Mystery, Comedy | A summary of both seasons about the detectives with superpowers, retold from Birthday's point of view, with a few new scenes. Good as a reminder, too quick for beginners.
-30291 | Mini Hama: Minimum Hamatora | 20689 | Comedy, Mystery
+30291 | Mini Hama: Minimum Hamatora | 20689 | Comedy, Mystery | Eight short episodes in which the detectives with the special gifts turn up as small round figures and take on very silly cases.
 31923 | Mini Hama: Minimum Hamatora Movies | 20689 | Comedy, Mystery
 656 | Air in Summer | 101 | Romance, Comedy, Drama, Historical | A thousand years ago the princess with the wings flees from her prison with a soldier and her maid, to look for her mother. Two episodes on the old story that the series could only touch on.
 713 | Air: The Motion Picture | 101 | Romance, Drama, Supernatural | The traveller Yukito meets the lonely, sick Misuzu in a town by the sea, and at the same time the film tells of a winged princess from days gone by. The same story as the series, but with quite different pictures.
@@ -2425,7 +2425,7 @@
 56671 | Burn the Witch #0.8 | 41468 | Fantasy, Action
 51569 | Mobile Suit Gundam: Iron-Blooded Orphans Special Edition | 31251 | Sci-Fi, Drama, Action | The story of the young mercenaries of Tekkadan, cut down from fifty episodes to nine and with some newly drawn scenes. For a quick way in, or for anyone who wants to live through it all again.
 62264 | Kidou Senshi Gundam: Tekketsu no Orphans - Makuai no Kusabi | 31251 | Sci-Fi, Drama, Action
-62805 | Mobile Suit Gundam: Iron-Blooded Orphans – Urdr Hunt Special Edition: Path of the Little Challenger | 31251 | Sci-Fi, Drama, Action
+62805 | Mobile Suit Gundam: Iron-Blooded Orphans – Urdr Hunt Special Edition: Path of the Little Challenger | 31251 | Sci-Fi, Drama, Action | While all the world is talking about the boys of Tekkadan, Wistario is growing up on a forgotten colony near Venus, where convicts are sent. A girl offers to guide him in a mysterious hunt, and he sees a chance for his home.
 61719 | To Be Hero X Character Story Movie | 53447 | Action
 23441 | Love Stage!!: Chotto ja Nakutte | 21105 | Romance, Comedy, Drama
 644 | Honey and Clover Specials | 16 | Comedy, Romance, Drama, Slice of Life | Two small extra stories: one about Lohmeyer, the good-natured giant among the students, the other about Miwako, who keeps thinking up new ways to tease poor Yamazaki.
@@ -2533,7 +2533,7 @@
 31754 | Aoharu x Machinegun: This is a Battlefield for Beasts! | 30205 | Comedy, Sports
 5065 | Detroit Metal City: Birth of the Metal Devil | 3702 | Comedy, Music
 38325 | Yi Ren Zhi Xia: Fanwai Pian | 33421 | Action, Supernatural, Comedy
-58056 | The Outcast Special | 33421 | Action, Supernatural
+58056 | The Outcast Special | 33421 | Action, Supernatural | Zhang Chulan and Feng Baobao have to take a legendary sword to the border, as was promised to a Japanese family decades ago. A band of ninja is after it. An extra as long as a film.
 6368 | Legend of Regios | 4186 | Sci-Fi
 1719 | Rozen Maiden: Ouvertüre | 64 | Action, Drama, Supernatural | Why do Shinku and Suigintou hate each other so much? The story goes back to old England, where the two living dolls got to know each other. Two episodes about what came before the series.
 2237 | Rozen Maiden: Meitantei Kunkun - Duell Walzer | 64 | Mystery, Comedy
@@ -2557,7 +2557,7 @@
 22583 | Space Brothers #0 | 12431 | Sci-Fi, Comedy, Drama, Slice of Life | Before the series: Hibito is about to become an astronaut, while his elder brother Mutta is having trouble at a car company. Whatever became of the promise they made as boys? A warm-hearted film.
 10893 | Kyousou Giga (2011) | 19703 | Action, Fantasy
 15359 | Kyousou Giga (2012) | 19703 | Action, Fantasy, Comedy | Five short episodes, the forerunner of the series: Koto and her two companions race through a mad mirror city in search of a strange rabbit. Colourful, loud and puzzling.
-44590 | Adachi to Shimamura Mini Anime | 39790 | Comedy, Slice of Life
+44590 | Adachi to Shimamura Mini Anime | 39790 | Comedy, Slice of Life | Thirty tiny scenes with Adachi and Shimamura as small round figures. Not much happens, and that's just what's nice about it.
 24451 | Kanojo ga Flag wo Oraretara: Christmas? Sonna Mono ga Boku ni Tsuuyou Suru to Omou no ka? | 19685 | Comedy, Romance
 1317 | The Illusionary Golden Bowl | 15 | Sports
 6418 | Eyeshield 21: Jump Festa 2005 Special | 15 | Sports, Comedy, Action
@@ -2633,8 +2633,8 @@
 31168 | Pokemon: Hoopa, The Mischief of Pokemon | 19291 | Adventure, Fantasy, Action
 31231 | Pokémon the Movie: Volcanion and the Mechanical Marvel | 19291 | Adventure, Fantasy | Volcanion hates human beings, and of all people it gets chained to Ash by a strange force. Together they set out to free the gentle mechanical Magearna, which has been kidnapped.
 34325 | Pokemon XY&Z Specials | 19291 | Adventure, Comedy, Fantasy, Action | In some ruins the professor finds the statue of a woman, and with it an old legend about two lovers, a destroyer and the power that keeps nature in balance. Two extra episodes after the series.
-31866 | Last Exile: Fam, the Silver Wing - Over the Wishes | 97 | Sci-Fi, Adventure, Action
-22113 | Kyoukaisenjou no Horizon: Kyokutou Naruhodo Kouza | 10456 | Comedy, Fantasy
+31866 | Last Exile: Fam, the Silver Wing - Over the Wishes | 97 | Sci-Fi, Adventure, Action | Fam, a cheeky sky pirate, saves the princess Millia, whose country has just been burnt to ashes. Together they want to win it back. The second series about the flying ships as a two-hour film with some new scenes.
+22113 | Kyoukaisenjou no Horizon: Kyokutou Naruhodo Kouza | 10456 | Comedy, Fantasy | Four short lessons in which the characters explain the extremely complicated world of the series. Afterwards you'll understand a little more of it, perhaps.
 33949 | Please tell me! Galko-chan OVA | 32013 | Comedy, Slice of Life
 23703 | Gatchaman Crowds: Embrace | 18229 | Sci-Fi, Action, Adventure
 30925 | Gatchaman Crowds Insight | 18229 | Action, Sci-Fi
@@ -2691,7 +2691,7 @@
 25567 | DRAMAtical Murder: Data_xx_Transitory | 23333 | Drama, Sci-Fi
 35720 | ACCA: 13-ku Kansatsu-ka Specials | 33337 | Slice of Life, Comedy | Six short extras: Jean, his sister Lotta and his friend Nino at home or in a bar, chatting about nothing in particular. As calm as the series, only without any plot against the state.
 39610 | ACCA: 13-Territory Inspection Department - Regards | 33337 | Mystery, Drama | The first anniversary is to be celebrated in all thirteen districts, and Jean has to travel once more. But his colleague suspects another betrayal, and his sister Lotta is keeping something from him. A quiet reunion.
-39316 | Busou Renkin: Mahiro no Busou Renkin Kouza | 1536 | Comedy, Slice of Life
+39316 | Busou Renkin: Mahiro no Busou Renkin Kouza | 1536 | Comedy, Slice of Life | Eleven tiny lessons from the discs, in which Kazuki's little sister Mahiro explains the world of the series in her own way.
 22057 | Inari Kon Kon OVA | 20457 | Comedy, Romance, Supernatural, Fantasy
 39708 | Fairy Ngoo | 39063 | Comedy, Music, Fantasy
 61891 | Oni and Momo Too | 58811 | Comedy, Fantasy | In the main series the descendants of demons and those of the hero Momotaro fight to the death. Here they're tiny and round and have nothing but nonsense in their heads. Short episodes for a laugh in between.
@@ -2748,8 +2748,8 @@
 11531 | Un-Go: Chapter of Inga | 10798 | Mystery, Supernatural | How the detective Shinjuro met Inga, the strange being who's been at his side ever since and can force one honest answer out of anybody. A dark story about war and lies that comes before the series.
 20479 | Hyperdimension Neptunia: The Eternity (True Ending) Promised | 16157 | Comedy, Fantasy, Action, Sci-Fi
 39638 | Hyperdimension Neptunia OVA | 16157 | Comedy, Action, Fantasy, Sci-Fi | The four goddesses and their sisters want to spend a holiday at a hot spring, and the younger ones are swallowed up by a hole into another world. There they meet somebody they know well, only quite different. Three episodes.
-46119 | Mashiro no Oto Mini | 42590 | Slice of Life, Comedy
-44585 | Japan Sinks 2020 Theatrical Edition: Unsinkable Hope | 40515 | Drama, Adventure, Sci-Fi, Suspense
+46119 | Mashiro no Oto Mini | 42590 | Slice of Life, Comedy | Thirty-three tiny comic scenes with the young shamisen player Setsu and his classmates as small round figures.
+44585 | Japan Sinks 2020 Theatrical Edition: Unsinkable Hope | 40515 | Drama, Adventure, Sci-Fi, Suspense | When the great earthquake comes, the four Mutous are all in different places. They find each other and set out, while the land is sinking bit by bit. The whole series as a film of two and a half hours.
 31280 | Selector Destructed WIXOSS Movie | 22273 | Suspense, Action, Drama | The two series about girls who fight for a wish with cards, cut together as a film with new scenes: what Tama and Iona were before, and how Ruuko finds an end to it.
 38313 | The Royal Tutor Movie | 34262 | Comedy, Historical | A king comes on a visit with his twin sons, who think themselves above everybody. The small, strict teacher Heine is supposed to teach them together with the four princes. A new story, made for the cinema.
 4454 | Macross F: Close Encounter - Deculture Edition | 3572 | Sci-Fi, Music, Action
@@ -2842,7 +2842,7 @@
 39538 | Hoozuki no Reitetsu 2nd Season OVA | 20431 | Comedy, Fantasy | Three more extra episodes from hell: the administration never sleeps, the dead make trouble, and Hozuki doesn't move a muscle.
 38383 | Dropkick On My Devil! Episode 12 | 36906 | Comedy, Supernatural, Fantasy
 40661 | Dropkick on My Devil!! Dash Episode 12 – Chapter Chitose | 36906 | Comedy, Supernatural
-52006 | Jashin-chan Mame Anime | 36906 | Comedy
+52006 | Jashin-chan Mame Anime | 36906 | Comedy | Thirty tiny scenes with the lazy, nasty demon Jashin-chan and the people who have to put up with her.
 55237 | Dropkick on My Devil!! Apocalypse Day | 36906 | Comedy, Supernatural
 43413 | Chiyuki no Fashion Check | 40392 | Comedy
 844 | Zatch Bell! 101st Devil | 250 | Action, Adventure, Comedy, Supernatural | A book too many: it's supposed to show Gash the way to his mother, but it leads him and his friends into another world. There he's taken for a thief and has a day to find the real one. The first film.
@@ -3036,7 +3036,7 @@
 5717 | Kiniro no Corda: Secondo Passo | 1579 | Music, Romance | The competition is over, but Kahoko goes on playing the violin. A brusque boy, a mysterious new pupil and a young school director bring fresh unrest. Two episodes after the series.
 60336 | Star Wars: Visions Volume 3 | 49357 | Sci-Fi, Action, Adventure | The third volume: nine short films by Japanese studios, each with a style of its own. Some go on with stories from the first volume, such as the duel and the ninth Jedi.
 61546 | Star Wars: Visions Presents - The Ninth Jedi | 49357 | Sci-Fi, Action, Adventure | Kara, a swordsmith's daughter with a great gift for the Force, goes on learning from an old master, while her father is held prisoner. A whole series that carries on one of the best short films.
-56978 | Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story Mini Anime | 52962 | Comedy, Fantasy
+56978 | Tearmoon Teikoku Monogatari: Dantoudai kara Hajimaru, Hime no Tensei Gyakuten Story Mini Anime | 52962 | Comedy, Fantasy | Twelve tiny comic scenes with the selfish princess Mia, who really only wants to keep her head on her shoulders.
 60295 | Welcome to Japan, Ms. Elf! Mini Anime | 57648 | Comedy
 16646 | Hanamaru Youchien: Panda Neko Taisou | 6574 | Music, Comedy, Slice of Life
 6772 | Broken Blade (2010) | 22433 | Action, Sci-Fi, Fantasy, Drama | In a land where everyone moves machines with magic, Rygart is the only one who can't do it. When war breaks out, he finds an ancient robot that obeys nobody but him. The first of six films.
@@ -3061,7 +3061,7 @@
 40665 | Shoujo☆Kageki Revue Starlight: Rondo Rondo Rondo | 35503 | Music, Drama, Fantasy | Every night the pupils of a drama school fight with swords and songs for the leading role. The series as a two-hour film, seen this time through the eyes of the one who's watching, with a new ending that makes you sit up.
 4715 | Shigofumi: Letters from the Departed Special | 3420 | Drama, Suspense, Supernatural
 24469 | Buddy Complex: Into the Skies of Tomorrow | 21437 | Sci-Fi, Action, Drama | The long ending to the series: Aoba and Dio go into the last battle side by side, and their opponent has grown old waiting for this day. Two episodes about time, friendship and a promise.
-39709 | Amanchu!: Upyopyo Dive Tsukkome! Umi no Sekai! | 31771 | Comedy, Slice of Life
+39709 | Amanchu!: Upyopyo Dive Tsukkome! Umi no Sekai! | 31771 | Comedy, Slice of Life | Six very short comic extras from the discs about the girls from the diving club and life under water.
 33818 | Amanchu! Episode 13: The Story of the Promised Summer and New Memories | 31771 | Slice of Life
 45961 | Assault Lily: Fruits | 40550 | Comedy, Fantasy, Slice of Life
 83 | Mobile Suit Gundam: The 08th MS Team - Miller's Report | 81 | Sci-Fi, Drama, Action, Romance | Shiro was alone with an enemy pilot in the mountains, and now he's suspected of being a spy. An investigator questions his whole unit. Partly a summary of the series, with a few new scenes.
@@ -3144,14 +3144,14 @@
 17739 | Hidamari Sketch: Sae & Hiro Graduation | 1852 | Slice of Life, Comedy | First the entrance exams, then the last day at school: Sae and Hiro are leaving, and Yuno has to say goodbye to them. Two episodes that end the series with a smile and a tear.
 61926 | Summer Pockets Season 1: Omnibus | 50694 | Romance, Drama | The summer on the island cut together for the cinema, beginning with the story of Tsumugi, the girl from the lighthouse, who hopes to find out before the holidays are over what she really wants to do.
 46587 | Heaven's Design Team: Idea 13 | 41762 | Comedy, Fantasy, Slice of Life
-10592 | s.CRY.ed Alteration I: Tao | 168 | Action, Sci-Fi, Adventure
-12223 | s.CRY.ed Alteration II: Quan | 168 | Action, Sci-Fi, Adventure
+10592 | s.CRY.ed Alteration I: Tao | 168 | Action, Sci-Fi, Adventure | Kazuma lives by his fists in a land that was torn away from the rest of Japan, and Ryuho is supposed to keep people like him in check. Both can turn matter into weapons. The first half of the series as a film.
+12223 | s.CRY.ed Alteration II: Quan | 168 | Action, Sci-Fi, Adventure | Kazuma and Ryuho find out that they've got a common enemy, and still they can't leave each other alone. The second half of the series as a film, up to the great fight that decides everything between them.
 41659 | Case File nº221: Kabukicho OVA | 38161 | Mystery, Drama, Comedy
 35182 | Cute High Earth Defense Club LOVE! LOVE! LOVE! | 27727 | Comedy, Fantasy | The older boys are leaving school, and everyone thinks back to all the nonsense they've been through. Of course a monster turns up at the ceremony as well. A cheerful farewell to the first five.
 62359 | Dusk Beyond the End of the World: Think Morning, Count Two | 61917 | Sci-Fi, Romance
-5501 | Gun x Sword-san | 411 | Comedy, Action
+5501 | Gun x Sword-san | 411 | Comedy, Action | Thirteen short puppet episodes in which little Wendy and her turtle, who's as big as a grown-up here and can talk, try to work out what's really going on in the series.
 39592 | Mobile Suit Gundam: The Origin - Advent of the Red Comet | 10937 | Sci-Fi, Action, Drama | How Casval, the son of a murdered politician, became the Red Comet, and how the great war of Gundam came about. The six films, cut into a series.
-59718 | Kidou Senshi Gundam: The Origin - Movie Edition | 10937 | Sci-Fi, Action, Drama
+59718 | Kidou Senshi Gundam: The Origin - Movie Edition | 10937 | Sci-Fi, Action, Drama | How did Casval, the son of a murdered politician, become Char, the most famous masked pilot of them all? The story that comes before the very first Gundam, told in three long films.
 42894 | Natsume's Book of Friends: The Waking Rock and the Strange Visitor | 36538 | Slice of Life, Supernatural, Drama | A small, shy spirit has the honour of waking its sleeping lord this year, and greedier ones want to snatch that away from it. In the second story a strange visitor keeps coming to see Tanuma. Two gentle tales.
 2407 | Sgt. Frog: The Super Movie | 516 | Comedy, Sci-Fi | Keroro breaks an old pot in a shrine and frees a weapon that his own people once locked up there. Now everybody in town has a cross on their forehead. The first film, funny and even a little exciting.
 2408 | Sgt. Frog: The Super Movie 2 - The Deep Sea Princess | 516 | Adventure, Action, Comedy, Sci-Fi | On holiday by the sea Natsumi is dragged down into the deep, because a boy from there has chosen her as his princess. Keroro and his soldiers have to get her out again. The second film.
@@ -3240,8 +3240,8 @@
 59186 | Fuuto PI: The Portrait of Kamen Rider Skull | 48649 | Action, Mystery, Supernatural | How did it all begin? Shotaro tells of the man he admired, the detective Sokichi, who hid from him that he was fighting monsters at night. And of the night on which he lost him. A dark film.
 36963 | IDOLiSH7 Vibrato | 33899 | Music, Drama | How the rival group Trigger came to be: Ryu leaves his island because of his father's debts, and a proud pop manager's son picks him up by mistake. Eight short episodes.
 49134 | RabbiTube: Creator ni Challenge! | 33899 | Comedy | The singers of IDOLiSH7 and the other groups try their luck as video creators, each with a clip for his own birthday. Short computer-animated comedies for fans who already know them all.
-54118 | IDOLiSH7 Movie: LIVE 4bit - BEYOND THE PERiOD | 33899 | Music, Comedy
-60831 | IDOLiSH7: First Beat | 33899 | Music, Drama
+54118 | IDOLiSH7 Movie: LIVE 4bit - BEYOND THE PERiOD | 33899 | Music, Comedy | Four groups share one stage: a whole evening's concert with IDOLiSH7, TRIGGER, Re:vale and ZOOL, shown in two versions. No story, only the show, as if you were sitting in the hall.
+60831 | IDOLiSH7: First Beat | 33899 | Music, Drama | Seven very different young men are to become a band, and Tsumugi, who's never done anything like it, is to make them famous. The first season as two long films.
 64519 | Bananya 10th Anniversary Special | 32664 | Slice of Life, Fantasy, Comedy
 29975 | Gunslinger Stratos | 28791 | Action, Sci-Fi, Fantasy
 31064 | Gunslinger Stratos The Animation: Kikan/Kaze no Yukue | 28791 | Sci-Fi, Action
@@ -3316,7 +3316,7 @@
 36816 | Godzilla: City on the Edge of Battle | 33783 | Sci-Fi, Action, Adventure, Drama | What's left of mankind is on an Earth that has belonged to Godzilla for twenty thousand years. In the forests Haruo finds people who still live there, and an old weapon that has gone on growing. The second of three films.
 37897 | Godzilla: The Planet Eater | 33783 | Sci-Fi, Action, Adventure, Drama | After the lost battle only faith seems to be left, and a priest from an alien people promises a god who can beat even Godzilla. The dark end of the three films.
 6736 | Mouryou no Hako: Chuuzenji Atsuko no Jikenbo - Hako no Yurei no Koto | 4879 | Mystery, Suspense, Supernatural, Historical
-60273 | Hypnosis Mic: Division Rap Battle Movie | 40803 | Music, Action, Sci-Fi
+60273 | Hypnosis Mic: Division Rap Battle Movie | 40803 | Music, Action, Sci-Fi | The last great battle with the microphones begins, and it's the audience in the cinema that decides who wins. Depending on the vote the film goes on differently, with seven possible endings.
 2071 | Hana Yori Dango The Movie | 106 | Romance, Drama, Music
 5043 | Hurricane Live! 2032 | 1347 | Music, Sci-Fi
 5036 | Hurricane Live! 2033 | 1347 | Music, Sci-Fi
@@ -3329,14 +3329,14 @@
 34548 | Cheer Boys!! Specials | 32483 | Sports, Drama, Comedy
 38716 | Mobile Suit Gundam: Hathaway - The Sorcery of Nymph Circe | 37765 | Sci-Fi, Drama, Action | Hathaway is preparing the next blow against the government and simply can't get Gigi out of his head. She's on her way to Hong Kong, and the officer Kenneth is making plans to get rid of him for good. The second film.
 36145 | Tottoko Hamtarou: Anime Dechu! | 508 | Adventure, Slice of Life, Comedy
-7329 | Hamtaro Movie 1: Ham Ham Land Big Adventure | 508 | Adventure, Comedy, Fantasy
-2399 | Hamtaro: Hamtaro's Birthday! - 3000 Hammy Steps in Search of Mommy | 508 | Adventure, Comedy
-7330 | Tottoko Hamtarou Movie 2: Ham-Ham Hamuuja! Maboroshi no Princess | 508 | Adventure, Comedy, Fantasy
-8108 | Ham Ham Grand Prix - The Miracle of Aurora Valley ~Ribon-chan's Close Call~ | 508 | Adventure, Comedy, Fantasy
-8949 | Hamtaro: Ham-Hams Ahoy! | 508 | Adventure, Comedy
-8109 | Hamtaro: The Mysterious Ogre's Picture Book Tower | 508 | Adventure, Fantasy, Comedy
-8965 | Tottoko Hamtarou OVA 3: Hamuchanzu to Niji no Kuni no Oujisama - Sekai de Ichiban no Takaramono | 508 | Adventure, Comedy
-8966 | Hamtaro: Ham-Ham Games | 508 | Adventure, Comedy
+7329 | Hamtaro Movie 1: Ham Ham Land Big Adventure | 508 | Adventure, Comedy, Fantasy | It's a birthday, and Hamtaro feels forgotten. So he and his friends set out for a wonderful land where there's a magic sunflower seed. Unfortunately a wicked king of hamsters lives there too. The first film.
+2399 | Hamtaro: Hamtaro's Birthday! - 3000 Hammy Steps in Search of Mommy | 508 | Adventure, Comedy | On his birthday Hamtaro wants to know where he really comes from, and goes off with two friends to look for his mother. At home the others are secretly getting a party ready. A warm little story.
+7330 | Tottoko Hamtarou Movie 2: Ham-Ham Hamuuja! Maboroshi no Princess | 508 | Adventure, Comedy, Fantasy | A princess asks Hamtaro for help in his dreams. A book and a castle made of sand lead him and his friends into the old home of all hamsters, a kingdom full of jars with ghosts in them. The second film.
+8108 | Ham Ham Grand Prix - The Miracle of Aurora Valley ~Ribon-chan's Close Call~ | 508 | Adventure, Comedy, Fantasy | In a valley high up in the mountains the snow is melting, and only Bijou is said to be able to bring it back. Then a pirate in a flying ship carries her off, and Hamtaro has to compete with him. The third film.
+8949 | Hamtaro: Ham-Hams Ahoy! | 508 | Adventure, Comedy | Laura goes to camp, and Hamtaro meets a small girl who's looking for the sea with a treasure map in her paw, because she wants to help her grandmother. Of course they all go along. A holiday adventure.
+8109 | Hamtaro: The Mysterious Ogre's Picture Book Tower | 508 | Adventure, Fantasy, Comedy | Ayayam's friends laughed at her picture book, and since then she's been shut up in the library, drawing stories with a magic pen. Hamtaro and the others are suddenly sucked into a tower full of them. The fourth film.
+8965 | Tottoko Hamtarou OVA 3: Hamuchanzu to Niji no Kuni no Oujisama - Sekai de Ichiban no Takaramono | 508 | Adventure, Comedy | When the rainbow disappears, a small prince falls out of the sky. Hamtaro and all his friends help him to bring it back. After one of the video games.
+8966 | Hamtaro: Ham-Ham Games | 508 | Adventure, Comedy | The hamsters are holding Olympic Games of their own, and Hamtaro and his friends are to light the great flame. That would be simple, if a few cheeky girls weren't after them the whole way.
 13679 | Hamtaro Hai! | 508 | Adventure, Comedy | The hamsters again, this time made entirely on a computer: short stories of five minutes about friendship, sweets and small adventures.
 58964 | Batman Ninja vs. Yakuza League | 36517 | Action, Comedy, Sci-Fi | Batman and his family come home, and Japan has vanished: it's hanging in the sky over Gotham as an island, ruled by gangsters with superpowers who look like his old friends. Even madder than the first film.
 33173 | Sansha Sanyou Specials | 31564 | Comedy, Slice of Life
@@ -3389,8 +3389,8 @@
 1147 | Tenchi Muyou! Ryououki 3rd Season: Tenchi Seirou naredo Namitakashi? | 539 | Sci-Fi, Comedy, Action, Romance
 9611 | Ah! My Goddess: Together Forever | 49 | Comedy, Romance, Fantasy, Supernatural | Three extra episodes that came with the last volumes of the manga. In the first Keiichi and Belldandy visit an amusement park that's about to close for good, and her happiness threatens to throw the whole world out of balance.
 58143 | The Girl Downstairs Extra | 54846 | Romance, Comedy
-7308 | Future Boy Conan Movie | 302 | Sci-Fi, Adventure, Drama
-2614 | Mirai Shounen Conan: Kyodaiki Gigant no Fukkatsu | 302 | Sci-Fi, Adventure, Drama
+7308 | Future Boy Conan Movie | 302 | Sci-Fi, Adventure, Drama | After a terrible war hardly anything is left but islands. Conan has grown up alone with his grandfather until the girl Lana is washed ashore and soldiers come to fetch her. Hayao Miyazaki's famous first series as a two-hour film.
+2614 | Mirai Shounen Conan: Kyodaiki Gigant no Fukkatsu | 302 | Sci-Fi, Adventure, Drama | The island of Industria is sinking, and everybody's trying to get away. Then a man attacks whom they'd believed dead, and he wants to launch a gigantic aeroplane. Conan and his friends have to stop it. The last great chapter as a film.
 33024 | Majestic Prince Episode 25 – Wings to the Future | 15863 | Sci-Fi, Action, Drama
 33025 | Majestic Prince The Movie: Genetic Awakening | 15863 | Sci-Fi, Action | A new, even stronger enemy attacks the Earth, and Izuru, who's hardly well again, takes command of Team Rabbits. The film finishes what the series left open, with splendid robot battles.
 40733 | Rakshasa Street 2 | 33350 | Action, Supernatural, Drama | The first attempt at a second season: Cao Yanbing and Xia Ling go on after the great battle and find out more about the spirits' street. It was later made again and finished.
@@ -3431,8 +3431,8 @@
 1659 | Mai-Otome Specials | 99 | Comedy, Drama, Fantasy
 3268 | My-Otome 0: S.ifr | 99 | Sci-Fi, Action | Long before the series: the young Lena is one of the strongest of her kind and has to protect the girl Sifr, whom several sides are hunting. Three episodes about the mothers of the later heroines.
 1609 | My-Otome Zwei | 99 | Action, Sci-Fi | A year later Arika is almost a finished fighter, and there's peace. Then a shadow attacks the school, Queen Mashiro disappears after a quarrel, and Arika goes looking for her. Four episodes that go on after the series.
-23583 | Akage no Anne Specials | 283 | Drama, Historical, Slice of Life
-8950 | Akage no Anne: Green Gables e no Michi | 283 | Drama, Slice of Life, Adventure, Historical
+23583 | Akage no Anne Specials | 283 | Drama, Historical, Slice of Life | The orphan Anne comes to an elderly brother and sister by mistake and turns their quiet life upside down with her imagination. The whole series in two television specials.
+8950 | Akage no Anne: Green Gables e no Michi | 283 | Drama, Slice of Life, Adventure, Historical | A boy had been expected, and instead a red-haired girl is sitting at the station who can't stop talking. How Anne came to Green Gables: the first six episodes of the famous series as a film.
 32684 | Suki na Mono wa Suki Dakara Shou ga Nai!!: Onsen ni Ikou! | 1532 | Comedy, Romance, Drama, Slice of Life
 9055 | Tamayura | 10232 | Slice of Life, Comedy | After her father's death Fu moves to the small town by the sea where he grew up, and begins to take photographs again with his old camera. Four calm episodes, the beginning of the whole series.
 11793 | Tamayura: Hitotose - Attakai Kaze no Omoide, nanode | 10232 | Slice of Life
@@ -3466,15 +3466,15 @@
 1187 | DNA² OVA | 563 | Comedy, Sci-Fi, Action | Somebody from the future wants to turn Junta into a heartbreaker for good, and a whole gang is after him because of it. Three episodes that go on after the series and bring it to an end.
 39264 | Big Fish & Chinese Flowering Crabapple | 10259 | Romance, Drama, Adventure, Supernatural
 36834 | Sengoku Night Blood: Ongaku Dai Tokushuu | 35251 | Music, Romance, Fantasy
-13233 | Mugen no Ryvius: Illusion | 593 | Comedy
+13233 | Mugen no Ryvius: Illusion | 593 | Comedy | Six very short comic episodes for the internet, with the same characters as in the dark series, and hardly any of its gloom.
 2267 | Red Garden: Dead Girls | 1601 | Sci-Fi, Mystery, Action | Many years after the series Kate, Rose, Rachel and Claire are still young and fight against evil at night. Then two new pupils turn up who know far too much about them. A bitter-sweet farewell.
 23293 | Lupin the Third: Jigen's Gravestone | 34021 | Action, Adventure, Drama, Comedy | Somebody has put up a gravestone for Jigen although he's still alive: a sniper who has never missed is after him. The first of three hard, grown-up crime films, each about one of the gang.
 39487 | Lupin the Third: Fujiko Mine's Lie | 34021 | Action, Adventure, Drama, Comedy | Fujiko is on the run with a boy whose father hid an enormous sum of money. After them is a killer who can force his will on people. And how much of what she tells the boy is true? Hard, grown-up and tense.
 60408 | Lupin the IIIrd the Movie: The Immortal Bloodline | 34021 | Action, Adventure, Mystery | Lupin and his friends are shot down over an island that's on no map. The air is poison, people who were once weapons live among the scrap, and the ruler can't be killed. The dark finish of this series of films.
 61616 | Lupin the IIIrd: Zenigata and the Two Lupins | 34021 | Action, Mystery, Adventure, Comedy | There's been an attack on an airport, and everything points to Lupin. Inspector Zenigata has his doubts and soon has to do with two of them, only one of whom can be the real thief. A tough crime story in an icy country.
 38601 | Million Arthur: Farwell, Beloved Dancho | 37555 | Comedy, Fantasy, Action
-52612 | Petit! Tokyo Mew Mew New ♡ | 41589 | Comedy, Fantasy
-57754 | BanG Dream! It's MyGO!!!!! Movie | 54959 | Music, Comedy, Drama
+52612 | Petit! Tokyo Mew Mew New ♡ | 41589 | Comedy, Fantasy | Forty-three tiny scenes with the girls who carry the powers of animals, as small round figures.
+57754 | BanG Dream! It's MyGO!!!!! Movie | 54959 | Music, Comedy, Drama | Five girls who can hardly bear each other make a band out of shouting, crying and singing, and can't get away from one another any more. The series as two long films.
 8800 | Night Raid 1931 Specials | 6973 | Action, Historical | Three episodes that weren't shown on television, with more about the four spies with the strange gifts and their time in Shanghai in the thirties.
 22819 | Aikatsu! Movie | 15061 | Music, Slice of Life, Comedy | Ichigo is to give the biggest concert of her life and is looking for just the right song for it. Meanwhile Akari wonders how she could ever reach her great example. A film full of songs, and full of feeling too.
 30845 | Aikatsu! Music Award: Minna de Shou wo MoracchaimaShow! | 15061 | Music | A grand award ceremony for all the singers of the series: prizes for the best appearances, with one song after another. More of a concert than a story.
@@ -3524,24 +3524,24 @@
 6795 | Genius Party Beyond | 3508 | Fantasy, Sci-Fi, Music | Five more short films by daring artists, each in a style of its own: a strange thing falls into a village, a gang looks for treasure on the moon, and a small boy goes through a wild dream.
 37973 | Maerchen Maedchen (2019) | 35997 | Fantasy, Comedy | The last two episodes of the series, which only came out on disc: the girls with the magic books in their final fight, and a farewell.
 2470 | Space Pirate Captain Harlock: Riddle of the Arcadia Episode | 1000 | Sci-Fi, Drama, Adventure, Action
-3734 | Glass Mask: The Girl of a Thousand Masks | 1974 | Drama, Romance
+3734 | Glass Mask: The Girl of a Thousand Masks | 1974 | Drama, Romance | Maya is good at nothing at school, but she only has to see a play once to know every line by heart. An old actress with a scarred face has been looking for exactly this girl. The beginning of the great story in three long episodes.
 17707 | Glass no Kamen desu ga | 1974 | Comedy
-18109 | Glass no Kamen desu ga the Movie: Onna Spy no Koi! Murasaki no Bara wa Kiken na Kaori!? | 1974 | Comedy, Drama
-33975 | The Glass Mask Year 3 Class D | 1974 | Comedy
+18109 | Glass no Kamen desu ga the Movie: Onna Spy no Koi! Murasaki no Bara wa Kiken na Kaori!? | 1974 | Comedy, Drama | Maya, Ayumi and their teacher as secret agents whose only weapon is acting. A band of thieves has stolen a mask full of diamonds, and they're to get it back. Pure nonsense about the famous theatre story.
+33975 | The Glass Mask Year 3 Class D | 1974 | Comedy | Maya and Ayumi go to a perfectly normal school, only nobody behaves normally there. Thirteen short episodes that make fun of the famous theatre story and of our own times.
 9121 | Heroman Specials | 4334 | Action, Sci-Fi
 17855 | Namiuchigiwa no Muromi-san: Pangea Chou Tairiku no Muromi-san | 16910 | Comedy, Fantasy
-49718 | Huyao Xiao Hongniang: Yue Hong 2 | 31499 | Fantasy, Romance, Comedy, Historical
+49718 | Huyao Xiao Hongniang: Yue Hong 2 | 31499 | Fantasy, Romance, Comedy, Historical | Young Dongfang Yuechu comes to the land of the foxes as a servant and falls in love with Honghong. For her dream of peace between humans and spirits he has to leave her. A longer special about a sad love, five hundred years ago.
 9547 | The Story of Heidi | 2225 | Drama, Historical, Slice of Life | The whole story of the girl on the mountain in under two hours: grandfather, goats, the big city, homesickness, and Clara in her wheelchair. Partly with new voices.
 9548 | Alps no Shoujo Heidi: Alm no Yama-hen | 2225 | Drama, Historical, Slice of Life | The first half of the story as a film: little Heidi comes to her grumpy grandfather on the mountain and makes friends with Peter, the goats and the wind in the fir trees.
 9549 | Alps no Shoujo Heidi: Heidi to Clara-hen | 2225 | Drama, Historical, Slice of Life | The second half of the story as a film: Heidi has to go to the big city to be Clara's companion, and falls ill with homesickness. Later Clara comes up the mountain to visit her.
 55720 | Genjitsu no Rimuru: Sunshine in the Slime | 52214 | Comedy, Fantasy
-59190 | Genjitsu no Yohane: Sunshine in the Mirror Movie | 52214 | Music, Fantasy, Comedy
-33808 | Girl Friend Note | 24855 | Music, Fantasy, Comedy, Slice of Life
+59190 | Genjitsu no Yohane: Sunshine in the Mirror Movie | 52214 | Music, Fantasy, Comedy | Yohane comes back from the big city without having become famous, to a small harbour town where strange things are happening. The cosy fantasy series as a film.
+33808 | Girl Friend Note | 24855 | Music, Fantasy, Comedy, Slice of Life | Nine singers from one school are to put on a play with girls from another: 'Cinderella', but not quite as one knows it. Who plays the prince is only the first surprise. Three short episodes.
 9875 | Anime Tenchou x Touhou Project | 9874 | Fantasy
 30547 | Touhou Niji Sousaku Doujin Anime: Musou Kakyou Special | 9874 | Fantasy
 493 | Armitage III: Poly-Matrix | 1079 | Sci-Fi, Mystery, Action | A policeman who hates robots gets a partner on Mars who has a secret of her own, while somebody is murdering women who look human and aren't. The four-part story cut together as one film.
 492 | Armitage III: Dual-Matrix | 1079 | Sci-Fi, Action, Drama | Ross and Naomi are living under a false name on Mars and have a daughter. Then robots are massacred on Earth, and somebody knows exactly who Naomi is and wants to make copies of her. The second story, faster and harder.
-2111 | Rockman.EXE Movie: Hikari to Yami no Program | 1710 | Sci-Fi, Adventure, Action
+2111 | Rockman.EXE Movie: Hikari to Yami no Program | 1710 | Sci-Fi, Adventure, Action | Pillars of purple light swallow whole parts of the city and leave nothing behind but the remains of data. Even the mighty Forte is no match for what's behind it. Netto and Rockman have to go where nobody's ever come back from.
 10390 | .hack//Quantum: Go, Our Chim Chims!! | 9332 | Comedy
 34893 | Ancien and the Magic Tablet: Another Story | 33204 | Fantasy, Drama
 1373 | Black Jack Specials: Inochi wo Meguru Yottsu no Kiseki | 2213 | Drama | Four cases of the brilliant surgeon without a licence, who asks for enormous sums of money and yet does what nobody else can. A television special that was made before the long series.
@@ -3559,9 +3559,9 @@
 16614 | Busou Shinki: Install x Dream | 14237 | Sci-Fi, Action
 108 | Jing: King of Bandits - Seventh Heaven | 107 | Adventure, Comedy, Fantasy | Jing and his bird Kir are in the most notorious prison in the world, of their own free will: a prisoner there owns the ball he wants to steal. But the man can lock people up in dreams. Three episodes.
 8767 | Shin Tenchi Muyou! Specials | 538 | Romance, Comedy, Sci-Fi
-62270 | BanG Dream! Ave Mujica: Prima Aurora | 56653 | Music, Drama
-2179 | Tokimeki Memorial: Forever With You | 1555 | Romance, Drama
-3686 | Tokimeki Memorial: Only Love Specials | 1555 | Comedy, Slice of Life
+62270 | BanG Dream! Ave Mujica: Prima Aurora | 56653 | Music, Drama | Spring has come, and the band is more popular than ever. Then Sakiko suggests a masked ball for members only, and nobody knows what she's really planning. A film that goes on after the series.
+2179 | Tokimeki Memorial: Forever With You | 1555 | Romance, Drama | The last year at school has begun, and Shiori doesn't know what to do about the boy she's known since she was little. Under an old tree behind the school, so they say, love lasts for ever. Two quiet episodes after the first game.
+3686 | Tokimeki Memorial: Only Love Specials | 1555 | Comedy, Slice of Life | Two extras from the discs: an episode about the captain of the swimming team that wasn't shown on television, and a look back at everything that happened, just before the end.
 7691 | Tokimeki Memorial 4: Original Animation - Hajimari no Finder | 1555 | Romance, Drama
 2013 | You're Under Arrest The Movie | 1577 | Action, Comedy | A car full of weapons, then all the traffic lights in Tokyo go mad: somebody who knows the police very well is planning something big. Miyuki and Natsumi have to find him. Much more serious than the series.
 4162 | You're Under Arrest: Diverting Traffic at the Beach | 1577 | Comedy, Action
@@ -3578,9 +3578,9 @@
 1796 | Dirty Pair: Project Eden | 424 | Sci-Fi, Action, Comedy, Adventure | Somebody is destroying mines on a rich planet, and Kei and Yuri are meant to find out who. They meet a mad professor who breeds ancient creatures, and a thief who's after a bottle of wine. Loud, fast and colourful.
 4200 | Dirty Pair OVA | 424 | Sci-Fi, Action, Comedy, Adventure | Ten more assignments for Kei and Yuri, the two best and most dreaded agents in the universe. They always solve the case. What's left standing afterwards is another question.
 1795 | Original Dirty Pair: Flight 005 Conspiracy | 424 | Sci-Fi, Action, Comedy, Adventure | A spaceship explodes with three hundred people on board, and nobody claims the insurance. At the same time a scientist's family is missing. Kei and Yuri suspect that the two things belong together. A tense case, fairly serious.
-2491 | Touch: Ace Without A Number On His Back | 1065 | Sports, Romance, Drama
-2492 | Touch 2: The Farewell Gift | 1065 | Sports, Romance, Drama
-2493 | Touch 3: After You Passed By | 1065 | Sports, Drama
+2491 | Touch: Ace Without A Number On His Back | 1065 | Sports, Romance, Drama | The twins Tatsuya and Kazuya both like Minami, the girl next door. The hard-working one is the star of the baseball team, and the lazy one says nothing. The first of three films tells the beginning, a little differently from the series.
+2492 | Touch 2: The Farewell Gift | 1065 | Sports, Romance, Drama | Now it's Tatsuya who's standing on the mound, and he's got a terrific throw but no idea where the ball is going. The second film is about the hard year in which he has to learn everything.
+2493 | Touch 3: After You Passed By | 1065 | Sports, Drama | The last summer at school, and the last chance to get into the great tournament. And there's still something Tatsuya and Minami have never said to each other. The third film brings the story to its end.
 1539 | Touch: Cross Road - Kaze no Yukue | 1065 | Sports, Romance, Drama | Tatsuya's now in America with a poor little team, looking for a game of baseball that's his own. Minami has given up gymnastics and is learning to take photographs. Far from each other they both have to work out what they want. A quiet farewell to Touch.
 2354 | Devilman: The Birth | 2252 | Action, Horror, Supernatural, Sci-Fi | The gentle Akira lets a demon take possession of him so that he can fight against demons. The first of two horror films after the famous manga by Go Nagai, splendidly drawn and very bloody.
 2355 | Devilman: The Demon Bird | 2252 | Action, Horror, Supernatural, Sci-Fi | Akira now has a demon's strength and a new, wild side to him. Then Sirene comes for him, half woman and half bird of prey, and their fight in the night sky is a matter of life and death. Very bloody.
@@ -3608,12 +3608,12 @@
 54860 | Ghost in the Shell: SAC_2045 - The Last Human | 38799 | Sci-Fi, Mystery, Action | The hunt for the new human beings leads through a Tokyo under water, and somebody wants to put an end to all war, in his own way. The second season as a film.
 37311 | Kemurikusa (2011) | 37302 | Fantasy, Sci-Fi, Action, Adventure
 39416 | Kemurikusa (2018) | 37302 | Sci-Fi, Fantasy
-61748 | Soul Land: Sword Master | 37150 | Fantasy, Action, Adventure
+61748 | Soul Land: Sword Master | 37150 | Fantasy, Action, Adventure | Twenty years before the last great battle the swordsman Chen Xin has to bring a five-year-old girl to safety, while the most powerful hall in the land wants to swallow up her whole clan. A special as long as a film.
 3991 | Tweeny Witches the Adventures | 872 | Fantasy, Comedy, Adventure | Six more episodes about the red-haired girl and the witches: two each about Alice, Sheila and Eva, with small adventures in between the big story.
 17351 | Mangirl!: Asobu Henshuu Girl | 14045 | Comedy, Slice of Life
 3620 | Blue Seed Omake | 998 | Comedy | Fourteen small extras from the discs, in which Momiji and the others have a laugh at their own expense.
 999 | Blue Seed Beyond | 998 | Action, Horror, Mystery, Supernatural | A scientist in California is breeding new monsters, and the Americans ask the old unit for help. Momiji and Kusanagi set out together once more. Three episodes that go on after the series.
-54013 | Tenchi Muyo! GXP Paradise Starting | 1133 | Sci-Fi, Mystery, Comedy, Action
+54013 | Tenchi Muyo! GXP Paradise Starting | 1133 | Sci-Fi, Mystery, Comedy, Action | Seina, the unluckiest person in the universe, comes home from space with a good many friends and just as many enemies. But the Earth isn't quite the place he left. Six episodes that go on after the series.
 3219 | Gakuen Utopia Manabi Straight!: Natsu da! Manabi da! Kyouka Gasshuku da! | 1858 | Comedy, Sci-Fi, Slice of Life
 1191 | Saber Marionette J Again | 573 | Sci-Fi, Comedy, Romance, Action | Lime, Cherry and Bloodberry are living with Otaru again, and now the three girls of their old enemy move in as well. Then comes a seventh with a strange power. Six episodes that go on after the first series.
 5484 | Wagaya no Oinari-sama.: Kuu-chan no Omake Gekijou | 3322 | Comedy, Supernatural
@@ -3628,25 +3628,25 @@
 32886 | Anitore! EX: Jigoku no Training | 31519 | Sports, Comedy, Drama
 42481 | A Day Before Us Zero | 42632 | Romance, Drama | How it all began: Wook and Yeo-reum at school, shy, clumsy and a little in love. Nineteen very short episodes about the time before the series.
 35228 | Haikara-san: Here Comes Miss Modern Part 2 | 33378 | Romance, Historical, Drama, Comedy | Benio's fiancé is missing in the war, but she won't give up hope and earns her own money as a journalist. Then she meets a man who looks exactly like him and doesn't know her. The second of two films.
-29868 | Go! Princess Precure Movie: Go! Go!! Gouka 3-bondate!!! | 28669 | Fantasy
+29868 | Go! Princess Precure Movie: Go! Go!! Gouka 3-bondate!!! | 28669 | Fantasy | Three films in one: a wordless one with a cheeky ghost in the mirror, a longer one about a princess who's a prisoner in the land of pumpkins, and one about a land from which the day has disappeared.
 39589 | Kouya no Kotobuki Hikoutai Gaiden: Oozora no Harukaze Hikoutai | 38301 | Adventure, Action | Another squadron from the world of The Magnificent Kotobuki takes to the skies in its old propeller planes. The short episodes about the pilots of Harukaze were made for the game that goes with the series.
-41205 | The Magnificent Kotobuki: The Movie | 38301 | Adventure, Action
-54495 | AMAIM: Warrior at the Borderline UltraSteel Ogre-Gear | 48466 | Sci-Fi, Action
+41205 | The Magnificent Kotobuki: The Movie | 38301 | Adventure, Action | In a land without a sea, where everything's carried through the air, six women in fighter planes protect the freight from pirates. The series as a two-hour film with new scenes and splendid flying.
+54495 | AMAIM: Warrior at the Borderline UltraSteel Ogre-Gear | 48466 | Sci-Fi, Action | On an island in the southern sea the troops of Oceania are facing a resistance group when the North American army attacks too. The mercenary Jin and the young fighter Ibuki are right in the middle of it. Six short episodes full of robot fights.
 35868 | Grisaia: Phantom Trigger The Animation | 51119 | Action, Drama | Mihama Academy looks like any other school, but its pupils are trained to fight terrorists. Two short films introduce wild Rena, her friend Maki and their teacher Haruto.
 42392 | Grisaia: Phantom Trigger The Animation - Stargazer | 51119 | Action, Drama, Fantasy | A school trip abroad turns into the hunt for a deserter, together with the girls from another school for fighters. This time it's Tohka, the sniper of the group, who counts. A film between the first films and the series.
 37247 | Gundam Build Divers Prologue | 37245 | Sci-Fi, Action
-33048 | Zegapain ADP | 878 | Sci-Fi, Action, Romance, Drama
-56488 | Zegapain: STA | 878 | Sci-Fi, Romance, Action
+33048 | Zegapain ADP | 878 | Sci-Fi, Action, Romance, Drama | Kyo is trying to save his school's swimming club, and he keeps having the feeling that he's lived through it all before. The series put together anew as a film, with scenes that weren't in it.
+56488 | Zegapain: STA | 878 | Sci-Fi, Romance, Action | Kyo wakes up in a snowy Maihama and there's a good deal he can't remember. Then a new enemy appears, and he has to climb into his robot again. The film goes on after the series.
 179 | Ultra Maniac OVA | 178 | Fantasy, Romance, Comedy
-2077 | Kindaichi Shounen no Jikenbo Movie 1: Operazakan - Aratanaru Satsujin | 2076 | Mystery
-21701 | Kindaichi Shounen no Jikenbo: Shinigami Byouin Satsujin Jiken | 2076 | Mystery, Suspense
-9154 | Young Kindaichi's Casebook: Deep Blue Massacre | 2076 | Mystery
-3245 | Kindaichi Case Files Special | 2076 | Mystery
-15819 | Kindaichi Shounen no Jikenbo: Kuromajutsu Satsujin Jiken-hen | 2076 | Mystery
-32376 | Kindaichi Shounen no Jikenbo Returns 2nd Season: Akechi Keibu no Jikenbo | 2076 | Mystery, Action
+2077 | Kindaichi Shounen no Jikenbo Movie 1: Operazakan - Aratanaru Satsujin | 2076 | Mystery | In the old opera house they're rehearsing the famous play about the phantom again, and again somebody is murdering the actors, one after the other. Kindaichi has been here before and believed it was over. The first film.
+21701 | Kindaichi Shounen no Jikenbo: Shinigami Byouin Satsujin Jiken | 2076 | Mystery, Suspense | Kindaichi in hospital: people are being murdered there, and there's talk of a god of death. A longer special from the time of the first series.
+9154 | Young Kindaichi's Casebook: Deep Blue Massacre | 2076 | Mystery | Holidays on an island, until a few of the waiters pull out guns. They're supposed to kill a whole family and have never seen the man who's paying them. Only Kindaichi realises that he must be sitting among the guests.
+3245 | Kindaichi Case Files Special | 2076 | Mystery | Kindaichi and his friends lose their way and end up in a run-down hotel where a vampire is said to have lived. Then one of the guests is found dead, and Miyuki sees something with fangs. Two longer specials.
+15819 | Kindaichi Shounen no Jikenbo: Kuromajutsu Satsujin Jiken-hen | 2076 | Mystery | After a long break Kindaichi is back, and this time it looks as if black magic were at work. But murderers are always people, as he knows. Two episodes with one big case.
+32376 | Kindaichi Shounen no Jikenbo Returns 2nd Season: Akechi Keibu no Jikenbo | 2076 | Mystery, Action | This time it isn't Kindaichi who investigates but his elegant rival, Inspector Akechi, with a young colleague at his side. An hour-long special.
 10122 | Kowarekake no Orgel Special | 9213 | Drama, Sci-Fi, Slice of Life
 10918 | Kowarekake no Orgel: The Movie | 9213 | Drama, Sci-Fi, Music
-37600 | Frame Arms Girl Movie: Kyakkya Ufufu na Wonderland | 34427 | Sci-Fi, Action
+37600 | Frame Arms Girl Movie: Kyakkya Ufufu na Wonderland | 34427 | Sci-Fi, Action | Ao is looking after a handful of tiny fighting girls who came to her in the post and want to know everything about human beings. The series as a film, with some new scenes.
 58883 | Dead Dead Demon's Dededede Destruction (series) | 51358 | Sci-Fi, Drama | The two films about Kadode, Ouran and the alien ship over Tokyo, told as a series of short episodes and with a number of new scenes.
 58920 | Dead Dead Demons Dededede Destruction Episode 0 | 51358 | Sci-Fi, Drama
 52551 | Futsal Boys!!!!! Short Anime | 40488 | Sports, Comedy
@@ -3658,13 +3658,13 @@
 2802 | Candy Candy: Candy's Summer Vacation | 2800 | Drama, Romance, Slice of Life
 723 | Candy Candy: The Movie | 2800 | Drama, Romance, Historical
 31454 | Gundam: G no Reconguista - From the Past to the Future | 23259 | Sci-Fi, Action
-38714 | Gundam Reconguista in G I: Go! Core Fighter | 23259 | Sci-Fi, Drama, Action
-40890 | Gundam Reconguista in G II: Bellri's Fierce Charge | 23259 | Sci-Fi, Drama, Action
-43204 | Gundam Reconguista in G III: Legacy from Space | 23259 | Sci-Fi, Drama, Action
-43205 | Gundam Reconguista in G IV: Love That Cries Out in Battle | 23259 | Sci-Fi, Drama, Action
-43206 | Gundam Reconguista in G V: Beyond the Peril of Death | 23259 | Sci-Fi, Drama, Action
+38714 | Gundam Reconguista in G I: Go! Core Fighter | 23259 | Sci-Fi, Drama, Action | Bellri is training to guard the lift that joins the Earth with space. Then a pirate girl attacks it, and he finds himself in a strange robot that obeys hardly anyone but him. The first of five films that tell the series anew.
+40890 | Gundam Reconguista in G II: Bellri's Fierce Charge | 23259 | Sci-Fi, Drama, Action | Bellri is on board with the pirates and has to fight in space for the first time. He shoots a man down without knowing who's sitting in the other machine. And something nobody on Earth may talk about is coming nearer from above.
+43204 | Gundam Reconguista in G III: Legacy from Space | 23259 | Sci-Fi, Drama, Action | Behind the moon live people who want to go back to the Earth, by force if they must. Bellri and Aida travel there and learn something about themselves that turns everything upside down.
+43205 | Gundam Reconguista in G IV: Love That Cries Out in Battle | 23259 | Sci-Fi, Drama, Action | The journey goes on to Venus, where the energy comes from that keeps the Earth alive. There Aida can put her questions to the head of the people who make it. The answers aren't simple.
+43206 | Gundam Reconguista in G V: Beyond the Peril of Death | 23259 | Sci-Fi, Drama, Action | All sides are racing back towards the Earth, each of them with new weapons in their luggage, and there they fall upon each other. The last of the five films brings Bellri's journey to its end.
 17357 | Dokidoki! Precure Movie: Mana Kekkon!!? Mirai ni Tsunagu Kibou no Dress | 16419 | Fantasy, Action | Mana is given the wedding dress that her mother and grandmother once wore. Then a strange man pulls her into her own memories, where her dead dog and her grandmother are alive. A touching film.
-3138 | Solty Rei: Surechigau Kimochi de, Omoi Au Kokoro de. | 152 | Comedy, Drama
+3138 | Solty Rei: Surechigau Kimochi de, Omoi Au Kokoro de. | 152 | Comedy, Drama | The city is getting ready for a day on which people say thank you to one another, and Solty wonders what being happy means. Then a girl who's fallen out with her mother asks her and Rose for help. A quiet extra episode.
 608 | Sakura Wars: The Movie | 561 | Sci-Fi, Action, Drama, Fantasy | The women of the Flower Division are to be replaced by machines without pilots that an American company sells. Then one after another disappears. A magnificent adventure in the cinema, with a premiere on stage.
 1165 | Sakura Wars (1997) | 561 | Sci-Fi, Action | In a Tokyo full of steam and demons young women fight in heavy machines and appear on the stage of a theatre in between. Four episodes tell how the troupe came together.
 1964 | Sakura Taisen: Ecole de Paris | 561 | Sci-Fi | Paris has demons as well: a clumsy nun, a proud noblewoman, a thief, a circus girl and a rich man's shy daughter are to become a troupe. Three episodes tell how they were brought together.
@@ -3677,7 +3677,7 @@
 259 | Happy☆Lesson (2001) | 260 | Comedy, Romance | Chitose is an orphan and suddenly has five mothers: his teachers have simply moved in with him. They mean well, and that's just what makes his life so tiring. Five cheerful episodes.
 7579 | Happy☆Lesson: Hokahoka★Kanna to Futari Kiri | 260 | Comedy, Romance
 262 | Happy☆Lesson The Final | 260 | Comedy, Romance | The old school building is to be torn down, and with it all the memories. While the teachers fight for it, it finally becomes clear whom Chitose loves. The end of the series in three episodes.
-3147 | Daigo of Fire Company | 53848 | Drama, Action
+3147 | Daigo of Fire Company | 53848 | Drama, Action | Daigo is new in the fire brigade and does the maddest things to save people. Some admire him, others think he's a danger to them all. Then there's a fire in a concert hall. A short film from 1999, after the first manga.
 15847 | Iron Man: Rise of Technovore | 6875 | Action, Sci-Fi | A young inventor with an armour made of living matter attacks a launch by Tony Stark and makes everybody think it was Stark himself. Now Iron Man is being hunted, even by his friends. Hard and fast.
 1754 | Di Gi Charat Summer Special 2000 | 293 | Comedy | Four short summer episodes in which Piyoko first turns up, a rival who'd like to kidnap Dejiko for a ransom. It goes about as well as one would expect.
 1757 | Di Gi Charat Christmas Special | 293 | Comedy
@@ -3690,7 +3690,7 @@
 1748 | Piyoko ni Omakase pyo! | 293 | Comedy, Sci-Fi | Piyoko and her Black Gema Gema Gang have come to Earth to kidnap Dejiko and use the ransom to help their poor home planet. Nothing goes to plan when the would-be villains get a series to themselves.
 1718 | Di Gi Charat: Winter Garden | 293 | Romance, Drama, Slice of Life | Dejiko is grown up, works in a bakery at Christmas and falls in love with a young man she met in the park. Two quiet, romantic episodes, quite different from anything else about her.
 49179 | Reiwa no Di Gi Charat | 293 | Comedy, Fantasy | Dejiko is back after many years and finds that a good deal has changed in the world round her shop. Sixteen very short episodes, as cheeky as ever.
-7112 | Ginga Tetsudou no Yoru: Fantasy Railroad in the Stars | 1441 | Fantasy, Drama, Mystery, Adventure
+7112 | Ginga Tetsudou no Yoru: Fantasy Railroad in the Stars | 1441 | Fantasy, Drama, Mystery, Adventure | Giovanni travels through the Milky Way in a railway carriage, past silver grass, birds and signals. Made for the dome of a planetarium, after the famous story by Kenji Miyazawa: less a plot than a journey with your eyes wide open.
 3977 | To Heart Omake | 472 | Comedy, Slice of Life
 25077 | Bakumatsu Rock: Mystery! Onsen Kaijiken ze yo!! | 23037 | Music, Mystery
 1789 | Argento Soma: Hitori to Hitori | 285 | Sci-Fi, Action
@@ -3714,21 +3714,21 @@
 13287 | Galaxy Angel Specials | 383 | Comedy, Sci-Fi
 654 | Galaxy Angel AA | 383 | Comedy, Sci-Fi
 12225 | Galaxy Angel S | 383 | Sci-Fi, Comedy
-19397 | Zettai Bouei Leviathan: Mini Takibi Gekijou | 17681 | Fantasy, Comedy
+19397 | Zettai Bouei Leviathan: Mini Takibi Gekijou | 17681 | Fantasy, Comedy | Thirteen tiny scenes in which the girls from the series sit round a camp fire and chat about this and that.
 37866 | Space Battleship Tiramisu Specials | 36267 | Comedy, Sci-Fi, Action
 39115 | Space Battleship Tiramisu Zwei Specials | 36267 | Sci-Fi, Comedy, Action
 49913 | Cinderella Nine: The Story Continues | 38091 | Sports, Drama
 7578 | Neighborhood Story The Movie | 852 | Romance, Comedy, Drama
-48917 | Stand My Heroes: Warmth of Memories | 38331 | Romance, Mystery
+48917 | Stand My Heroes: Warmth of Memories | 38331 | Romance, Mystery | Seo is a brilliant researcher, but something's very unusual about his memory. The longer extra episode tells of him and the people who work with him in his laboratory.
 33709 | Garo: Crimson Moon - The Butterfly of Time | 28537 | Action, Fantasy
 33846 | Garo: Guren no Tsuki - Yurugaro | 28537 | Comedy, Fantasy
 36858 | Garo: The Fleeting Cherry Blossom | 28537 | Action, Fantasy | In the old capital two proud spell casters meet, and a cherry tree that has been waiting for its revenge for a long time begins to bloom. Raiko has to put on his golden armour once more. A splendid, sad film.
 31853 | Resident Evil: Vendetta | 9544 | Action, Horror, Sci-Fi | An arms dealer who wants revenge has a virus that turns people into zombies, and he means to let it loose in New York. Chris, Leon and the scientist Rebecca stand up to him. Hard and fast computer animation.
 54398 | Resident Evil: Death Island | 9544 | Action, Horror, Sci-Fi | Zombies in San Francisco, and nobody can say how the people were infected. All the trails lead to the old prison island of Alcatraz, where Jill, Leon, Chris, Claire and Rebecca fight side by side for once.
 18637 | Tetsuwan Atom: Ivan no Wakusei - Robot to Ningen no Yuujou | 971 | Sci-Fi, Action
-39363 | ASTROBOY - VISITOR OF 100,000 LIGHT -YEARS IGZA- | 971 | Sci-Fi, Action
+39363 | ASTROBOY - VISITOR OF 100,000 LIGHT -YEARS IGZA- | 971 | Sci-Fi, Action | A spaceship is on its way to Titan, a moon of Saturn, where the machines have turned against human beings. Atom has to put it right. A short film with great views of space, made for giant screens.
 6513 | Ravex in Tezuka World | 971 | Sci-Fi, Music
-12727 | Thermae Romae (special) | 12321 | Comedy, Historical
+12727 | Thermae Romae (special) | 12321 | Comedy, Historical | Two more episodes from the world of the Roman architect of baths, made for the discs: this time to do with a lighthouse, a murder, smooth skin and the pleasure of sliding. As silly as the series.
 51539 | Rabbits Kingdom the Movie | 33037 | Music | Hajime and Hayato, the leaders of the two idol groups, come across a novel about a land of rabbits in which they themselves are the rulers. The film tells that story: a black kingdom and a white one that have never met.
 2452 | Space Adventure Cobra: The Movie | 2451 | Sci-Fi, Action, Adventure | Cobra has a gun in his left arm and a price on his head. He meets three sisters who hold the fate of the universe in their hands, and the man made of glass who's hunting them. A dreamy space film in splendid colours.
 5032 | Cobra The Animation | 2451 | Action, Sci-Fi, Adventure | Cobra is back, with the gun in his arm, a cigar and Lady at his side. Several short adventures among treasure hunters, guards and prisoners on far-off planets.
@@ -3752,54 +3752,54 @@
 1296 | Project A-Ko 2: Plot of the Daitokuji Financial Group | 212 | Comedy, Sci-Fi, Action | The spaceship has got stuck on top of the city, and its crew only wants to go home. Meanwhile A-ko, B-ko and C-ko are on summer holiday, and B-ko's rich father wants to have the aliens' secrets. As mad as the film before it.
 13681 | Nekogami Yaoyorozu Specials | 9934 | Comedy, Slice of Life, Supernatural
 10936 | Cat God: Ohanami Ghostbusters | 9934 | Comedy
-7364 | Dragon Quest Great Adventure of Dai! Destroy!! The Reborn 6 Commanders | 2229 | Fantasy, Action, Adventure
-7436 | Dragon Quest Great Adventure of Dai! Disciple of Aban. | 2229 | Fantasy, Action, Adventure
+7364 | Dragon Quest Great Adventure of Dai! Destroy!! The Reborn 6 Commanders | 2229 | Fantasy, Action, Adventure | Dai is helping to rebuild a village when a new demon king attacks with his six generals. He takes Maam's soul, and anybody who wants to have it back must come to him. The third short film with the old Dai.
+7436 | Dragon Quest Great Adventure of Dai! Disciple of Aban. | 2229 | Fantasy, Action, Adventure | Dai, Popp and Maam once learnt from the same teacher, and now they have to show that they've understood him. The second short film with the old Dai, set in the middle of the series.
 1014 | Sugar: A Little Snow Fairy Summer Special | 831 | Comedy, Fantasy, Slice of Life | Saga is fifteen now and finds an old dress in the attic. It reminds her of a school play and of the summer when Sugar was still with her. Two gentle extra episodes.
-33546 | Monster Strike: Mermaid Rhapsody | 30757 | Action, Fantasy
-33724 | Monster Strike The Movie: To The Place of Beginnings | 30757 | Fantasy, Action
-34475 | Monster Strike: Rain of Memories | 30757 | Action, Fantasy
+33546 | Monster Strike: Mermaid Rhapsody | 30757 | Action, Fantasy | Ren and his friends spend the holidays in Okinawa. On the beach a strange girl asks him for help and vanishes, and he won't rest until he's found out who she is. A longer special to go with the series.
+33724 | Monster Strike The Movie: To The Place of Beginnings | 30757 | Fantasy, Action | Ren is still at primary school when he and three other children find a living dragon under a research institute. They want to take it back to its own world, and on the way Ren hopes to find his missing father. The film shows how it all began.
+34475 | Monster Strike: Rain of Memories | 30757 | Action, Fantasy | Akira has come to town to take revenge, because his sister was hurt in a battle of the game. Haruma sees him fight and wants to have him in the team, of all people. A longer special about the time before Ren.
 34661 | An Encore and Continuance: Pandora's Box - A strange phenomenon is overtaking the world?! - | 30757 | Fantasy, Action
 35265 | The Night Before Special: The Long-Awaited Utopia | 30757 | Fantasy, Action
-38021 | Monster Strike the Movie: Sora no Kanata | 30757 | Action, Fantasy, Adventure
-41519 | Monster Strike the Movie: Lucifer - Zetsubou no Yoake | 30757 | Fantasy, Action
+38021 | Monster Strike the Movie: Sora no Kanata | 30757 | Action, Fantasy, Adventure | Thirteen years ago a part of Tokyo broke off and has been floating in the sky ever since. A girl from up there realises that it's going to fall down, and makes the dangerous journey to the ground to save everybody.
+41519 | Monster Strike the Movie: Lucifer - Zetsubou no Yoake | 30757 | Fantasy, Action | The world was saved, and all the heroes had fought side by side for it. Now Lucifer of all people turns on Arthur and the others and wants to destroy everything. Two hours of battles that tell what despair can do.
 61202 | Mononoke the Movie: Chapter III - The Curse of the Serpent | 59408 | Mystery, Horror, Supernatural, Historical | The ruler's wife has lost her child, the earth is shaking, and women are found crushed as if by a huge snake. In the innermost part of the palace the medicine seller meets his most dangerous opponent. The last of three films.
 9774 | Morita-san wa Mukuchi (OVA) | 10671 | Comedy, Slice of Life
-8208 | Hell Teacher Nube: The Movie | 2012 | Comedy, Horror, Supernatural
+8208 | Hell Teacher Nube: The Movie | 2012 | Comedy, Horror, Supernatural | A murderer runs away, crashes into an old seal and sets a demon free that takes possession of him. Now it's hunting for a girl with a red ribbon, and Nube's pupils are in great danger. The first short film.
 5296 | Hell Teacher Nube: Summer Holiday of Fear! Legend of the Sea of Suspicion | 2012 | Horror, Action, Supernatural
-8228 | Hell Teacher Nube: 0 a.m. Nube Dead | 2012 | Comedy, Horror, Supernatural
-2745 | Hell Teacher Nube (1998) | 2012 | Comedy, Horror, Supernatural, Action
+8228 | Hell Teacher Nube: 0 a.m. Nube Dead | 2012 | Comedy, Horror, Supernatural | Jun is new in the class, lonely, and loves clowns more than anything. His only friend lives in the mirror and gives him a mask with strange powers one night. After that one accident follows another at the school.
+2745 | Hell Teacher Nube (1998) | 2012 | Comedy, Horror, Supernatural, Action | Three more cases for the teacher with the demon's hand and for his class, made after the end of the series.
 26189 | Wedding Peach Specials | 1533 | Comedy, Fantasy, Romance
 1957 | Wedding Peach DX | 1533 | Comedy, Romance, Fantasy | Two years after the great battle the four angels are ordinary schoolgirls, most of the time. Each of the four episodes belongs to one of them and to one season of the year.
 4416 | King of Braves GaoGaiGar Final Grand Glorious Gathering | 890 | Sci-Fi, Action | After the victory over the Zonders a gang of criminals steals from the heroes, and Guy fights side by side with his cousin Renais from the French team. The story of GaoGaiGar Final, cut anew for television, with scenes that tie it to Betterman.
-21255 | Treasure Island: The Movie | 2618 | Adventure, Mystery, Drama, Historical
+21255 | Treasure Island: The Movie | 2618 | Adventure, Mystery, Drama, Historical | Jim finds a map and goes to sea on a ship whose cook is the one-legged Silver. The great adventure series from the seventies as a film of an hour and a half.
 11685 | Takarajima Memorial: Yuunagi to Yobareta Otoko | 2618 | Drama, Mystery, Adventure, Historical
-2008 | Yawara! Sore Yuke Koshinuke Kids!! | 691 | Sports, Comedy, Romance, Drama
-2009 | Yawara!: Zutto Kimi no Koto ga... | 691 | Sports, Romance, Comedy, Drama
-4524 | Shenmue: The Movie | 42808 | Action, Adventure
-11911 | Pretty Rhythm: Aurora Dream - Prism Shougekijou | 10257 | Comedy, Music
-21707 | Pretty Rhythm Movie: All Star Selection - Prism Show☆Best Ten | 10257 | Music, Sports
-22215 | Pretty Rhythm: All Star Selection | 10257 | Music, Sports
-25857 | PriPara Movie: Mi~nna Atsumare! Prism☆Tours | 23135 | Music
-31055 | Tobidasu PriPara: Mi~nna de Mezase! Idol☆Grand Prix | 23135 | Music, Comedy, Slice of Life
-31919 | PriPara Movie: Mi~nna no Akogare♪ Let's Go☆Prix Paris | 23135 | Music, Fantasy, Comedy
-34304 | PriPara Movie: Mi~nna de Kagayake! Kirarin☆Star Live! | 23135 | Music, Comedy
-37398 | PriPara & Kiratto Pri☆chan Movie: Kirakira Memorial Live | 23135 | Music, Slice of Life, Comedy
+2008 | Yawara! Sore Yuke Koshinuke Kids!! | 691 | Sports, Comedy, Romance, Drama | A handful of timid children want to take part in a judo contest, and Yawara is to give them courage. One of the girls reminds her very much of herself. An hour for the cinema.
+2009 | Yawara!: Zutto Kimi no Koto ga... | 691 | Sports, Romance, Comedy, Drama | Yawara fights for Japan at the Olympic Games in Atlanta and meets several old acquaintances there. Not everything that's decided in these weeks has to do with judo. A long farewell to the series.
+4524 | Shenmue: The Movie | 42808 | Action, Adventure | Ryo has to look on as his father is murdered for the sake of an old mirror. He wants revenge and asks his way through the harbour town, looking for the killer. The film is made up of scenes from the famous video game.
+11911 | Pretty Rhythm: Aurora Dream - Prism Shougekijou | 10257 | Comedy, Music | Fifty-one tiny comic scenes from the discs, with the girls who dance on skates.
+21707 | Pretty Rhythm Movie: All Star Selection - Prism Show☆Best Ten | 10257 | Music, Sports | Momo and a penguin, both from the world of light, show the finest performances from all three series about the skating singers. Fifty minutes of song, jumps and glitter.
+22215 | Pretty Rhythm: All Star Selection | 10257 | Music, Sports | Laala would like to become a singer, and three stars of the earlier series show her how it's done. In between their own stories are told once more. A bridge between Pretty Rhythm and PriPara.
+25857 | PriPara Movie: Mi~nna Atsumare! Prism☆Tours | 23135 | Music | Laala and her friends learn how the legendary group Saints once became great, and go on a journey through the world of song themselves. There they meet the stars of the earlier series. The first film.
+31055 | Tobidasu PriPara: Mi~nna de Mezase! Idol☆Grand Prix | 23135 | Music, Comedy, Slice of Life | A great show rather than a great story: Laala and the others compete for the title of best singer, and the audience in the cinema is allowed to cheer them on. It was made to be watched in three dimensions.
+31919 | PriPara Movie: Mi~nna no Akogare♪ Let's Go☆Prix Paris | 23135 | Music, Fantasy, Comedy | Falulu sends a cry for help from a far-off land: the sparkle is disappearing, and without it the whole world of PriPara will disappear too. Laala and her friends go there at once. A colourful film with a touch of Paris.
+34304 | PriPara Movie: Mi~nna de Kagayake! Kirarin☆Star Live! | 23135 | Music, Comedy | The first tour through space: Laala and the others give concerts on strange planets and discover wonderful things. Getting home again is harder than they'd thought. A colourful film, and quite mad.
+37398 | PriPara & Kiratto Pri☆chan Movie: Kirakira Memorial Live | 23135 | Music, Slice of Life, Comedy | Three beginners from Kiratto Pri-chan only wanted to go to their favourite shop and suddenly find themselves in the world of PriPara. A film in which old and new stars sing together.
 44376 | Idol Land PriPara | 23135 | Music, Comedy, Slice of Life | Amari is at high school, and she and Pololo have parted on bad terms. Laala and her friends do all they can to bring the two back together, with songs and shows as always. Twelve episodes that go with a game for smartphones.
 7377 | Winter Sonata Prologue: The First Snow Wish | 4189 | Romance, Drama
-3669 | Duel Masters: Curse of the Death Phoenix | 1685 | Adventure, Fantasy
-6062 | Duel Masters: Lunatic God Saga | 1685 | Action, Adventure, Comedy, Fantasy
+3669 | Duel Masters: Curse of the Death Phoenix | 1685 | Adventure, Fantasy | Two mysterious siblings invite players to a contest in a castle on an island where the creatures from the cards become real. Shobu goes there with his friends, and only then do they notice that it's a trap. A short film.
+6062 | Duel Masters: Lunatic God Saga | 1685 | Action, Adventure, Comedy, Fantasy | When a secret ceremony is disturbed, five cards with the power of gods are scattered all over Japan. Shobu gets one of them from his father, and from then on he's being hunted. The second film.
 21497 | Samurai Warriors: Legend of the Sanada | 28283 | Action, Historical, Drama | The brothers Yukimura and Nobuyuki swear to protect their family together. But the great war is coming, and each of them will stand on a different side. A longer special before the series.
 3234 | 009-1: R&B | 1583 | Action, Sci-Fi
 887 | Megami Kouhosei Special Curriculum | 888 | Sci-Fi, Action, Drama
 128 | Gate Keepers 21 | 127 | Sci-Fi, Action, Drama | Thirty years later the secret army hardly exists any more. The schoolgirl Ayane fights on against the invaders, alone and full of anger with her father. Six episodes, much darker than the series.
-10471 | Ie Naki Ko Remy Specials | 2829 | Drama, Adventure, Historical
-7366 | Please Save My Earth Movie: From Alice to Rin-kun | 526 | Romance, Drama, Sci-Fi
+10471 | Ie Naki Ko Remy Specials | 2829 | Drama, Adventure, Historical | Three episodes that were no longer shown on television: in them the story of the girl Remi and her travelling companions comes to an end.
+7366 | Please Save My Earth Movie: From Alice to Rin-kun | 526 | Romance, Drama, Sci-Fi | Alice is on her way to meet Rin in the park, and she remembers everything: the dreams that several people share, the other life on the moon, and a boy who's far too grown-up. The six episodes as a film, with new scenes.
 118 | El Hazard 2: The Magnificent World | 117 | Fantasy, Comedy, Adventure | On his wedding day the teacher runs away, and his furious bride sends Makoto and the others after him. While they're looking for him, their enemies find a new and rather wilful weapon. Four episodes that go on with the story.
 115 | El Hazard: The Alternative World | 117 | Fantasy, Comedy, Adventure | Makoto and the others are thrown into yet another world with a grey city that knows nothing about them. The funny villain Jinnai has come along too and wants to be a general again.
 1409 | IGPX: Immortal Grand Prix (2003) | 3270 | Sports, Sci-Fi, Action
 8042 | Taishou Yakyuu Musume. Specials | 5141 | Sports, Comedy
 6959 | GA: Geijutsuka Art Design Class - Aozora ga Kakitai | 5670 | Slice of Life, Comedy
-9395 | Miyanishi Tatsuya Gekijou: Omae Umasou da na | 9204 | Adventure
+9395 | Miyanishi Tatsuya Gekijou: Omae Umasou da na | 9204 | Adventure | Twenty very short episodes after the picture books: a fierce tyrannosaurus finds a baby that takes him for its father, and he can't bring himself to eat it. Small, warm stories.
 29863 | Anata wo Zutto Aishiteru | 9204 | Adventure, Fantasy, Drama | A young Tyrannosaurus is left without his parents and finds two friends: one eats meat, the other only plants. When a greedy rival threatens the plain, he remembers what his father taught him. Another film from the world of Tatsuya Miyanishi's picture books.
 31485 | Aikatsu Stars! Movie | 32717 | Music, Slice of Life | On an island in the south a dress from an old legend is hidden, and there's a contest for it. Yume and Rola want to look for it together, but they've been told that each of them should work alone.
 33820 | Aooni the Movie | 33814 | Horror, Mystery | A few pupils go into an empty house where something big and blue is said to live. It does live there, and it's hungry. An hour of horror after the well-known video game.
@@ -3825,12 +3825,12 @@
 59980 | Doraemon the Movie 2025: Nobita's Art World Tales | 8687 | Adventure, Fantasy, Action | With a gadget the friends climb into an old painting and land in a small kingdom of the Middle Ages. There they make friends with a girl, a young painter and a tiny devil, and look for a jewel that shines like no other.
 62508 | Doraemon the Movie 2026: New Nobita and the Castle of the Undersea Devil | 8687 | Comedy, Sci-Fi | The friends go camping at the bottom of the sea and meet people who've been living there in secret for ages. In an old castle in the deep a weapon is waking up that could destroy the world. A new version of the film of 1983.
 34734 | Minami Kamakura High School Girls Cycling Club: We're In Taiwan!! | 31422 | Sports, Slice of Life, Comedy, Drama
-3292 | Potemayo Specials | 2744 | Comedy, Slice of Life
+3292 | Potemayo Specials | 2744 | Comedy, Slice of Life | Six short extras from the discs with the odd little creature out of the refrigerator and everyone who'd love to cuddle it.
 60544 | Ne Zha 2 | 40111 | Fantasy, Action, Comedy | Ne Zha and Ao Bing have lost their bodies and have to share one. To get a new one Ne Zha enters a contest among the immortals and must hide what he is. Even bigger, funnier and more moving than the first film.
 50209 | Sorairo Utility (2021) | 58066 | Sports, Slice of Life, Comedy
 36186 | The iDOLM@STER Side M: Episode of Jupiter | 34915 | Music, Drama
 36529 | THE IDOLM@STER SideM: 315 Variety Pack! Made In Passion! | 34915 | Music, Comedy, Drama
-38203 | THE IDOLM@STER SideM Wakeatte Mini! | 34915 | Comedy, Music, Slice of Life
+38203 | THE IDOLM@STER SideM Wakeatte Mini! | 34915 | Comedy, Music, Slice of Life | Twelve very short comic episodes with the young men who all had quite different jobs before they became singers.
 62518 | Milky☆Subway: The Galactic Limited Express Movie | 61274 | Comedy, Sci-Fi, Action | Six young people who've been up to no good are sentenced to cleaning a train, and it simply sets off into space with them on board. The short web series as a film with a few new scenes.
 1135 | Munto 2: Beyond the Walls of Time | 1174 | Fantasy, Action, Sci-Fi | Two years later: Yumemi has to think about her exams, but the war in the kingdoms above the clouds is getting worse. Munto comes down to her once more, because it won't work without her.
 6169 | Tenjoubito to Akutobito Saigo no Tatakai | 1174 | Fantasy, Action, Adventure | The end of the story about Yumemi and the realm in the sky as a film for the cinema: the last fight against the being that wants to put out both worlds, with new scenes.
@@ -3838,23 +3838,23 @@
 36298 | Robot Girls Z: Fukkatsu no Chika Teikoku!? Robot Girls Z vs. Nazo no Sandai Shuyaku Robo! | 19799 | Comedy
 37562 | Robot Girls Neo | 19799 | Comedy, Sci-Fi, Action
 707 | Comic Party Specials | 289 | Comedy, Drama, Slice of Life
-5147 | Comic Party Revolution OVA | 289 | Comedy, Slice of Life
+5147 | Comic Party Revolution OVA | 289 | Comedy, Slice of Life | Kazuki is a student, draws comics in his spare time and sells them at the big fairs, together with a few women who are just as mad about it. Four episodes that keep closer to the video game than the first series.
 38650 | Hakyu Hoshin Engi: The Blood of the Koh Family | 36029 | Action, Fantasy, Adventure
 1515 | Fighting Fairy Girl: Rescue Me, Mave-chan! | 1080 | Comedy, Sci-Fi
 2648 | Doraemon: 2112-nen Doraemon Tanjou | 501 | Comedy, Sci-Fi
 3546 | Kochira Katsushikaku Kameari Kouenmae Hashutsujo: Jump Festa Special | 3545 | Comedy
-2901 | Kameari Park Precinct | 3545 | Comedy, Mystery, Action
-3547 | Kochira Katsushikaku Kameari Kouenmae Hashutsujo The Movie 2: UFO Shuurai! Tornado Daisakusen!! | 3545 | Mystery, Comedy, Action
-33454 | Kochira Katsushikaku Kameari Kouenmae Hashutsujo: The Final - Ryoutsu Kankichi Saigo no Hi | 3545 | Mystery, Comedy
+2901 | Kameari Park Precinct | 3545 | Comedy, Mystery, Action | Somebody is blowing up the ugly buildings of a billionaire, and the FBI sends an expert with a robot to Tokyo. Of all people the lazy policeman Ryotsu is to help her. Then the trail leads to a brand-new amusement park.
+3547 | Kochira Katsushikaku Kameari Kouenmae Hashutsujo The Movie 2: UFO Shuurai! Tornado Daisakusen!! | 3545 | Mystery, Comedy, Action | On holiday in Hawaii, where he wasn't supposed to be at all, Ryotsu sees a man being carried off who's been dead for fifteen years. Shortly afterwards a gigantic flying saucer turns up over Tokyo and makes whirlwinds. The second film.
+33454 | Kochira Katsushikaku Kameari Kouenmae Hashutsujo: The Final - Ryoutsu Kankichi Saigo no Hi | 3545 | Mystery, Comedy | After forty years the famous manga came to an end, and so the policeman Ryotsu was given one more special, together with all his long-suffering colleagues. A farewell for old friends.
 2760 | The Ideon: A Contact | 930 | Sci-Fi, Drama, Action | On a far-off planet human beings find a gigantic robot and meet a people who are looking for it as well. Out of fear and stubbornness comes a war that nobody can stop any more. The first of two films sums up the series.
 2761 | The Ideon: Be Invoked | 930 | Sci-Fi, Drama, Action | The end that was missing from television: both peoples send everything they have into the last battle, and the Ideon is waking up. Of a harshness that hardly any other film has dared to show. The second of two films.
 2181 | TANK S.W.A.T. 01 | 1151 | Sci-Fi, Action
-1265 | Ronin Warriors Gaiden | 1264 | Action, Fantasy, Adventure
-1266 | Ronin Warriors Legend of Kikoutei | 1264 | Action, Fantasy, Adventure
-1267 | Ronin Warriors Message | 1264 | Action, Fantasy, Adventure
+1265 | Ronin Warriors Gaiden | 1264 | Action, Fantasy, Adventure | The five are celebrating a birthday when they hear on the news of a killer in armour in New York. They know that armour only too well: it belongs to one of them. Two episodes after the series.
+1266 | Ronin Warriors Legend of Kikoutei | 1264 | Action, Fantasy, Adventure | A silent warrior appears in black armour that looks just like the strongest armour of the five. The trail leads half way round the world, and the friends have to ask themselves whether their own power isn't the danger. Four episodes.
+1267 | Ronin Warriors Message | 1264 | Action, Fantasy, Adventure | In a three-hundred-year-old book stands everything the five have been through, long before it happened. A mysterious girl appears to one after another and promises them what they long for. A sad, beautiful farewell in five episodes.
 920 | Nurse Witch Komugi-chan Magikarte Special | 615 | Comedy, Fantasy
 1774 | HeatGuy J: Angel | 958 | Sci-Fi, Action
-60294 | Sakuna: Of Rice and Ruin - Kokorowa Rice Cultivation Diary | 58357 | Fantasy, Action
+60294 | Sakuna: Of Rice and Ruin - Kokorowa Rice Cultivation Diary | 58357 | Fantasy, Action | The goddess Kokorowa needs something she's really lived through for her new book. So she visits Sakuna on the island and tries to grow rice herself. Two calm extra episodes.
 3051 | Yes! Precure 5 Movie: Kagami no Kuni no Miracle Daibouken! | 1932 | Fantasy, Romance, Music | In a theme park there are mirrors that lead into another land. An evil clown lives there, and he sends the five heroines opponents who look exactly like themselves. The first film with this group.
 4703 | Yes! Precure 5 GoGo! Movie: Okashi no Kuni no Happy Birthday | 1932 | Fantasy, Action, Romance, Comedy | On Nozomi's birthday the friends come to a land where the rivers are of juice and the trees are full of sweets. Its ruler has been put under a spell, and soon Coco no longer knows Nozomi. The second film.
 54716 | Power of Hope ~Precure Full Bloom~ | 1932 | Fantasy, Drama, Action, Slice of Life | Nozomi and the others from Yes! PreCure 5 are grown up, work too much and have given up some of their dreams. When dark creatures appear in the city, they have to transform once more. For those who grew up with them.
@@ -3864,53 +3864,53 @@
 4406 | Mazinger Z tai Ankoku Daishougun | 2253 | Sci-Fi, Action | Dr. Hell has been beaten, and then much stronger monsters come up from under the Earth. Mazinger Z is nearly torn to pieces when an unknown robot arrives to help. The short film that leads on to Great Mazinger.
 18365 | Mazinger ZIP! | 2253 | Comedy, Action | More than two hundred tiny sketches from a morning programme on Japanese television, with the characters of the old robot series. Nobody takes the fights seriously here, and now and then the heroes of Gatchaman drop in.
 34820 | Mazinger Z Movie: Infinity | 2253 | Sci-Fi, Action, Comedy | Ten years have passed since the war, and Koji is a scientist now. Then something gigantic is found under Mount Fuji, and Dr. Hell is suddenly there again. He has to get into the old robot once more. A film for grown-up fans.
-34961 | Yume Oukoku to Nemureru 100-nin no Oujisama: Short Stories | 33966 | Fantasy
+34961 | Yume Oukoku to Nemureru 100-nin no Oujisama: Short Stories | 33966 | Fantasy | Ten short extra episodes with small stories from the kingdom of dreams, about the princes who hardly had their turn in the series.
 40394 | Zenonzard The Animation Episode 0 | 40940 | Action, Sci-Fi, Fantasy
 14947 | Onegai My Melody: Yuu & Ai | 2489 | Fantasy, Comedy
-49392 | I, Tsushima (web series) | 48252 | Comedy, Slice of Life
+49392 | I, Tsushima (web series) | 48252 | Comedy, Slice of Life | Ninety-three tiny scenes from the life of a fat, talking cat with an old lady whom he always calls grandad.
 1024 | Knight Hunters OVA | 447 | Action, Drama | Somebody has set a trap for the four killers: they receive orders to kill each other. Each of them has to decide whom he believes. Two dark episodes after the series.
 59369 | Lycoris Recoil: Friends are thieves of time. | 50709 | Comedy, Slice of Life | Six films of about three minutes with little everyday scenes about Chisato, Takina and the others at the café, each made by a different director.
 54122 | Kaina of the Great Snow Sea: Star Sage | 50864 | Sci-Fi, Adventure, Drama, Fantasy | Kaina and Ririha travel across the sea of snow, looking for the greatest of the giant trees, which could still save everything. But there's already a ruler there with plans of his own. The film finishes the story.
 4069 | Pucca:Funny Love | 6609 | Romance, Comedy | Forty-six tiny stories: Pucca delivers noodles, is in love with the serious ninja Garu and chases him through the village until she can give him a kiss. Without many words, but very funny.
 30450 | Dr. Slump: Hoyoyo! Arale no Himitsu Dai Koukai da yo!! | 3312 | Comedy, Sci-Fi
-2831 | Ie Naki Ko | 2828 | Drama, Adventure
+2831 | Ie Naki Ko | 2828 | Drama, Adventure | The boy Remi is given to the street musician Vitalis and travels through the land with him and his animals. The great series from the seventies as a film of an hour and a half.
 6527 | Fresh Precure! Movie: Omocha no Kuni wa Himitsu ga Ippai!? | 5684 | Action, Fantasy, Comedy | Everywhere toys are disappearing, and Love's old rabbit comes to life and leads the girls into the land of toys. There somebody is waiting who's very angry that children simply forget what they used to love.
-57910 | Pui Pui Molcar the Movie: MOLMAX | 44235 | Comedy, Adventure
+57910 | Pui Pui Molcar the Movie: MOLMAX | 44235 | Comedy, Adventure | New cars that can think for themselves are taking the place of the good old guinea-pig cars. Potato and his friends help a driver who's looking for his lost companion, and end up in a wild chase. The first long film.
 2299 | Tekkaman Blade: Burning Clock | 1459 | Sci-Fi, Action
 2300 | Tekkaman Blade: Twin Blood | 1459 | Sci-Fi, Action
-2100 | Silent Möbius 2 | 1517 | Action, Sci-Fi, Fantasy, Adventure
+2100 | Silent Möbius 2 | 1517 | Action, Sci-Fi, Fantasy, Adventure | Katsumi only came to Tokyo because of her mother and wants nothing to do with monsters. But she's got more power in her than she suspects, and the other side knows that. The second film tells more of her beginnings.
 7666 | Dr. Slump and Arale-chan: Hello! Wonder Island | 2222 | Comedy, Sci-Fi
-28369 | Dr. Slump: Arale-chan Specials | 2222 | Comedy, Sci-Fi
-30453 | Dr. Slump: Arale-chan Ayaya!? Penguin Mura de TV Jack | 2222 | Comedy, Sci-Fi
-8546 | Dr. Slump: "Hoyoyo!" Space Adventure | 2222 | Comedy, Sci-Fi
-28371 | Dr. Slump: Hero Legend of Penguin Village | 2222 | Comedy, Sci-Fi
-7667 | Dr. Slump and Arale-chan: Hoyoyo, Great Round-the-World Race | 2222 | Comedy, Sci-Fi
+28369 | Dr. Slump: Arale-chan Specials | 2222 | Comedy, Sci-Fi | A special episode in two parts from the first year of the series, with Arale, who doesn't know how strong she is, and the whole mad village.
+30453 | Dr. Slump: Arale-chan Ayaya!? Penguin Mura de TV Jack | 2222 | Comedy, Sci-Fi | Penguin Village takes over the television programme for a few minutes. What's shown in between is an older special of the space series Queen Millennia. A curious little extra from 1981.
+8546 | Dr. Slump: "Hoyoyo!" Space Adventure | 2222 | Comedy, Sci-Fi | The teacher Miss Yamabuki is called home to her planet, and it's a trap set by the wicked Dr. Mashirito. Senbei and the robot girl Arale fly off into space to save her. A long, silly adventure among the stars.
+28371 | Dr. Slump: Hero Legend of Penguin Village | 2222 | Comedy, Sci-Fi | Penguin Village has run out of toilet paper! Senbei sets out for a legendary supermarket far away in the east, and Arale and Gatchan come along, of course. A special full of nonsense.
+7667 | Dr. Slump and Arale-chan: Hoyoyo, Great Round-the-World Race | 2222 | Comedy, Sci-Fi | The winner of a race round the world gets a million dollars or the hand of a princess. Arale and her friends want the money, Dr. Mashirito wants the princess, and she's got a plan of her own. A short film.
 30420 | Dr. Slump: Arale-chan no Koutsuu Anzen | 2222 | Comedy, Sci-Fi
-6028 | Dr. Slump and Arale-chan: Hoyoyo! The Treasure of Nanaba Castle | 2222 | Comedy, Sci-Fi
+6028 | Dr. Slump and Arale-chan: Hoyoyo! The Treasure of Nanaba Castle | 2222 | Comedy, Sci-Fi | Dr. Slump finds a jewel that makes every wish come true. But the descendant of an old kingdom carries it off, because she wants to wake up a demon with it. Arale and her friends go after her to the castle.
 8547 | Dr. Slump and Arale-chan: Hoyoyo! City of Dreams, Mechapolis | 2222 | Comedy, Sci-Fi
 7157 | Dr. Slump and Arale-chan: N-cha! From Penguin Village with Love | 2222 | Comedy, Sci-Fi
-7816 | Dr. Slump and Arale-chan: N-cha! Clear Skies Over Penguin Village | 2222 | Comedy, Sci-Fi
+7816 | Dr. Slump and Arale-chan: N-cha! Clear Skies Over Penguin Village | 2222 | Comedy, Sci-Fi | A small monster that looks like a dinosaur attacks Penguin Village and hasn't a chance against Arale. So it calls its mother, and she's very, very big. A short film from 1993.
 7158 | Dr. Slump and Arale-chan: N-cha!! Excited Heart of Summer Vacation | 2222 | Comedy, Sci-Fi
 8548 | Dr. Slump and Arale-chan: Hoyoyo!! Follow the Rescued Shark... | 2222 | Comedy, Sci-Fi
-8550 | Doctor Slump: Arale's Surprise | 2222 | Comedy, Sci-Fi
+8550 | Doctor Slump: Arale's Surprise | 2222 | Comedy, Sci-Fi | On a picnic Arale and the others find a beautiful stone with strange powers. They've hardly got it when a pirate steals it from them. A short film from the end of the nineties.
 8551 | Dr. Slump: Dr. Mashirito and Abale-chan | 2222 | Comedy, Sci-Fi
 39722 | Himote House: Dai Panic! Minna de Gokiburi Taiji | 36945 | Comedy
 10821 | Suite Precure♪ Movie: Torimodose! Kokoro ga Tsunagu Kiseki no Melody♪ | 9893 | Fantasy, Action | Suddenly all the music has gone from the world, and Ako's mother, the queen, is supposed to be to blame. The heroines travel to a silent kingdom in which people play their instruments without making a sound.
 44050 | Gundam Build Divers Battlogue | 40192 | Sci-Fi, Action
 6310 | Kinnikuman II Sei: Second Generations | 1707 | Sports, Comedy, Action
-12279 | Kinnikuman II Sei: Muscle Ninjin Soudatsu sen! Choujin Daisensou | 1707 | Action, Romance, Drama
+12279 | Kinnikuman II Sei: Muscle Ninjin Soudatsu sen! Choujin Daisensou | 1707 | Action, Romance, Drama | Only a very special ginseng can save a princess, and there's a fight for it. Mantaro and his friends set out, and later even Kevin Mask joins them. A short film.
 55802 | The iDOLM@STER Cinderella Girls: U149 Special | 51536 | Music, Comedy, Drama, Slice of Life
 15219 | .hack//Versus: The Thanatos Report | 11375 | Action, Sci-Fi
 10104 | Loups=Garous #Overture | 7598 | Mystery, Sci-Fi
-3248 | Ghost Slayers Ayashi: Inferno | 1587 | Historical, Action, Drama, Supernatural
-33183 | Mahoutsukai Precure! Movie: Kiseki no Henshin! Cure Mofurun! | 31884 | Fantasy, Action
+3248 | Ghost Slayers Ayashi: Inferno | 1587 | Historical, Action, Drama, Supernatural | Half a year after the series the hunters are on the road, and their work is far from over. Five more episodes that give the story a proper end.
+33183 | Mahoutsukai Precure! Movie: Kiseki no Henshin! Cure Mofurun! | 31884 | Fantasy, Action | In the land of magic there's a festival at which one great wish comes true, and this time it's the soft toy Mofurun who may wish. A bear who hates magic carries her off. To help Mirai the little toy becomes a heroine herself.
 33669 | Cure Miracle and Cure Mofurun's Magic Lesson | 31884 | Fantasy, Comedy
-367 | Akazukin Chacha OVA | 103 | Fantasy, Comedy
+367 | Akazukin Chacha OVA | 103 | Fantasy, Comedy | At the rival school they'd dearly like to know what's so special about Chacha and her friends, and try everything to find out. Three episodes after the series, with just as much magic that goes wrong.
 43694 | Rilakkuma's Theme Park Adventure | 35777 | Slice of Life, Comedy | The amusement park's about to close its gates for ever. On the last day Kaoru, Rilakkuma and the others want to go on everything once more, and have small adventures at every corner. Made again with real dolls, picture by picture.
 60153 | Rilakkuma | 35777 | Slice of Life, Comedy
-4961 | Mushrambo (2008) | 1137 | Fantasy, Sci-Fi, Adventure, Action
-2045 | Mahou no Tenshi Creamy Mami: Eien no Once More | 2044 | Fantasy, Comedy, Music, Romance
-2046 | Mahou no Tenshi Creamy Mami: Long Goodbye | 2044 | Fantasy, Comedy, Music, Romance
+4961 | Mushrambo (2008) | 1137 | Fantasy, Sci-Fi, Adventure, Action | Yakumo wakes up as the last human being in a world of animal people and looks for others with three fighters at her side. The series as two long specials, in the second of which the cause of the great war is revealed.
+2045 | Mahou no Tenshi Creamy Mami: Eien no Once More | 2044 | Fantasy, Comedy, Music, Romance | Creamy Mami has left the stage for ever, and then suddenly everybody's talking about her comeback. Yuu knows best that it can't be her. First there's a look back at the series, and after that a new story.
+2046 | Mahou no Tenshi Creamy Mami: Long Goodbye | 2044 | Fantasy, Comedy, Music, Romance | Against her will Yuu keeps turning into the singer Creamy Mami, just when a film is being made in which both she and her old rival are to appear. The magic won't last for long. A farewell in an hour.
 2080 | Magical Girl Club Quartet: Alien X from A Zone | 2044 | Fantasy, Comedy, Sci-Fi, Action
 36561 | Fights Break Sphere Special: Fate | 36491 | Fantasy, Action, Adventure | Two long episodes with a beginning of their own for Xiao Yan: once he was a prodigy, then he lost all his power, and now everyone looks down on him. An extra to go with the great series.
 39178 | Fights Break Sphere Special 2: Song of Desert | 36491 | Fantasy, Action, Adventure | In the desert live the snake people and their queens, and somebody who later became very powerful was once a simple mercenary there. Three long extra episodes with a story of their own.
@@ -3922,316 +3922,316 @@
 1099 | Shadow Skill: Kurudaryuu Kousatsuhou no Himitsu | 678 | Action, Fantasy, Adventure, Drama | A box with a secret in it is stolen from the castle, and Elle's young brother and pupil Gau is caught up in the fighting. A later story of its own with a look that's more modern.
 17965 | Tetsuwan Atom: Ao Kishi no Kan | 3044 | Sci-Fi, Action
 17959 | Tetsuwan Atom: Atom Tanjou no Himitsu | 3044 | Sci-Fi, Drama
-3498 | Onimusha: Dawn of Dreams | 53150 | Action, Historical
+3498 | Onimusha: Dawn of Dreams | 53150 | Action, Historical | Fifteen years after the death of Nobunaga the new ruler calls the demons back to Japan. A warrior with a dark power of his own burns the trees they come from. The scenes of the video game put together as a film.
 1843 | Yomigaeru Sora: Rescue Wings - Saigo no Shigoto | 798 | Drama, Slice of Life
-5372 | Seisenshi Dunbine OVA | 929 | Fantasy, Sci-Fi, Adventure, Action
-4202 | Mokke Special Episodes | 2931 | Slice of Life, Mystery, Supernatural
+5372 | Seisenshi Dunbine OVA | 929 | Fantasy, Sci-Fi, Adventure, Action | Seven hundred years after the series somebody in the world of Byston Well wants to fire a terrible weapon from the age of the humans. Young Shion has an old fighter's soul and a new machine. Three episodes.
+4202 | Mokke Special Episodes | 2931 | Slice of Life, Mystery, Supernatural | Two more quiet stories about the two sisters, one of whom sees ghosts while the other attracts them. They only came out on disc.
 29511 | Music Girl | 37481 | Music, Comedy, Slice of Life
-10342 | Astro Boy:The Brave in Space | 2747 | Sci-Fi, Action, Adventure, Drama
+10342 | Astro Boy:The Brave in Space | 2747 | Sci-Fi, Action, Adventure, Drama | The first cinema film with the little robot: together with others he's to protect the Earth from an attack out of space. Put together from three episodes of the series, and partly in colour, which was something special in 1964.
 17961 | Tetsuwan Atom: Chikyuu Saigo no Hi | 2747 | Sci-Fi
 17963 | Tetsuwan Atom: Kagayakeru Hoshi - Anata wa Aoku, Utsukushii... | 2747 | Sci-Fi
-3037 | Ghost Sweeper Mikami Movie | 2400 | Comedy, Action, Fantasy, Supernatural
-683 | Angel Tales (2002) | 682 | Comedy, Romance, Fantasy
-2485 | Doku Tenshi no Shippo | 682 | Comedy, Romance, Fantasy
+3037 | Ghost Sweeper Mikami Movie | 2400 | Comedy, Action, Fantasy, Supernatural | After a hundred years a vampire who knows magic comes back to Tokyo, and Mikami is hired to get rid of him and his helper before they take over the city. For a great deal of money, of course. Fast, funny and a little spooky.
+683 | Angel Tales (2002) | 682 | Comedy, Romance, Fantasy | Two extra episodes about Goro and the twelve girls who once were his pets and now watch over him as guardian angels.
+2485 | Doku Tenshi no Shippo | 682 | Comedy, Romance, Fantasy | Seven very short extras that make fun of the gentle series about the guardian angels.
 313 | Aim for the Ace!: The Movie | 311 | Sports, Romance, Drama | Hiromi only plays tennis because she admires an older girl. Then a strict new coach picks her of all people for the team. The story as a splendidly drawn film, over which hangs a sad secret.
 314 | Aim for the Ace!: Another Match | 311 | Sports, Drama, Romance | Three years later Hiromi's the best player in Japan and is to compete in New York, when her coach falls seriously ill. Without him she no longer knows what she's playing for. A series about loss, and about the people who pick you up again.
 312 | Aim for the Ace!: Final Stage | 311 | Sports, Drama, Romance | Hiromi is slowly becoming a player of world class, and a woman who has to live with a great loss. Twelve episodes that bring the story of the tennis player to its end.
 34302 | Precure Dream Stars! Movie | 34290 | Fantasy, Action, Comedy | Ichika meets a girl from the world of dreams in her sleep, and she's looking for help against a cheerful villain. So three teams of heroines come together: the pastry cooks, the witches and the princesses.
-35206 | Kirakira☆Precure A La Mode Movie: Paritto! Omoide no Mille-Feuille! | 34290 | Fantasy, Action
+35206 | Kirakira☆Precure A La Mode Movie: Paritto! Omoide no Mille-Feuille! | 34290 | Fantasy, Action | Everybody's off to Paris for a great contest of cakes, only Ciel suddenly can't get anything right. Then she meets the man she once learnt from, and a monster turns up as well. A sweet and funny film.
 2682 | Blue Legend Shoot! The Movie | 1327 | Sports, Drama
 4124 | Futari wa Precure: Splash☆Star Movie - Tick Tack Kiki Ippatsu! | 1534 | Fantasy, Action, Comedy | Saki and Mai want to go to a singing contest and end up in the land of clocks. Somebody there wants to stop time for ever. A short film to go with the series.
 26053 | Futari wa Precure: Splash☆Star Maji★Doki♥ Theater | 1534 | Fantasy, Action, Comedy
 6107 | CLAMP School Detectives Shorts | 1844 | Mystery, Comedy
-4031 | Charge!! Men's Private School: The Movie | 2903 | Action, Comedy
+4031 | Charge!! Men's Private School: The Movie | 2903 | Action, Comedy | At a school for boys who've been thrown out everywhere else they learn what honour is, above all by hitting each other. Anyone who survives that may call himself a man. The film of the series, loud and full of tears.
 46650 | Tropical-Rouge! Precure Petit Tobikome! Collaboration ♡ Dance Party! | 44191 | Fantasy, Comedy
-49426 | Tropical-Rouge! Precure Movie: Yuki no Princess to Kiseki no Yubiwa! | 44191 | Fantasy, Action
+49426 | Tropical-Rouge! Precure Movie: Yuki no Princess to Kiseki no Yubiwa! | 44191 | Fantasy, Action | Manatsu and the others are invited to the snowy land of Shantia by its princess Sharon. Then a monster appears, and nobody gets out any more. A film in warm colours about ice, singing and a promise.
 47614 | Cooking with Valkyries Spring Festival Special | 40100 | Comedy, Slice of Life
 5308 | Ushio and Tora: Comically Deformed Theater | 842 | Comedy, Action
 3488 | The Tale of Genji | 5155 | Drama, Romance, Historical | Prince Genji is handsome, clever and never content: he goes from one woman to the next and is still thinking of the only one he can't have. A slow, dreamlike film after the great novel from the year 1000.
 1799 | Fatal Fury: Legend of the Hungry Wolf | 504 | Action, Romance, Drama, Adventure | Terry and Andy saw their father murdered as boys. Ten years later the murderer holds a great fighting tournament, and the brothers enter it. Short and straight to the point, after the video game.
 1800 | Fatal Fury 2: The New Battle | 504 | Action, Adventure, Drama | Terry has lost to a fighter from Germany so badly that he only drinks now. A boy who admires him won't give up on him. A story about getting up again, after the second game.
 18729 | Marginal Prince: Gekkeiju no Ouji-tachi - Tokyo Merry-Go-Round | 1912 | Romance, Comedy, Drama, Slice of Life
-15347 | Sherlock Hound: The Adventure of the Blue Carbuncle / Treasure Under the Sea | 1972 | Mystery, Adventure, Comedy
-20441 | Meitantei Holmes: Mrs. Hudson Hitojichi Jiken no Maki / Dover Kaikyou no Daikuuchuusen no Maki | 1972 | Mystery, Adventure, Comedy
-62864 | You don't know Gunma yet.: Reiwa version | 37258 | Comedy, Slice of Life
-3273 | Kinnikuman: The Movie | 3272 | Sports, Comedy, Action
-3274 | Kinnikuman: Ooabare! Seigi Choujin | 3272 | Sports, Comedy, Action
-3280 | Kinnikuman: Kessen! Shichinin no Choujin tai Uchuu Nobushi | 3272 | Comedy, Sports, Action, Sci-Fi
-3275 | Kinnikuman: Seigi Choujin vs. Kodai Choujin | 3272 | Sports, Comedy, Action
+15347 | Sherlock Hound: The Adventure of the Blue Carbuncle / Treasure Under the Sea | 1972 | Mystery, Adventure, Comedy | A blue jewel is stolen, and a little pickpocket knows more about it than is healthy. After that a whole submarine disappears. Two episodes by Hayao Miyazaki in one film, with Sherlock Holmes as a dog.
+20441 | Meitantei Holmes: Mrs. Hudson Hitojichi Jiken no Maki / Dover Kaikyou no Daikuuchuusen no Maki | 1972 | Mystery, Adventure, Comedy | Professor Moriarty carries off Mrs. Hudson, and later there's a great battle of aeroplanes over the Channel. Two more episodes of the series with Sherlock Holmes as a dog, shown in the cinema.
+62864 | You don't know Gunma yet.: Reiwa version | 37258 | Comedy, Slice of Life | Nori moves from Chiba to Gunma and is warned that nobody who goes in ever comes out again. His new friends want to convince him of the opposite, with local food, odd customs and a great deal of pride. The short series, told anew.
+3273 | Kinnikuman: The Movie | 3272 | Sports, Comedy, Action | A villain like an octopus and his gang steal Mari and the champion's belt. To get both of them back Kinnikuman and the other heroes have to win a tournament on a strange planet. The first short film.
+3274 | Kinnikuman: Ooabare! Seigi Choujin | 3272 | Sports, Comedy, Action | Kinnikuman has only just been celebrated when he's attacked: the Black Emperor wants the champion's belt and sends his troops against all the heroes at the same time. The second short film.
+3280 | Kinnikuman: Kessen! Shichinin no Choujin tai Uchuu Nobushi | 3272 | Comedy, Sports, Action, Sci-Fi | A boy from a far-off planet asks Kinnikuman for help, because wild space warriors are attacking his home. So seven heroes set out together. A special that has its fun with Seven Samurai.
+3275 | Kinnikuman: Seigi Choujin vs. Kodai Choujin | 3272 | Sports, Comedy, Action | Kinnikuman is on Easter Island with a kindergarten class, and a boy in a wheelchair doesn't think much of him. Then fighters from ancient times appear, and he has to show what he's made of. A short film.
 3276 | Kinnikuman: Gyakushuu! Uchuu Kakure Choujin | 3272 | Sports, Comedy, Action
-3277 | Kinnikuman: Haresugata! Seigi Choujin | 3272 | Sports, Comedy, Action
-3278 | Kinnikuman: New York Kiki Ippatsu! | 3272 | Sports, Action, Comedy
-10689 | Appleseed XIII Remix Movie 1: Yuigon | 9737 | Sci-Fi, Action, Mystery
-10693 | Appleseed XIII Remix Movie 2: Yogen | 9737 | Sci-Fi, Mystery, Action
+3277 | Kinnikuman: Haresugata! Seigi Choujin | 3272 | Sports, Comedy, Action | In the middle of filming Kinnikuman is suddenly back in the Japan of long ago. A villain there demands the princess Mari, or else he'll destroy the whole Earth. Of course Kinnikuman can't say no to a pretty girl.
+3278 | Kinnikuman: New York Kiki Ippatsu! | 3272 | Sports, Action, Comedy | All the heroes are fighting in New York, only Kinnikuman is late because he was still eating. That's his good luck: a general defeats all the others and takes their strength. Now he has to face them all in one.
+10689 | Appleseed XIII Remix Movie 1: Yuigon | 9737 | Sci-Fi, Action, Mystery | After a world war the city of Olympus is supposed to be paradise. Deunan and her partner Briareos, who's more machine than man, keep order there and ask themselves whom they're really protecting. The first half of the series as a film.
+10693 | Appleseed XIII Remix Movie 2: Yogen | 9737 | Sci-Fi, Mystery, Action | The attacks on the city of Olympus don't stop, and behind them seems to be a man who's been dead for twenty years. Deunan and Briareos have to face him. The second half of the series as a film.
 669 | Kujibiki Unbalance (2004) | 1591 | Comedy, Romance, Fantasy | Three separate episodes of the series that the club in Genshiken is so mad about. They jump right into the middle of the story, with elections, mushrooms and an angry chairwoman.
-12965 | Jewelpet Movie: Sweets Dance Princess | 6008 | Fantasy, Comedy
+12965 | Jewelpet Movie: Sweets Dance Princess | 6008 | Fantasy, Comedy | In the land of sweets the princess's birthday is to be celebrated with a dance. Then a boy nobody knows falls out of the sky in the middle of the preparations. A sugar-sweet film about Ruby and her friends.
 32707 | Jewelpet: Attack Chance!? | 6008 | Fantasy, Comedy
-54796 | Eternal Boys Next Stage | 51293 | Music, Slice of Life, Comedy
+54796 | Eternal Boys Next Stage | 51293 | Music, Slice of Life, Comedy | A year ago six men in their forties who had nothing left to lose became a boy band. What comes after that? Three more episodes, which were shown in the cinema first.
 19619 | Jewelpet Twinkle☆: Hohoemi no Niji ni Dokki☆Doki! | 8217 | Fantasy, Comedy
-23083 | Happiness Charge Precure! Movie: Ningyou no Kuni no Ballerina | 21407 | Fantasy
+23083 | Happiness Charge Precure! Movie: Ningyou no Kuni no Ballerina | 21407 | Fantasy | A girl named Tsumugi asks the heroines to save the kingdom of dolls, where she dances so beautifully. But something about her story isn't right. A film about ballet, about friendship, and about things that can't be put right with a magic wand.
 40587 | Precure Miracle Leap Movie: Minna to no Fushigi na Ichinichi | 40610 | Fantasy, Action | For Nodoka and her friends the same day starts over again and again, because someone wants time to stand still. To break the spell they join forces with the heroines of the two series before them.
-42422 | Healin' Good♡Precure Movie: Yume no Machi de Kyun! Tto GoGo! Daihenshin!! | 40610 | Fantasy, Action, Comedy
+42422 | Healin' Good♡Precure Movie: Yume no Machi de Kyun! Tto GoGo! Daihenshin!! | 40610 | Fantasy, Action, Comedy | In a town where a new invention makes dreams visible, Nodoka and her friends meet Kaguya, a girl with a strange power. Somebody is after her and people's dreams, and heroines from an earlier series come to help.
 38672 | Precure Miracle Universe Movie | 38578 | Fantasy, Action | Hikaru and her friends land on the planet where the Miracle Lights are made. Then the lights go out and darkness swallows one star after another, so they need help from the heroines of the last two series.
-38850 | Star☆Twinkle Precure: Hoshi no Uta ni Omoi wo Komete | 38578 | Fantasy, Action, Comedy
+38850 | Star☆Twinkle Precure: Hoshi no Uta ni Omoi wo Komete | 38578 | Fantasy, Action, Comedy | A small creature shaped like a star lands at Hikaru's and Lala's, and only after a few quarrels do they become friends, thanks to a song. But hunters from space are after it, and there's much more to it than anybody thinks.
 58797 | Perfect World The Movie: Ashes of Fire | 47405 | Fantasy, Action, Adventure, Historical | Shi Hao has grown up and enters the ruins of an old realm of immortals. Fire, enormous beasts and old enemies wait for him there. A side story in three long parts.
-58894 | Touken Ranbu Kai Douden | 51859 | Action, Historical, Fantasy
-3854 | The Galaxy Railways: A Letter from the Abandoned Planet | 1490 | Sci-Fi, Drama, Action
+58894 | Touken Ranbu Kai Douden | 51859 | Action, Historical, Fantasy | After a mission that very nearly ended in disaster the sword Yamanbagiri doesn't want to be his master's right hand any more. Hasebe is to take his place and can't understand why. A quiet film set before the series.
+3854 | The Galaxy Railways: A Letter from the Abandoned Planet | 1490 | Sci-Fi, Drama, Action | The famous Galaxy Express 999 has crashed on a planet that nobody's allowed to enter. Manabu and his comrades from the rescue service of the railway are sent there. Four episodes in which two well-known worlds meet.
 5620 | Uchuu Enban Dai-Sensou | 1985 | Sci-Fi, Romance, Action
 4387 | UFO Robo Grendizer tai Great Mazinger | 1985 | Sci-Fi, Action
-1268 | Aquarian Age: The Movie | 1224 | Action, Fantasy
+1268 | Aquarian Age: The Movie | 1224 | Action, Fantasy | Four secret powers were fighting for the Earth until an army from space attacked and they had to stand together. Now a new empire rules, and it's playing with forbidden magic. An hour after the card game, set later than the series.
 38393 | Senjuushi: Kijuushi-tachi no Happy Birthday! | 37571 | Action, Drama
-3203 | Chibi Maruko-chan Movie | 951 | Comedy, Slice of Life
-9348 | Chibi Maruko-chan: Watashi no Suki na Uta | 951 | Romance, Music, Slice of Life, Drama
+3203 | Chibi Maruko-chan Movie | 951 | Comedy, Slice of Life | Sports day is coming up, and Maruko would rather stay in bed. But then she notices how hard the two wildest boys in her class are trying, who are the best of friends and always competing. The first film about the nine-year-old girl.
+9348 | Chibi Maruko-chan: Watashi no Suki na Uta | 951 | Romance, Music, Slice of Life, Drama | Maruko has to paint a picture of her favourite song and doesn't know how to begin. Then she meets a student who draws portraits at the station, and the two become friends. A warm film in which songs turn into strange, beautiful pictures.
 33659 | Fushigi na Somera-chan: Hajimatteru yo! Sono Ato no Somera-chan!! | 30746 | Comedy, Slice of Life
 1248 | Zone of the Enders: 2167 Idolo | 1249 | Sci-Fi, Drama, Action, Romance | On Mars a new kind of machine is being tested that could decide the war. The test pilot Radium notices what it does to the man sitting in it. A tragic story that comes before the series.
 629 | Magic User's Club OVA | 630 | Comedy, Fantasy, Sci-Fi, Romance | Strange machines have taken over the Earth, but they're quite polite. A school's magic club, five shy and not very gifted pupils, wants to drive them away all the same. Six charming episodes that come before the series.
-59939 | Swallowed Star The Movie: Xueluo Continent | 44218 | Fantasy, Sci-Fi, Action, Adventure
-62726 | Swallowed Star: Showdown on Primeval Star | 44218 | Fantasy, Sci-Fi, Action, Adventure
+59939 | Swallowed Star The Movie: Xueluo Continent | 44218 | Fantasy, Sci-Fi, Action, Adventure | To protect the Earth Luo Feng goes to a continent where a trial is held that only two in a hundred survive. He finds friends there, and very strong enemies. A special as long as a film.
+62726 | Swallowed Star: Showdown on Primeval Star | 44218 | Fantasy, Sci-Fi, Action, Adventure | Luo Feng is still training on a distant star when three great peoples join forces to get rid of him: demons, machines and insects. A special as long as a film, with one gigantic battle.
 378 | eX-Driver the Movie | 377 | Action, Comedy, Adventure, Sci-Fi | The three young drivers who stop computer-controlled cars that have run wild are at a race in Los Angeles. A girl vanishes there, and the trail leads back to the race. A film with a great deal of petrol in its blood.
 1733 | eX-Driver: Nina & Rei Danger Zone | 377 | Action, Sci-Fi, Sports
 12351 | eX-Driver the Movie Specials | 377 | Comedy, Slice of Life
-49471 | Argonavis the Movie: Ryusei no Obligato | 40677 | Music, Drama
-45731 | Argonavis Movie: Axia | 40677 | Music, Drama
-60279 | Renegade Immortal: Divine Descent | 55809 | Fantasy, Action, Adventure, Historical
-64445 | Renegade Immortal Movie: Slaying the Blood Progenitor | 55809 | Fantasy, Action, Adventure, Historical
-3864 | Fist of the Blue Sky Specials | 1541 | Action, Historical
-422 | Stratos 4 OVA | 421 | Sci-Fi, Comedy
-1584 | Stratos 4 Advance Kanketsu-hen | 421 | Sci-Fi, Comedy
-59406 | Cute High Earth Defense Club Eternal Love! | 37036 | Comedy, Fantasy
+49471 | Argonavis the Movie: Ryusei no Obligato | 40677 | Music, Drama | Five students, each with something behind him, start a band in Hakodate and get further than they'd ever have dared to hope. The series as a film, with new scenes.
+45731 | Argonavis Movie: Axia | 40677 | Music, Drama | The band GYROAXIA moves to Tokyo to reach the very top, and starts falling apart there. The singer Nayuta shouts at everybody and can't stop thinking about the father who left him. A film full of anger and loud music.
+60279 | Renegade Immortal: Divine Descent | 55809 | Fantasy, Action, Adventure, Historical | Li Muwan has been poisoned in the defence of her sect, and her life is hanging by a thread. Wang Lin takes her into the land of the demons to save her, and comes upon a very old plot there. A special as long as a film.
+64445 | Renegade Immortal Movie: Slaying the Blood Progenitor | 55809 | Fantasy, Action, Adventure, Historical | Wang Lin's worst enemy is hunting him, and he's close to death. He has to do what's thought impossible: defeat an immortal. A special as long as a film, set in the middle of the series.
+3864 | Fist of the Blue Sky Specials | 1541 | Action, Historical | Four episodes that weren't shown on television and only came out on disc, from the middle of the series, a bit harder than the rest.
+422 | Stratos 4 OVA | 421 | Sci-Fi, Comedy | The four girls are hardly back on Earth when they're shown a film that shocks them. At the same time something is going very wrong on a space station. Two episodes between the two seasons.
+1584 | Stratos 4 Advance Kanketsu-hen | 421 | Sci-Fi, Comedy | The four pilots have uncovered a plot, a danger is racing towards the Earth, and the second season stopped at the most exciting moment. Two episodes bring everything to an end.
+59406 | Cute High Earth Defense Club Eternal Love! | 37036 | Comedy, Fantasy | A creature from the future wants to travel to the year 2015 to save the Earth, and lands ten years too late. The boys from back then are grown up, and somebody has to get them into their frilly costumes once more. A birthday film.
 848 | Jinki: Extend (2006) | 141 | Sci-Fi, Action
-5652 | Glass Fleet Specials | 973 | Sci-Fi, Adventure
-6872 | Cyborg 009 (1966) | 4690 | Action, Sci-Fi, Adventure, Drama
-7290 | Cyborg 009 and the Monster Wars | 4690 | Sci-Fi, Action, Adventure
+5652 | Glass Fleet Specials | 973 | Sci-Fi, Adventure | Two extra episodes that tell of the royal family, and of what happened before the beginning of the series.
+6872 | Cyborg 009 (1966) | 4690 | Action, Sci-Fi, Adventure, Drama | Black Ghost earns money with wars and turns people into weapons for them. Joe is the ninth and wakes up with powers he never wanted. Together with the other eight he runs away. The first film about the cyborgs, from 1966.
+7290 | Cyborg 009 and the Monster Wars | 4690 | Sci-Fi, Action, Adventure | Giant robots in the shape of sea dinosaurs are attacking all over the world, and only one organisation could be behind it. While the nine cyborgs look for its hiding place, a girl named Helena crosses their path. The second film from the sixties.
 7333 | Loving Angel Angelique: Radiant Tomorrow Special | 1578 | Romance, Fantasy
-4926 | Marco: Haha wo Tazunete Sanzenri | 1663 | Drama, Adventure, Historical
-2114 | Tenkuu Senki Shurato: Sousei e no Antou | 2113 | Fantasy, Action
+4926 | Marco: Haha wo Tazunete Sanzenri | 1663 | Drama, Adventure, Historical | Marco is nine when his mother leaves Genoa to work in Argentina. When her letters stop coming he sets out alone to find her, across the ocean and over the Andes. The famous story as a film of its own.
+2114 | Tenkuu Senki Shurato: Sousei e no Antou | 2113 | Fantasy, Action | The war in heaven has been won, but nobody on Earth remembers Shurato any more. While he's trying to win his friends back, a new opponent's already making plans for them. Six episodes that go on after the series.
 2015 | Wind: A Breath of Heart (2002) | 546 | Comedy, Romance
-547 | Wind: A Breath of Heart OVA | 546 | Drama, Romance, Supernatural
-2027 | Wind: A Breath of Heart Specials | 546 | Romance, Drama, Supernatural
+547 | Wind: A Breath of Heart OVA | 546 | Drama, Romance, Supernatural | Makoto and his sister have come back to the town where their mother vanished. Old friends are glad to see them, someone plays the harmonica, and yet something isn't right in this place. Three episodes after the video game.
+2027 | Wind: A Breath of Heart Specials | 546 | Romance, Drama, Supernatural | Four short episodes from the discs that fit in between the last chapters of the series.
 2734 | Mazinkaiser VS Great General of Darkness | 1064 | Sci-Fi, Action | The strongest of all generals comes up from under the Earth with seven armies, and even Mazinger has no chance against him. Koji has to get to his other robot. One hour of battle in the grand old style.
 8666 | Mazinkaiser SKL | 1064 | Action, Sci-Fi | On an island that's a prison three armies are fighting each other, and in 66 hours the reactor will blow up. Two mercenaries who enjoy that sort of thing are sent in with a gigantic robot. Loud, bloody and without a pause for breath.
-8079 | Tamala 2010: A Punk Cat in Space OVA | 2033 | Sci-Fi, Comedy
+8079 | Tamala 2010: A Punk Cat in Space OVA | 2033 | Sci-Fi, Comedy | Five years after the film the cheeky space cat Tamala is back, with cute pictures, good music and very little sense. Three short films by another artist go with it.
 31476 | Wake up!! Tamala | 2033 | Fantasy, Drama
 796 | Magical Circle Guruguru Movie | 331 | Fantasy, Comedy, Adventure
-9857 | Bakusou Kyoudai Let's & Go Special | 2705 | Sports, Adventure
-9858 | Bakusou Kyoudai Let's & Go!! WGP Bousou Mini Yonku Daitsuiseki | 2705 | Sports, Action, Adventure
-5238 | Chocolate Underground: Bokura no Chocolate Sensou | 3962 | Adventure, Comedy
-50963 | Delicious Party♡Precure Movie: Yume Miru Oko-sama Lunch! | 50281 | Fantasy, Action
+9857 | Bakusou Kyoudai Let's & Go Special | 2705 | Sports, Adventure | All the racers with the small cars come together once more: a long special that was shown just before New Year, a week after the last episode of the first series.
+9858 | Bakusou Kyoudai Let's & Go!! WGP Bousou Mini Yonku Daitsuiseki | 2705 | Sports, Action, Adventure | A racing car with the wrong chip in it is speeding through the land on its own and causing trouble everywhere. Its owner Rion, Retsu, Go and all the others go after it. But they aren't the only ones. The film of the series.
+5238 | Chocolate Underground: Bokura no Chocolate Sensou | 3962 | Adventure, Comedy | A government that only wants what's best for everybody forbids chocolate and all other sweets. Two boys don't put up with it and secretly begin to make their own. The story as a film, funny, and quite serious underneath.
+50963 | Delicious Party♡Precure Movie: Yume Miru Oko-sama Lunch! | 50281 | Fantasy, Action | In a new amusement park everything looks like a children's menu, and grown-ups aren't allowed in. When their friend Rosemary is caught by robots there, Yui and the others look behind the pretty front.
 3111 | Nasu: A Migratory Bird with Suitcase | 1209 | Sports, Comedy, Drama | Pepe's team is to ride a race in Japan. Then the news comes that a great rider has taken his own life, somebody his team-mate Chocci learnt everything from. What do they still ride for? A grown-up film with a breathtaking race at the end.
-18061 | Tiger Mask: The Movie | 3009 | Sports, Drama
+18061 | Tiger Mask: The Movie | 3009 | Sports, Drama | A masked wrestler has turned his back on the organisation that trained him to be a villain, and now it sends its fighters after him. Two episodes of the series as a short film.
 34323 | Hi☆sCoool! SeHa Girls Special | 23787 | Comedy, Sports
 61156 | The iDOLM@STER Million Live! Itsuka, Mannaka de | 42385 | Music
-3153 | Kagaku Ninja-tai Gatchaman | 2389 | Sci-Fi, Action, Adventure
+3153 | Kagaku Ninja-tai Gatchaman | 2389 | Sci-Fi, Action, Adventure | Five young people in bird costumes against Galactor, an organisation that wants to rule the world with gigantic machines. The famous first series as a film of not quite two hours.
 12689 | Kiss Dum R: Meguriahi | 2106 | Sci-Fi, Action, Drama
 11505 | Kiss Dum: Omokage | 2106 | Sci-Fi, Action, Drama
 43506 | Alice Gear Aegis Expansion: Heart Pounding! Actress Packed Mermaid Grand Prix! | 50871 | Sci-Fi, Action
-2998 | The Phoenix -Space- | 1371 | Sci-Fi, Mystery, Adventure, Drama
-2999 | The Phoenix: Chapter of Yamato | 1371 | Drama, Historical
-3028 | Cluster Edge Specials | 69 | Action, Sci-Fi, Fantasy
-2272 | Magical Princess Minky Momo: La Ronde in my Dream | 518 | Fantasy
+2998 | The Phoenix -Space- | 1371 | Sci-Fi, Mystery, Adventure, Drama | Four astronauts discover that their comrade is dead, and he's left a note saying that he's going to be murdered. They have to leave the ship, each in a capsule of his own, and his is following them. A chilling chapter from Osamu Tezuka's great work.
+2999 | The Phoenix: Chapter of Yamato | 1371 | Drama, Historical | Prince Oguna is sent out to kill the leader of a neighbouring people. There he falls in love with the girl who hit him with an arrow by mistake, and she's that man's sister. A sad love story from the early days of Japan.
+3028 | Cluster Edge Specials | 69 | Action, Sci-Fi, Fantasy | Three extra episodes: two tell of earlier times, how the group round Chalce came together and why somebody at the school hates him. In the third a strange girl is looking for Fon.
+2272 | Magical Princess Minky Momo: La Ronde in my Dream | 518 | Fantasy | Momo lands on an island where only children live. The powerful countries of the world don't like that at all and send their armies. A cheeky, thoughtful fairy tale that doesn't take grown-ups very seriously.
 3462 | Minky Momo in the Bridge Over Dreams | 518 | Fantasy, Drama, Slice of Life
 6492 | Minky Momo: The Station of Your Memories | 518 | Fantasy, Drama
-10313 | Dallos Special | 3060 | Sci-Fi, Action
+10313 | Dallos Special | 3060 | Sci-Fi, Action | On the moon the settlers rise against the rule of the Earth, right beside a gigantic machine that nobody understands. The four episodes of the very first anime made for video, put together as a film.
 4640 | Maroko | 4639 | Sci-Fi, Comedy, Drama | The six parts of Long Life To The Ancestors cut together into one film: a girl stands at a family's door and claims to be the granddaughter from the future. Mamoru Oshii tells it like a play, strange, full of words and more and more bitter.
 20463 | Little Nemo Pilot | 2286 | Adventure, Fantasy, Drama
 1768 | Kikaider 01: The Animation | 598 | Sci-Fi, Action, Drama, Adventure | Jiro has been wandering alone since the fall of DARK. Then he meets Rieko, who is protecting a little boy that the evil Professor Gill's last great plan depends on, and he has to fight once more, this time beside other androids like himself.
 3190 | The Boy Who Carried a Guitar: Kikaider vs. Inazuman | 598 | Sci-Fi, Action, Drama
-61508 | Throne of Seal The Movie: The Crownless God | 51335 | Fantasy, Adventure, Action
+61508 | Throne of Seal The Movie: The Crownless God | 51335 | Fantasy, Adventure, Action | The life story of Electrolux, the great master over the dead: what he once was, long before the series, and how he became what he is. A special as long as a film.
 13993 | Goulart Knights: Evoked the Beginning White | 6787 | Fantasy, Action, Drama
 4827 | _Summer Specials | 1692 | Comedy, Romance
-2696 | Crusher Joe: The OVAs | 2722 | Sci-Fi, Action, Adventure
+2696 | Crusher Joe: The OVAs | 2722 | Sci-Fi, Action, Adventure | Joe and his team solve problems in space that nobody else can solve, for a great deal of money. Once it's about a prison of ice that's about to crash on to a planet, and once about a weapon that wipes out everything alive. Two long episodes.
 1798 | Animation Runner Kuromi 2 | 1797 | Comedy, Drama, Slice of Life | Three series at the same time and hardly any people: Kuromi has to see to it that everything gets finished. A new boss says that quality doesn't matter as long as it's on time. Funny, and probably only slightly exaggerated.
-12663 | Patalliro! Stardust Keikaku | 2835 | Comedy, Romance, Adventure, Drama
+12663 | Patalliro! Stardust Keikaku | 2835 | Comedy, Romance, Adventure, Drama | All over the world diamonds are being stolen, even those of the tiny kingdom of Malynera. Its cheeky boy king Patalliro and the agent Bancoran follow a mechanical spider to Japan, where a man turns up who ought to be dead. Mad and elegant.
 30751 | Usavich Zero | 3737 | Comedy
-20381 | Jungle Taitei Movie | 1572 | Adventure, Action, Drama
-13047 | Symphonic Poem: Jungle Emperor Leo | 1572 | Adventure
-2264 | Jungle Emperor Leo | 1572 | Adventure, Fantasy, Drama
-6909 | Jungle Emperor Leo (2009) | 1572 | Adventure, Drama
+20381 | Jungle Taitei Movie | 1572 | Adventure, Action, Drama | The white lion Leo grows up without his father and wants the animals of the jungle to live together in peace. The cinema version from 1966, which its inventor Osamu Tezuka himself was very pleased with.
+13047 | Symphonic Poem: Jungle Emperor Leo | 1572 | Adventure | A lion's life, told by the music of a great orchestra: Panja rules his peaceful kingdom, then come the hunters, and his son is born far away and has to find the way home. Fifty minutes for the ears as much as for the eyes.
+2264 | Jungle Emperor Leo | 1572 | Adventure, Fantasy, Drama | Leo is king of the jungle, and a father. His cub Lune finds a music box and dreams of the world of humans, while greedy treasure hunters are cutting their way to a mysterious mountain. A big, beautifully drawn film that goes to the heart.
+6909 | Jungle Emperor Leo (2009) | 1572 | Adventure, Drama | In the twenty-first century there's an artificial jungle where the animals lack nothing and nobody has to fight. Little Leo is thought a coward there. Then he meets Kenichi, a boy who understands what animals say. A newly told television film.
 7549 | Quiz Magic Academy: The Original Animation 2 | 5080 | Comedy, Fantasy, Action
-9163 | Attack No.1 (1970) | 1550 | Sports, Drama
-9165 | Attack No.1: Namida no Kaiten Receive | 1550 | Sports, Drama
-9166 | Attack No.1: Namida no Sekai Senshuken | 1550 | Sports, Drama
-9164 | Attack No.1: Namida no Fushichou | 1550 | Sports, Drama
+9163 | Attack No.1 (1970) | 1550 | Sports, Drama | Kozue is mad about volleyball and dreams of the national team. But the higher she climbs, the lonelier it gets. The first of four short films from the famous series, about how it all began.
+9165 | Attack No.1: Namida no Kaiten Receive | 1550 | Sports, Drama | Kozue and her team train until they drop, for a way of saving the ball that hurts just to look at. The second of four short films from the series.
+9166 | Attack No.1: Namida no Sekai Senshuken | 1550 | Sports, Drama | The world championship in New York: Kozue plays for Japan, and the Soviet team is the strongest there is. The third of four short films from the series.
+9164 | Attack No.1: Namida no Fushichou | 1550 | Sports, Drama | Kozue is at high school now and wants to win there as well. Then something happens that makes her doubt whether she wants to go on at all. The last of four short films from the series.
 7571 | Diamond Daydreams Special | 148 | Drama, Romance, Slice of Life
-9365 | Sisters of Wellber - Elegy for a Sad Warrior | 2032 | Adventure, Fantasy, Action
-37586 | Kaiju Girls Black | 33011 | Comedy, Action, Fantasy
+9365 | Sisters of Wellber - Elegy for a Sad Warrior | 2032 | Adventure, Fantasy, Action | Princess Rita has stabbed the prince she was to marry and is on the run with the thief Tina, while two countries are close to war. The first season as a film.
+37586 | Kaiju Girls Black | 33011 | Comedy, Action, Fantasy | For once the wicked ones have their turn: a small troupe of girls with the souls of space monsters wants to rule the world and has just taken in a new, rather bewildered member. A film full of jokes.
 49409 | White Snake 2: The Tribulation of the Green Snake | 38740 | Fantasy, Action, Adventure | Her sister has been locked up under a tower, and Xiao Qing, the green snake, lands in a world of the dead where cars, demons and warlords from every age fight each other. She wants out, whatever it costs. Wild and furious.
-57801 | White Snake: Afloat | 38740 | Fantasy, Action, Adventure, Historical
-3671 | Genesis Climber Mospeada: Love, Live, Alive | 3670 | Sci-Fi, Music, Action
-20969 | Buddha 2: The Endless Journey | 7014 | Drama, Historical, Supernatural
+57801 | White Snake: Afloat | 38740 | Fantasy, Action, Adventure, Historical | Hangzhou, hundreds of years ago: the white snake finds the man again whom she loved in another life. They marry and open a shop with medicine for the sick. But a monk sees what she really is. The third film after the old Chinese legend.
+3671 | Genesis Climber Mospeada: Love, Live, Alive | 3670 | Sci-Fi, Music, Action | The war is over, and the singer Yellow gives a great concert. While he sings he remembers his companions and all they went through. Much music, a few new scenes and a little melancholy.
+20969 | Buddha 2: The Endless Journey | 7014 | Drama, Historical, Supernatural | Siddhartha has given up his life as a prince and travels through the land. He meets a one-eyed monk and a boy who can see the future, even his own. At home a war is brewing meanwhile. The second film after Osamu Tezuka's great manga.
 60045 | The iDOLM@STER Shiny Colors 2nd Season: SHHis | 54758 | Music, Drama
-660 | Denshin Mamotte Shugogetten! | 626 | Comedy, Romance, Fantasy
+660 | Denshin Mamotte Shugogetten! | 626 | Comedy, Romance, Fantasy | Shaorin, the guardian from the moon, lives with Tasuke and wonders why she really stays with him. He's beginning to know what she means to him. Eight episodes that go on after the series, with more quiet moments.
 5865 | Nanaka the Distraction | 776 | Romance, Comedy, Drama
 10262 | Gag Manga Biyori: Jump Festa 2002 Special | 1196 | Comedy
-3232 | Bannou Bunka Neko-Musume Specials | 375 | Sci-Fi, Comedy, Adventure, Action
-3004 | Saint Beast: Ikusen no Hiru to Yoru-hen | 1037 | Fantasy, Drama
+3232 | Bannou Bunka Neko-Musume Specials | 375 | Sci-Fi, Comedy, Adventure, Action | Two extra episodes about the android girl with the brain of a cat, set in the middle of the series.
+3004 | Saint Beast: Ikusen no Hiru to Yoru-hen | 1037 | Fantasy, Drama | Before the great war in heaven Judas, Luca and four others were young angels without a care. On one special day they grow up and are given powers of their own. Two episodes about the beginning of a friendship that will break.
 3805 | Kaitou Tenshi Twin Angel | 10217 | Fantasy, Action, Comedy, Drama | Haruka and Aoi are best friends and quite ordinary schoolgirls. At night they fight as masked thieves against people who steal treasures. Two episodes that were made before the series.
 27997 | Kaitou Tenshi Twin Angel: Kyunkyun☆Tokimeki Paradise!! OVA | 10217 | Fantasy, Comedy | Two extra episodes about the thief girls Haruka and Aoi, with more jokes and holiday mood than great battles.
-56601 | Geu Yeoreum Movie | 49982 | Drama
+56601 | Geu Yeoreum Movie | 49982 | Drama | Two girls fall in love in a small Korean town, one hot summer, and later find out in Seoul that love alone isn't always enough. The quiet, beautifully drawn story put together for the cinema.
 56552 | I'm in Love with the Villainess Mini Anime | 53833 | Comedy, Fantasy
 58549 | 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii Movie | 55973 | Romance, Comedy, Slice of Life | Adachi and Kurosawa have been a couple for a while and are planning a future together. Then one of them is to be sent to a branch far away. The quiet, happy end of the story.
-5157 | Reign: The Conqueror Movie | 1442 | Action, Mystery, Historical, Adventure
+5157 | Reign: The Conqueror Movie | 1442 | Action, Mystery, Historical, Adventure | It's been prophesied that Alexander will destroy the world. He becomes king of Macedonia and marches east, as far as the great battle with Darius of Persia. The strange, wildly drawn series as a film.
 4385 | Great Mazinger tai Getter Robo | 3579 | Sci-Fi, Action
 4386 | Great Mazinger tai Getter Robo G: Kuuchuu Daigekitotsu | 3579 | Sci-Fi, Action
 3481 | Grendizer: Getter Robo G - Great Mazinger Kessen! Daikaijuu | 3579 | Sci-Fi, Action
-62079 | Cyborg 009: Nemesis | 8394 | Sci-Fi, Action, Adventure
-63903 | Star Detective Precure! The Movie: The Mysterious Garden and a Secret Pair | 63042 | Mystery, Fantasy, Action
+62079 | Cyborg 009: Nemesis | 8394 | Sci-Fi, Action, Adventure | Nine new cyborgs who call themselves Nemesis appear. They believe that Joe and the others will never bring peace to the world, and want to do it their own way. Three new episodes for the manga's birthday.
+63903 | Star Detective Precure! The Movie: The Mysterious Garden and a Secret Pair | 63042 | Mystery, Fantasy, Action | A mysterious affair leads Anna and the other detectives into a garden like something out of a dream, where two people share a secret. With heroines from two earlier series.
 38998 | Virtual-san Looking (special) | 38851 | Comedy, Music, Slice of Life
-55709 | Me & Roboco: The Movie | 51940 | Comedy, Sci-Fi
-2289 | Cyber Team in Akihabara: 2011 Summer Vacations | 2288 | Sci-Fi, Comedy, Adventure, Action
+55709 | Me & Roboco: The Movie | 51940 | Comedy, Sci-Fi | The strong, clumsy housemaid robot Roboco suddenly isn't the only one: more and more Robocos are arriving from other worlds, and each of them is different. Somebody has muddled up space and time. A film full of jokes.
+2289 | Cyber Team in Akihabara: 2011 Summer Vacations | 2288 | Sci-Fi, Comedy, Adventure, Action | Hibari dreams that Prince Crane can't sleep, and so she sets off with her friends to where he's resting. There a machine has gone out of control. A film for the summer holidays after the end of the series.
 1503 | Magical Project S Specials | 1502 | Comedy, Fantasy, Adventure
-58462 | Wonderful Precure! Movie: Dokidoki Game no Sekai de Daibouken! | 57390 | Fantasy, Action, Comedy
-6068 | Sensei no Ojikan: Dokidoki School Hours OVA | 533 | Comedy, Slice of Life
+58462 | Wonderful Precure! Movie: Dokidoki Game no Sekai de Daibouken! | 57390 | Fantasy, Action, Comedy | Komugi, Iroha and the others are sucked into a video game and lose each other there. Komugi has to win one round after another to get back to Iroha. The girl who made the game knows something. With heroines from earlier series.
+6068 | Sensei no Ojikan: Dokidoki School Hours OVA | 533 | Comedy, Slice of Life | Miss Suzuki is twenty-seven, looks like one of her own pupils and has a class full of odd young people. Seven more episodes of everyday school nonsense, made after the series.
 2521 | Haja Kyosei G Dangaiou | 498 | Sci-Fi, Action | A troop of dark warriors attacks a research station on an island, for something they're afraid of is hidden there. Three robots rise up and join together: Dangaioh. A new beginning after the old films, with other young pilots, in thirteen episodes.
 16345 | Ninkuu: Knife no Bohyou | 912 | Action, Adventure, Comedy
 2851 | Ninkuu: The Movie | 912 | Action, Comedy, Adventure, Historical
 32989 | King of Prism by Pretty Rhythm Short Anime | 31762 | Music, Comedy, Fantasy
-12881 | Tsuki wa Higashi ni Hi wa Nishi ni: Operation Sanctuary OVA | 648 | Romance, Sci-Fi, Comedy, Drama
-42985 | Ling Cage: Middle Chapter | 39675 | Sci-Fi, Horror, Action, Suspense
-44090 | Ling Cage: Final Chapter | 39675 | Sci-Fi, Horror, Action, Supernatural
-48890 | Ling Cage: Final Chapter Special | 39675 | Sci-Fi, Horror, Action, Suspense
+12881 | Tsuki wa Higashi ni Hi wa Nishi ni: Operation Sanctuary OVA | 648 | Romance, Sci-Fi, Comedy, Drama | On the roof of the school a girl falls out of the sky and takes Naoki for her brother, whom she's been looking for. She comes from the future, a hundred years on. Four short episodes after the video game.
+42985 | Ling Cage: Middle Chapter | 39675 | Sci-Fi, Horror, Action, Suspense | A longer episode from the middle of the first season: the last people in their floating fortress depend on what the hunters bring up from the ground, and down there something new is waiting for them.
+44090 | Ling Cage: Final Chapter | 39675 | Sci-Fi, Horror, Action, Supernatural | Mark, the best of the hunters, isn't the man he was any more, and in the floating fortress everything is heading for a catastrophe. The two long episodes with which the first season ends.
+48890 | Ling Cage: Final Chapter Special | 39675 | Sci-Fi, Horror, Action, Suspense | Mark finds himself on the ground, right among the monsters, and meets Bai Yuekui and her people there. A longer special that goes on after the end of the first season.
 6148 | Yurumates | 12123 | Comedy, Slice of Life
 11699 | Yurumates wa? | 12123 | Comedy, Slice of Life
 402 | Otogi Juushi Akazukin OVA | 607 | Fantasy, Adventure, Comedy
-1544 | Super Robot Wars Original Generation: The Animation | 1603 | Sci-Fi, Action
+1544 | Super Robot Wars Original Generation: The Animation | 1603 | Sci-Fi, Action | A system of drones was meant to protect the Earth from space. Then the machines begin to carry people off, because the thing at the centre of them needs living human beings. Kyosuke and the others have to switch it off. Three episodes with giant robots.
 4075 | Super Robot Wars Original Generation: Divine Wars Special | 1603 | Sci-Fi, Comedy, Action
-40395 | Bakugan: Beyond the Brawl | 39622 | Fantasy, Comedy, Action
+40395 | Bakugan: Beyond the Brawl | 39622 | Fantasy, Comedy, Action | Fifty tiny comic scenes with the children and their fighting monsters, made for the internet.
 59162 | Kinnikuman: Perfect Origin Arc Episode 0 | 54730 | Sports, Comedy, Action
-36197 | Infini-T Force: Farewell, Friend | 33027 | Action, Sci-Fi
-2599 | Juusenki L-Gaim I: Pentagona Window + Lady Gavlet | 2598 | Sci-Fi, Drama, Adventure, Action
-2600 | Juusenki L-Gaim II: Farewell My Lovely + Pentagona Dolls | 2598 | Sci-Fi, Drama, Adventure, Action
-2601 | Juusenki L-Gaim III: Full Metal Soldier | 2598 | Sci-Fi, Action, Drama
+36197 | Infini-T Force: Farewell, Friend | 33027 | Action, Sci-Fi | Ken from Gatchaman gets into another Shibuya and meets a man there who was once his teacher. In this world something has gone badly wrong, and his old companion Joe is suddenly standing beside him. A film that goes on after the series.
+2599 | Juusenki L-Gaim I: Pentagona Window + Lady Gavlet | 2598 | Sci-Fi, Drama, Adventure, Action | Daba travels with a white robot through a system of five planets and joins the rebels there. The first half of the series as one long episode, followed by a short comic extra.
+2600 | Juusenki L-Gaim II: Farewell My Lovely + Pentagona Dolls | 2598 | Sci-Fi, Drama, Adventure, Action | The rebels attack the ruler of the five planets, and nobody comes out of it unharmed. The second half of the series as one long episode, followed by another short comic extra.
+2601 | Juusenki L-Gaim III: Full Metal Soldier | 2598 | Sci-Fi, Action, Drama | Daba's companion Leccee is captured by the enemy, and he and his rebels want to get her out. A side story of an hour, set in the middle of the series.
 45558 | Fanren Xiu Xian Zhuan: Yan Jia Bao Dazhan | 41219 | Fantasy, Action, Adventure, Historical | Straight after the first season: Han Li comes to the fortress of a powerful family just as the demons' sect is preparing to invade. Four episodes full of spies, fighting and a bride he never asked for.
 54444 | Fanren Xiu Xian Zhuan: Chongzhi Ban | 41219 | Fantasy, Action, Adventure, Historical | The first season about Han Li, the ordinary village boy on the long road to immortality, once more in a revised version with reworked pictures.
 55993 | A Record Of Mortal's Journey To Immortality: Speeding in the Sea of Stars Prologue | 41219 | Fantasy, Action, Adventure | Four episodes that bridge the gap: how Han Li gets away from his old home and reaches the scattered islands of the Sea of Stars, where nobody knows him and danger is waiting all the same.
 1001 | Tide-Line Blue: Kyoudai | 473 | Adventure, Drama, Sci-Fi, Action
 37886 | I'm Joybo OVA | 36775 | Romance, Drama
-34032 | King of Prism: Pride the Hero | 39699 | Sports, Music, Comedy
-40543 | King of Prism All Stars: Prism Show☆Best Ten | 39699 | Music, Drama
+34032 | King of Prism: Pride the Hero | 39699 | Sports, Music, Comedy | The King Cup takes place only every few years, and just before it the rich rival school takes the very song away from Hiro that he wanted to win with. Now courage has to be enough. The second film about the boys who skate through music and light.
+40543 | King of Prism All Stars: Prism Show☆Best Ten | 39699 | Music, Drama | The ten finest performances from all of King of Prism, chosen by the fans, with one new scene besides. An hour of song, light and skating, and hardly any story.
 41360 | ARP Backstage Pass: Celebrate Good Time - Short Stories | 40137 | Music, Comedy, Slice of Life
 41568 | ARP Backstage Pass: Paradise | 40137 | Music, Drama
 2258 | Choro Q Dougram | 2257 | Sci-Fi, Comedy, Action
-9972 | Document Taiyou no Kiba Dougram | 2257 | Sci-Fi, Drama, Action
-5755 | Blue Comet SPT Layzner (1986) | 3079 | Sci-Fi, Drama, Action
-60773 | You and Idol Precure♪ Movie | 60407 | Fantasy, Music, Action
+9972 | Document Taiyou no Kiba Dougram | 2257 | Sci-Fi, Drama, Action | A colony wants to be free of the Earth, and of all people it's the son of the most powerful man there who joins the rebels. The long series as a film that almost looks like a news report.
+5755 | Blue Comet SPT Layzner (1986) | 3079 | Sci-Fi, Drama, Action | Eiji tries to warn the Earth of an attack, and years later he's fighting among its ruins. Because the series had to stop early, the story is told here with the ending it had lacked. Three long episodes.
+60773 | You and Idol Precure♪ Movie | 60407 | Fantasy, Music, Action | Uta and her friends are to sing at the greatest singers' festival in the universe. Then a monster attacks, and they're flung back into the past, where they meet a girl who can't stand singers at all. With heroines from two earlier series.
 7621 | Chuumon no Ooi Ryouriten | 4095 | Horror, Fantasy, Supernatural
 30967 | Chuumon no Ooi Ryouriten (1993) | 4095 | Horror, Supernatural
 515 | Legend of Crystania: The Motion Picture | 1150 | Fantasy, Action, Adventure | After his parents have been murdered, young Redon flees through a gap in the wall of the gods into the legendary land of Crystania. A voice has promised him great power there, but people who turn into animals are waiting for him.
 19271 | Crush Gear Turbo The Movie - Kaiservern's Ultimate Challenge | 3012 | Sports
-2090 | The Super Dimension Century Orguss 02 | 2089 | Sci-Fi, Action, Romance, Drama
+2090 | The Super Dimension Century Orguss 02 | 2089 | Sci-Fi, Action, Romance, Drama | Two countries that hate each other are digging up machines that almost put an end to all life two hundred years ago. The young soldier Lean and a girl with strange gifts look for another way. Six episodes, set long after the first series.
 5492 | Platonic Chain: Web | 611 | Slice of Life, Sci-Fi
 2207 | Hamelin no Violin Hiki: The Movie | 1325 | Fantasy, Comedy, Adventure
 9773 | Lady Lady!! (1988) | 2227 | Drama, Romance
-23897 | Lovely Movie: Lovely Muuuuuuuco! | 30651 | Slice of Life, Comedy
-23901 | Lovely Movie: Lovely Muuuuuuuco! Season 2 | 30651 | Slice of Life, Comedy
+23897 | Lovely Movie: Lovely Muuuuuuuco! | 30651 | Slice of Life, Comedy | The dog Muco loves her master, the glass-blower Komatsu, more than anything, and understands about half of what he says. Twenty tiny episodes full of wagging tails.
+23901 | Lovely Movie: Lovely Muuuuuuuco! Season 2 | 30651 | Slice of Life, Comedy | Twenty-two more tiny episodes about the dog Muco and her master, who'd only like to get on with his glass now and then.
 9264 | Hana no Ko Lunlun: Konnichiwa Sakura no Kuni | 2230 | Drama, Fantasy
 48859 | Pretty All Friends Selection | 37178 | Music, Comedy, Slice of Life | Mirai Momoyama looks back at the successes of all the idols from the Pretty series, past and present, and cheers on her friends. Sixteen episodes of songs and memories for fans.
-1671 | Starship Girl Yamamoto Yohko II | 1100 | Sci-Fi, Adventure, Action
-24071 | gdgd Fairies Movie: tte Iu Eiga wa Dou kana...? | 11809 | Comedy, Fantasy
+1671 | Starship Girl Yamamoto Yohko II | 1100 | Sci-Fi, Adventure, Action | Yohko and her team crash on a remote planet where an old legend speaks of four goddesses from the sky. And at the great cherry blossom festival in space, somebody hasn't heard that there's a truce. Three more cheerful episodes.
+24071 | gdgd Fairies Movie: tte Iu Eiga wa Dou kana...? | 11809 | Comedy, Fantasy | One of the three fairies dreams that a witch is going to kill her friends, and sets out alone to prevent it with the help of magic balls. The other two go after her. An hour of nonsense made on the computer.
 1071 | Memories Off #5 Togireta Film The Animation | 361 | Romance, Drama
-4389 | Amada Anime Series: Super Mario Brothers | 3886 | Fantasy, Adventure
+4389 | Amada Anime Series: Super Mario Brothers | 3886 | Fantasy, Adventure | Mario, Luigi and Princess Peach act three fairy tales: two old Japanese ones and Snow White. Three short episodes from 1989 that hardly anybody outside Japan has ever seen.
 32521 | Super Mario World: Mario to Yoshi no Bouken Land | 3886 | Comedy, Fantasy
 5303 | Xabungle Graffiti | 2254 | Sci-Fi, Action, Comedy | The story of Combat Mecha Xabungle in a single film, put together from the television series. Jiron Amos hunts for his father's murderer across the rough planet Zora and turns against those who rule there.
 8963 | Stitch vs. Penny | 5027 | Adventure, Comedy
 10701 | Ulysses 31 Pilot | 2331 | Sci-Fi, Adventure, Action
-10005 | Tetsujin 28-gou: Hakuchuu no Zangetsu | 2337 | Sci-Fi, Adventure, Action
-2536 | Angelique: Shiroi Tsubasa no Memoire | 2534 | Romance, Fantasy, Sci-Fi, Drama
-2535 | Angelique: Seichi yori Ai wo Komete | 2534 | Romance, Fantasy, Sci-Fi, Adventure
-2537 | Angelique: Twin Collection | 2534 | Fantasy, Romance, Sci-Fi
+10005 | Tetsujin 28-gou: Hakuchuu no Zangetsu | 2337 | Sci-Fi, Adventure, Action | Ten years after the war Shotaro learns that he has a brother, who was trained to control the giant robot long before him. At the same time bombs from those days are found all over Tokyo. A quiet, melancholy film.
+2536 | Angelique: Shiroi Tsubasa no Memoire | 2534 | Romance, Fantasy, Sci-Fi, Drama | Nine handsome guardians watch over the universe together with their queen, each with a power of his own. Two episodes with small stories from their sanctuary, after the video game.
+2535 | Angelique: Seichi yori Ai wo Komete | 2534 | Romance, Fantasy, Sci-Fi, Adventure | The queen is collecting stones that would be a danger to the whole universe in the wrong hands. And who should lose one of them but the hot-tempered Zephel. Three episodes after the video game.
+2537 | Angelique: Twin Collection | 2534 | Fantasy, Romance, Sci-Fi | Eight short episodes, each with two of the queen's guardians: a piece of a story and a song by each of them.
 2428 | Unico: Black Cloud White Feather | 2427 | Fantasy, Adventure
-2429 | Unico in the Island of Magic | 2427 | Fantasy, Adventure
+2429 | Unico in the Island of Magic | 2427 | Fantasy, Adventure | A wizard turns people into living dolls and builds his castle out of them. His pupil's sister Cherry wants to have her kind brother back, and the little unicorn Unico helps her. Beautiful, and rather creepy for a children's film.
 1549 | 1000-nen Joou: Queen Millennia | 1548 | Sci-Fi, Drama, Adventure | A planet is heading for the Earth in the year 1999. The quiet teacher Yayoi knows more about it than anyone, for she comes from there herself. The great space opera as a film.
 50672 | Sasaki to Miyano: Koi ni Kizuku Mae no Chotto Shita Hanashi. | 44055 | Comedy, Slice of Life, Drama | One small episode from the time before Sasaki and Miyano understood what they felt for each other: some snow, a borrowed scarf and a lot of thinking.
 51440 | Sasaki to Miyano Movie: Sotsugyou-hen | 44055 | Comedy, Romance, Drama, Slice of Life | Sasaki is about to leave school, and the two have only just become a couple. He has lied about his exams and doesn't know how to say it. A quiet film about growing up and staying together.
 52364 | Hirano to Kagiura | 44055 | Romance, Comedy, Drama, Slice of Life
-1058 | Moeyo Ken | 511 | Action, Comedy, Historical, Adventure
-1677 | Cosmo Warrior Zero - Hunt for Young Harlock | 1676 | Sci-Fi, Adventure, Drama, Action
-8145 | Spooky Kitaro: Japan Explodes!! | 2165 | Action, Horror, Supernatural
-2689 | Zillion: Burning Night | 2688 | Sci-Fi, Action, Adventure
-2256 | Dancougar: Requiem for Victims | 2255 | Sci-Fi, Action
+1058 | Moeyo Ken | 511 | Action, Comedy, Historical, Adventure | Kyoto in the nineteenth century: three daughters of famous swordsmen do the same work as their fathers did, except that their opponents are ghosts and monsters. Four cheerful episodes that came out before the series.
+1677 | Cosmo Warrior Zero - Hunt for Young Harlock | 1676 | Sci-Fi, Adventure, Drama, Action | Pirates capture Captain Zero to use him as bait: they want to catch the young Harlock at last. And Harlock has promised a friend to guard something on a planet full of mushrooms. Two extra episodes.
+8145 | Spooky Kitaro: Japan Explodes!! | 2165 | Action, Horror, Supernatural | A girl named Hana writes to Kitaro for help, and before he gets there a ghost pulls her into a mirror. He can save her, but she's also the key to something that threatens the whole of Japan. A fast film with crowds of ghosts.
+2689 | Zillion: Burning Night | 2688 | Sci-Fi, Action, Adventure | The war is over, and J.J., Champ and Apple play in a rock band now. Then Apple is carried off by a family of killers, and the old weapons have to come out again. A fast extra with a good deal of music.
+2256 | Dancougar: Requiem for Victims | 2255 | Sci-Fi, Action | The four pilots fly to the enemy's home, a strange red world where nothing is as they know it, to end the war for good. This long episode tells the ending that the series still owed its viewers.
 5266 | God Bless Dancougar | 2255 | Sci-Fi, Action | The war is won, and the Dancougar team is training new recruits. Then a monster that looks very much like the old enemy destroys a city, and the heroes of all people end up in prison. To find the truth, they have to break out.
-5629 | Super Bestial Machine God Dancougar: Blazing Epilogue | 2255 | Sci-Fi, Action
+5629 | Super Bestial Machine God Dancougar: Blazing Epilogue | 2255 | Sci-Fi, Action | The war is over, and the team has long since gone separate ways. Then a man turns up who once betrayed them, and whom they'd believed dead. They have to fight together one more time. Four episodes.
 9528 | Transformers Energon: Distribution | 927 | Sci-Fi, Adventure, Action
-8848 | Oishinbo: Kyuukyoku tai Shikou, Chouju Ryouri Taiketsu!! | 1093 | Drama, Slice of Life
+8848 | Oishinbo: Kyuukyoku tai Shikou, Chouju Ryouri Taiketsu!! | 1093 | Drama, Slice of Life | Father and son can't stand each other and cook against each other, each for a newspaper of his own. This time it's about dishes that are supposed to make people live longer. A special as long as a film.
 8842 | Oishinbo: The Japan-America Rice War | 1093 | Drama, Slice of Life | An American senator wants to sell his country's rice in Japan, and a Japanese politician won't hear of it. The food experts from the newspaper get caught in the middle, and pesticides become a subject as well. A long television film about food and politics.
-1552 | Sunny Ryoko! You Were There in a Dream | 729 | Romance, Drama, Comedy
-51334 | New Gods: Yang Jian | 44061 | Fantasy, Adventure, Action
+1552 | Sunny Ryoko! You Were There in a Dream | 729 | Romance, Drama, Comedy | Two years later Katsuhiko comes back from America as a racing driver and wants to marry Kasumi. But there's still Yusaku, and something that's never been said. The film brings the story to its end.
+51334 | New Gods: Yang Jian | 44061 | Fantasy, Adventure, Action | Yang Jian was once a mighty god, and now he hunts people for money. A strange woman sets him on a boy who turns out to be his own nephew, and who wants to free his mother from under a mountain. A Chinese film with splendid pictures.
 8156 | Spooky Kitaro: The Obake Nighter | 5688 | Sports, Supernatural, Fantasy
-8443 | Mahou no Star Magical Emi: Semishigure | 2038 | Fantasy, Comedy
+8443 | Mahou no Star Magical Emi: Semishigure | 2038 | Fantasy, Comedy | A summer in the life of Mai, who can turn into the star magician Emi: cicadas, holidays, small worries. Hardly anything happens in this hour, and it's beautiful all the same.
 8431 | Mahou no Star Magical Emi: Kumo Hikaru | 2038 | Slice of Life, Fantasy, Music
-2334 | The Three Musketeers: Aramis the Adventure | 2333 | Adventure, Historical, Romance
-5006 | Return of Pero | 2279 | Adventure, Fantasy
+2334 | The Three Musketeers: Aramis the Adventure | 2333 | Adventure, Historical, Romance | The musketeer Aramis has a secret that goes back to a great, lost love. When d'Artagnan is arrested for a killing he had nothing to do with, the friends have to stick together. A short film, set a year after the series.
+5006 | Return of Pero | 2279 | Adventure, Fantasy | The cat Pero is still running from the gunmen of the King of Cats and gets as far as the Wild West. A gangster who makes false money rules a small town there, and Annie, whose father he killed, won't be driven away. The second film with the cat in boots.
 3752 | Puss-in-Boots: Travels Around the World in 80 Days | 2279 | Adventure, Comedy | The cat Pero bets a millionaire that he can travel around the world in eighty days. If he wins, he gets a fortune; if he loses, he'll be a slave for the rest of his life. And the millionaire plays very dirty.
-59245 | The Demon Hunter: Dongning Mansion Special | 55655 | Fantasy, Action, Adventure
-3600 | Yotoden: Chronicle of the Warlord Period | 1378 | Action, Supernatural, Historical, Fantasy
+59245 | The Demon Hunter: Dongning Mansion Special | 55655 | Fantasy, Action, Adventure | After the great battle for the city there's still a riddle to be solved: who was really behind it? Meng Chuan looks into it before he goes up the mountain to learn more. Four extra episodes.
+3600 | Yotoden: Chronicle of the Warlord Period | 1378 | Action, Supernatural, Historical, Fantasy | Japan in 1580: the warlord Nobunaga Oda sends demons through the land and has whole villages wiped out. A young ninja escapes with a short sword, one of three weapons that could stop him. The full version of the story in three dark parts.
 39735 | Baja no Studio: Baja no Mita Umi | 35965 | Fantasy, Comedy
-10013 | Shouwa Monogatari: The Movie | 10014 | Drama, Historical
-31678 | Dragon Nest: Throne of Elves | 27825 | Fantasy, Action, Adventure
-5956 | High School! Kimengumi: The Movie | 714 | Comedy, Romance
+10013 | Shouwa Monogatari: The Movie | 10014 | Drama, Historical | Tokyo in 1964, the year of the Olympic Games: everything is being built anew, and the Yamazaki family argues, worries and holds together. A quiet film for people who like to remember, or would like to know how it was.
+31678 | Dragon Nest: Throne of Elves | 27825 | Fantasy, Action, Adventure | The young fighter Lambert comes to the land of the elves, whose princess has to defend it against a dark power. The second film after the online game, with bigger battles and brighter pictures than the first.
+5956 | High School! Kimengumi: The Movie | 714 | Comedy, Romance | Three new stories about the five strangest boys at the school: extra lessons in the summer holidays, a swimming contest at the sea, and a karate club in trouble. As silly as ever.
 2464 | Yoshinaga-san Chi no Gargoyle Specials | 965 | Fantasy, Comedy, Adventure
 40473 | Chou Futsuu Toshi Kashiwa Densetsu R | 54197 | Comedy, Fantasy | High school girls and strange creatures from the town of Kashiwa: ten short episodes full of silly jokes about a place where nothing really ever happens.
 62522 | Chou Futsuu Mahou Shoujo Asumi Toruverse | 54197 | Fantasy, Comedy | Mito wants above all to be normal, until just before the summer holidays Asumi comes into her class, who couldn't care less about what's normal. Thirteen short, mad episodes about girls with magic in Chiba.
 8132 | Chou Deneiban SD Gundam Sangokuden Brave Battle Warriors | 8287 | Historical, Sci-Fi, Action
 2278 | Mahou Yuugi 3D | 2277 | Comedy, Fantasy, Adventure
-40991 | Legendary Overlord Special | 38741 | Fantasy, Action, Romance, Adventure
-6693 | Yatterman the Movie: Shin Yattermecha Dai Shuugou! Omocha no Kuni de Dai Ketsudan da Koron | 3295 | Comedy, Adventure
-39931 | Santa Company: Christmas no Himitsu | 16381 | Fantasy, Adventure
+40991 | Legendary Overlord Special | 38741 | Fantasy, Action, Romance, Adventure | Four extra episodes with the young lord Xue Ying, away from the great story, set after the first season.
+6693 | Yatterman the Movie: Shin Yattermecha Dai Shuugou! Omocha no Kuni de Dai Ketsudan da Koron | 3295 | Comedy, Adventure | The two heroes and the three thieves are invited to the land of toys, where a great amusement park is being opened. But the minister there wants to destroy the Earth. When their robot dog is beaten, all the others come to help.
+39931 | Santa Company: Christmas no Himitsu | 16381 | Fantasy, Adventure | Noel can't stand Christmas since her parents parted. Then she finds out that Father Christmas belongs to a proper company, and has to pass its entrance test. The short film told at full length.
 46491 | Santa Company: Midsummer Merry Christmas | 16381 | Fantasy | Mint is learning to be a Santa in the company's office on a tropical island, and she's terribly clumsy. On the beach she and two others see how much rubbish is floating in the sea, and that nobody's doing anything about it.
 56743 | Hyakushou Kizoku Specials | 53426 | Comedy, Slice of Life
-9445 | Gunparade Orchestra OVA | 858 | Sci-Fi, Action, Comedy, Drama
-12485 | Gregory Horror Show: The Bloody Karte | 6069 | Horror, Comedy, Mystery, Supernatural
-39967 | Shinkansen Henkei Robo Shinkalion: Mirai kara Kita Shinsoku no ALFA-X | 36531 | Sci-Fi, Action
-54923 | Pole Princess!! Movie | 53680 | Music, Drama
-2085 | NG Knight Ramune & 40 EX: Biku Biku Triangle Ai no Arashi Daisakusen | 2084 | Fantasy, Sci-Fi, Comedy, Adventure
-2086 | NG Knight Ramune & 40 DX: Wakuwaku Jikuu - Honoo no Daisousasen | 2084 | Comedy, Fantasy, Adventure, Sci-Fi
+9445 | Gunparade Orchestra OVA | 858 | Sci-Fi, Action, Comedy, Drama | Three extra episodes about the young soldiers who go to school and have to fight against monsters. They came out together with the video games.
+12485 | Gregory Horror Show: The Bloody Karte | 6069 | Horror, Comedy, Mystery, Supernatural | This time it's about Catherine, the nurse with the enormous syringe, who works in a very strange hospital. Twelve short, gruesome stories about her patients.
+39967 | Shinkansen Henkei Robo Shinkalion: Mirai kara Kita Shinsoku no ALFA-X | 36531 | Sci-Fi, Action | Hayato's father vanishes during an attack, and then a boy of nine turns up who's got the same name: it's his father as a child. Together with the team he wants to drive the newest of the train robots. A touching film.
+54923 | Pole Princess!! Movie | 53680 | Music, Drama | Hinano and her three friends want to compete in the great Japanese contest for pole dancing, against a team that's won four times running. Each of them has something to overcome first. A small film with splendid dances.
+2085 | NG Knight Ramune & 40 EX: Biku Biku Triangle Ai no Arashi Daisakusen | 2084 | Fantasy, Sci-Fi, Comedy, Adventure | Ramune is back on Earth and has forgotten everything he went through. Then what's left of his old enemy's machine lands there as well, and his friends have to find him in time. Three mad episodes.
+2086 | NG Knight Ramune & 40 DX: Wakuwaku Jikuu - Honoo no Daisousasen | 2084 | Comedy, Fantasy, Adventure, Sci-Fi | Ramune and Da Cider fly off to rescue two beautiful sisters, and the girls who are fond of them are furious. They put on costumes and go after them. Three episodes full of silly jokes.
 3511 | Riki-Oh 2: Child of Destruction | 3509 | Action | Riki is captured in a town that is ruled by religious fanatics and has to fight for his life in their arena. There he meets the twin brother he lost as a child, and the reunion is anything but happy. As brutal as the first part.
-8146 | Spooky Kitaro: Giant Sea Monster | 7619 | Horror, Action, Supernatural
+8146 | Spooky Kitaro: Giant Sea Monster | 7619 | Horror, Action, Supernatural | A girl asks for help because her father has disappeared on an island in the south. The ghosts there not only catch Kitaro, they turn him into a gigantic sea monster, and at home people panic when they see him.
 8157 | Gegege no Kitarou: Youkai Tokkyuu! Maboroshi no Kisha | 7619 | Horror, Comedy, Supernatural, Adventure
 52992 | Aikatsu Planet! Movie | 42653 | Music, Slice of Life, Comedy
-3863 | Sweet Valerian Specials | 2727 | Comedy, Fantasy
-839 | Samurai Spirits 2 | 2591 | Action, Fantasy
-10751 | Kikou Kai Galient OVA | 5153 | Sci-Fi, Fantasy, Action
-38916 | Battle Spirits: Saga Brave | 6901 | Action, Fantasy, Sci-Fi, Adventure
+3863 | Sweet Valerian Specials | 2727 | Comedy, Fantasy | Eight more very short episodes that only came out on disc, with the girls who turn into rabbits and fight against stress.
+839 | Samurai Spirits 2 | 2591 | Action, Fantasy | Shiki was once a tool of evil and is free now, but many think she's a danger and want to kill her. Nakoruru protects her, even from old friends like Haohmaru. Two episodes after the later games.
+10751 | Kikou Kai Galient OVA | 5153 | Sci-Fi, Fantasy, Action | Two episodes sum up the series about a boy with an ancient robot who fights for his land. The third is something quite different: well-known characters in a world of its own.
+38916 | Battle Spirits: Saga Brave | 6901 | Action, Fantasy, Sci-Fi, Adventure | Ten years after Dan's last battle there's still no real peace between human beings and Mazoku, and a group of fanatics gets hold of dangerous cards. Three episodes for everyone who grew up with the series.
 40758 | Hulaing Babies Petit | 34332 | Comedy, Slice of Life
 42145 | Hulaing Babies Aratame: Staying Babies | 34332 | Comedy, Slice of Life
 7164 | Catman Specials | 4419 | Comedy, Fantasy
-3762 | Sonic Soldier Borgman: Last Battle | 3035 | Action, Sci-Fi, Fantasy
+3762 | Sonic Soldier Borgman: Last Battle | 3035 | Action, Sci-Fi, Fantasy | Three years after the series: Ryo is building rockets, Anise is working in a snack bar and Chuck is a policeman. Then a tempting job in Japan turns out to be something quite different, and the three have to fight again.
 3763 | Sonic Soldier Borgman: Lovers Rain | 3035 | Action, Sci-Fi, Fantasy
-3764 | Sonic Soldier Borgman 2: New Century 2058 | 3035 | Action, Sci-Fi, Fantasy
-11101 | Honoo no Alpenrose | 3807 | Romance, Drama, Historical
-5002 | Bari Bari Densetsu | 12745 | Sports, Action, Drama
+3764 | Sonic Soldier Borgman 2: New Century 2058 | 3035 | Action, Sci-Fi, Fantasy | In 2058 the demons are back in the big city, and a new team is to stop them. Ken doesn't want to be there at all, and soon he's afraid that he belongs to the other side rather than to this one. Three episodes.
+11101 | Honoo no Alpenrose | 3807 | Romance, Drama, Historical | Jeudi grew up in the Swiss mountains and doesn't know who she really is. With her friend Lundi she sets out to find out, in the middle of the war. The series in two long parts, with new voices.
+5002 | Bari Bari Densetsu | 12745 | Sports, Action, Drama | Gun loves nothing so much as racing over mountain roads on his motorbike. Then he meets somebody who's just as fast and just as proud. Slowly the wild rides turn into real racing. Two episodes with a great deal of engine noise.
 8961 | Tono to Issho: Ippunkan Gekijou | 7591 | Comedy, Historical
-10324 | Tono to Issho: Gantai no Yabou | 7591 | Comedy, Historical
-29910 | The Legend of Qin 3D Ancient Dragon Spirit | 9806 | Fantasy, Action, Historical
+10324 | Tono to Issho: Gantai no Yabou | 7591 | Comedy, Historical | Twelve more short episodes in which the great warlords of Japan behave like silly boys, above all the one with the eyepatch.
+29910 | The Legend of Qin 3D Ancient Dragon Spirit | 9806 | Fantasy, Action, Historical | How did the swordsman Ge Nie and the boy Tianming actually meet, before they stood against three hundred riders? The film tells the story from before the series, with a new character from the lands in the west.
 1851 | Lord of Lords Ryu Knight: Adeu's Legend Final | 1848 | Comedy, Adventure, Fantasy, Action
-1849 | Lord of Lords Ryu Knight: Adeu's Legend | 1848 | Fantasy, Adventure, Action
-1850 | Lord of Lords Ryu Knight: Adeu's Legend II | 1848 | Fantasy, Adventure, Action
+1849 | Lord of Lords Ryu Knight: Adeu's Legend | 1848 | Fantasy, Adventure, Action | The lord of darkness has been sealed under a gigantic monument for twenty years, and now his servants want to free him. The young knight Adeu and his friends set out to prevent it. The story of the series told anew in thirteen episodes.
+1850 | Lord of Lords Ryu Knight: Adeu's Legend II | 1848 | Fantasy, Adventure, Action | Three more episodes about the young knight Adeu and his friends, which go on where the thirteen of the first part stopped.
 9342 | Twinkle Nora Rock Me! | 2088 | Sci-Fi, Action | Nora can move things with her mind and hunts criminals for money. This time she's after a whole gang, and one of them is as strong as she is. Famous above all for how badly it's drawn.
 2511 | Time Stranger | 2510 | Action, Sci-Fi | Remy wants to see her old team again and has an accident on the way. While she's dying in hospital, she and her friends are fighting in a strange city where everybody's told the day of their death. A dark, very grown-up film that hardly needs its robot.
 6038 | Transformers: Zone | 926 | Sci-Fi, Action
 2777 | Generation of Chaos Next: Chikai no Pendant | 2776 | Fantasy, Action, Adventure, Romance
-2778 | Generation of Chaos III: Toki no Fuuin | 2776 | Fantasy, Action, Adventure
-9078 | Rokudenashi Blues 1993 | 9077 | Sports, Comedy, Drama
+2778 | Generation of Chaos III: Toki no Fuuin | 2776 | Fantasy, Action, Adventure | A powerful empire wants to kill the young prince Alfred, because an old power is said to be sealed in his blood. His friend Welles and Welles's sister stand by him. Two episodes after the role-playing game.
+9078 | Rokudenashi Blues 1993 | 9077 | Sports, Comedy, Drama | Taison has hard fists, a good heart and the dream of becoming a world champion in boxing. Trouble finds him all the same, at his school and everywhere else. The second film after the well-known manga.
 30166 | Wangpai Yushi Di 0 Ji | 29087 | Comedy, Fantasy, Action, Supernatural
 22983 | Hipira-kun ONA | 7723 | Comedy, Fantasy
-58837 | Odekake Kozame Movie: Tokai no Otomodachi | 55463 | Slice of Life, Comedy
-9340 | Cheburashka | 7176 | Comedy
+58837 | Odekake Kozame Movie: Tokai no Otomodachi | 55463 | Slice of Life, Comedy | The little shark goes on an outing to the big city, where everything is new and very tall, and makes friends there. A film without any great danger that simply does you good.
+9340 | Cheburashka | 7176 | Comedy | A small creature with big ears that nobody can put a name to, and a lonely crocodile who's looking for friends. New puppet films after the well-loved Russian original, in which every movement was set by hand.
 6095 | Azuki-chan the Movie | 1893 | Romance, Comedy
-9385 | Six God Combination GodMars: The Movie | 3399 | Sci-Fi, Drama, Action
+9385 | Six God Combination GodMars: The Movie | 3399 | Sci-Fi, Drama, Action | Takeru protects the Earth together with a special unit. Then a voice tells him that he comes from another planet and was sent to blow it up. The first half of the series as a film.
 17159 | Peeping Life Specials | 6525 | Comedy, Slice of Life
 9291 | Hello Kitty in Cinderella | 3202 | Fantasy, Comedy
 8150 | Spooky Kitaro: The All Seeing Eye | 6971 | Horror, Comedy, Supernatural, Adventure
-54705 | Mirage Queen Vacances Élégantes | 49423 | Fantasy, Adventure, Mystery
+54705 | Mirage Queen Vacances Élégantes | 49423 | Fantasy, Adventure, Mystery | A rich man wants revenge and lures the phantom thief Queen on to his luxury ship with a famous sapphire. Queen knows perfectly well that it's a trap and goes there all the same. But somebody else is after the jewel too. The second film.
 15577 | Hello Kitty in Alice in Wonderland | 4023 | Fantasy, Comedy, Adventure
 22443 | Hello Kitty in Heidi | 4023 | Comedy
 22497 | Hello Kitty no Kaguya-hime | 4023 | Fantasy, Comedy, Slice of Life
-215 | Pia Carrot e Youkoso!! 2 DX | 216 | Romance, Comedy
-4371 | Space Warrior Baldios: The Movie | 1737 | Sci-Fi, Drama, Action
-7985 | The Laws of the Sun | 30850 | Sci-Fi, Fantasy, Adventure, Historical
-6939 | The Laws of Eternity | 30850 | Fantasy, Sci-Fi
-37915 | The Laws of the Universe: Part 1 | 30850 | Sci-Fi, Drama
-7876 | The Wizard of Oz | 2826 | Fantasy, Adventure
-5289 | Beast Wars Second Chou Seimeitai Transformers: Lio Convoy Kiki Ippatsu! Movie | 5070 | Sci-Fi, Adventure, Action
+215 | Pia Carrot e Youkoso!! 2 DX | 216 | Romance, Comedy | A girl in a pretty uniform has caught Kouji's eye, and so he applies for a job in the restaurant. On the way there he bumps into Azusa, and from then on the two can't stand each other. Six episodes after a video game.
+4371 | Space Warrior Baldios: The Movie | 1737 | Sci-Fi, Drama, Action | Marin comes from a dying planet and defends the Earth against his own people. The series was broken off before its end, and this film tells how it goes on. Don't expect to be comforted.
+7985 | The Laws of the Sun | 30850 | Sci-Fi, Fantasy, Adventure, Historical | From the beginning of the universe through sunken continents to old Greece and India: a film by the Japanese religious group Happy Science that tells the history of mankind as its founder teaches it. Lavishly drawn.
+6939 | The Laws of Eternity | 30850 | Fantasy, Sci-Fi | After an exhibition about Edison Ryuta builds a device for speaking to the dead, and goes on a journey through the other world with his friends. Another film by the religious group Happy Science, showing its idea of heaven and hell.
+37915 | The Laws of the Universe: Part 1 | 30850 | Sci-Fi, Drama | Ray and his friends study by day and secretly protect the Earth from reptiles from outer space. To find a lost friend Ray travels back 330 million years. Another film by the religious group Happy Science.
+7876 | The Wizard of Oz | 2826 | Fantasy, Adventure | Dorothy and her dog Toto have landed in the land of Oz. With a scarecrow, a man made of tin and a cowardly lion she follows the yellow road to the great wizard. A film for children after the famous book.
+5289 | Beast Wars Second Chou Seimeitai Transformers: Lio Convoy Kiki Ippatsu! Movie | 5070 | Sci-Fi, Adventure, Action | A mysterious spaceship lands on the planet Gaea, and both sides want to have it. But what's inside is dangerous for everybody. A short film about the lion Lio Convoy and his robot animals.
 8152 | Spooky Kitaro: The Movie | 7307 | Horror, Comedy, Supernatural, Adventure
 8153 | Spooky Kitarou: Ghost War Struggle | 7307 | Horror, Supernatural, Adventure
 8158 | Gegege no Kitarou: Jigoku-hen | 7307 | Horror, Comedy, Supernatural, Adventure | The seven-part finale to the series from 1985: Kitaro and his friends go all the way to hell, where he learns more about his mother and about where he comes from.
@@ -4241,39 +4241,39 @@
 7807 | Mahou Shoujo Lalabel: Umi ga Yobu Natsuyasumi | 3878 | Fantasy, Comedy, Slice of Life
 6994 | Kitty's Studio | 6993 | Comedy, Adventure, Drama
 36135 | Oretacha Youkai Ningen | 4044 | Comedy, Horror, Supernatural | The three monsters from Humanoid Monster Bem as nobody knows them: in a district full of bars and clubs they still want to become human and keep falling for somebody's tricks. Silly two-minute sketches made for the fiftieth birthday of the series.
-8226 | Akuma-kun: The Movie | 8194 | Horror, Adventure, Supernatural, Fantasy
+8226 | Akuma-kun: The Movie | 8194 | Horror, Adventure, Supernatural, Fantasy | Old Dr. Faust can't fight the demons any longer and chooses the boy Shingo to follow him. To help him there's Mephisto, a devil who isn't exactly keen on it. A short film.
 8227 | Akuma-kun: Youkoso Akuma Land e!! | 8194 | Horror, Adventure, Supernatural
-2073 | Hengen Taima Yakou Karura Mau! Sendai Kokeshi Enka | 3178 | Horror, Supernatural
-6557 | Fortune Quest: Yonimo Shiawase na Boukensha-tachi | 3185 | Fantasy, Comedy, Adventure
-42209 | The Westward: Good Bye, Monkey King | 38490 | Fantasy, Action, Adventure, Historical
-60639 | Xi Xing Ji: Qianyuan Pian | 38490 | Adventure
+2073 | Hengen Taima Yakou Karura Mau! Sendai Kokeshi Enka | 3178 | Horror, Supernatural | The twins Shoko and Maiko look like perfectly normal schoolgirls, but one of them can see spirits and the other can banish them. This time the trail leads to Sendai and its wooden dolls. Six episodes.
+6557 | Fortune Quest: Yonimo Shiawase na Boukensha-tachi | 3185 | Fantasy, Comedy, Adventure | Pastel and her friends are in debt and take on small jobs. They're only to fetch some holy water, that's all, and suddenly they're dealing with a white dragon and with a danger to the whole world. Four episodes.
+42209 | The Westward: Good Bye, Monkey King | 38490 | Fantasy, Action, Adventure, Historical | The monkey king falls in love with a princess of heaven, and the other gods shut him in under a mountain for it. A special as long as a film that tells how it all began, and why the great journey didn't end well.
+60639 | Xi Xing Ji: Qianyuan Pian | 38490 | Adventure | Four extra episodes from the world of the Chinese series, which, as the title says, are about ties from earlier days.
 6577 | Leina-Stol in Wolf Sword Legend | 3676 | Action, Fantasy | After the end of the series Rom and his sister Leina are separated on their way into another world. Leina is suddenly a human being, goes to school in Japan and hardly remembers who she was. Then she comes across her old companions.
 3596 | Lightning Trap: Leina & Laika | 3676 | Action, Sci-Fi
 35465 | Monster Sonic!: A Rhapsody Called Lucy -The Very First Song- | 35635 | Music, Fantasy
-24417 | Maido! Urayasu Tekkin Kazoku | 2716 | Comedy
+24417 | Maido! Urayasu Tekkin Kazoku | 2716 | Comedy | Little Kotetsu and his friends are still up to the wildest mischief in the neighbourhood. Twenty-four tiny episodes, as loud and silly as the manga.
 12603 | Little Tiger and Bride | 5662 | Drama, Adventure
 10743 | Tora-chan no Kankan Mushi | 5662 | Drama, Comedy, Adventure
-17615 | Terror Newspaper | 30463 | Horror, Comedy
-31829 | Sinbad: The Magic Lamp and the Moving Islands | 29756 | Adventure, Drama
-32888 | Sinbad: Night at High Noon and the Wonder Gate | 29756 | Adventure
+17615 | Terror Newspaper | 30463 | Horror, Comedy | Every morning Rei is brought a newspaper that nobody else gets. It says who's going to die and which disaster will come next, and it's always right. Two old-fashioned horror episodes.
+31829 | Sinbad: The Magic Lamp and the Moving Islands | 29756 | Adventure, Drama | After a storm Sinbad and his friends land on an island, and Sana sees a magic lamp in a vision. They set out to find it, and discover that the island isn't as firm as an island ought to be. The second of three short films.
+32888 | Sinbad: Night at High Noon and the Wonder Gate | 29756 | Adventure | Sana tells Sinbad how a magician destroyed her father's kingdom. The lamp shows them the way to a gate that appears when it's night at noon. But the magician's soldiers are already there. The last of three short films.
 6992 | Hoshi ni Negai wo: Fantastic Cat | 7230 | Sci-Fi, Adventure
-30278 | Ghost Messenger Movie | 10882 | Action, Supernatural, Sci-Fi
+30278 | Ghost Messenger Movie | 10882 | Action, Supernatural, Sci-Fi | A messenger from the other world is trapped inside his own telephone while hunting for ghosts. Then there's a boy who can see spirits. The first two Korean episodes as a film.
 56059 | Penetrate Blue | 53598 | Sci-Fi, Action
-989 | Shinshaku Sengoku Eiyuu Densetsu: Sanada Juu Yuushi | 988 | Historical, Action, Drama
-19773 | Akuma Tou no Prince: Mitsume ga Tooru | 5249 | Comedy, Adventure, Supernatural
-4534 | Locke the Superman: New World Command | 4014 | Sci-Fi, Action
-4967 | Locke the Superman: Mirror Ring | 4014 | Sci-Fi, Action
-4991 | Little Women (1980) | 4132 | Slice of Life, Drama, Historical
+989 | Shinshaku Sengoku Eiyuu Densetsu: Sanada Juu Yuushi | 988 | Historical, Action, Drama | The Tokugawas are standing in front of Ueda castle with a great army and want the gates to be opened. But the Sanada family has clever people on its side, and quite different plans. A longer special to go with the series.
+19773 | Akuma Tou no Prince: Mitsume ga Tooru | 5249 | Comedy, Adventure, Supernatural | Sharaku, the crybaby with a third eye on his forehead, and his friend Wato look into a mysterious old ship, and it carries them off to one strange island after another. A television film after a manga by Osamu Tezuka.
+4534 | Locke the Superman: New World Command | 4014 | Sci-Fi, Action | Five people with superhuman powers follow a voice to the roof of a skyscraper, and none of them remembers who they are. One of them is Locke. Who has called them, and what for? Two episodes.
+4967 | Locke the Superman: Mirror Ring | 4014 | Sci-Fi, Action | Hackers wake up a computer that once tried to rule over everybody. Locke wants to stop it, although it means a great deal to someone who lives under his protection. An hour for the thirtieth birthday of the manga.
+4991 | Little Women (1980) | 4132 | Slice of Life, Drama, Historical | A year in the lives of Meg, Jo, Beth and Amy while their father's away at the war. A television film after the famous novel, from the year before the series.
 3946 | Chie the Brat | 3947 | Drama, Comedy, Slice of Life | Chie's ten and runs her father's little restaurant, because he'd rather drink, gamble and fight. She secretly meets her mother, who has moved out. Isao Takahata made a film of it that's funny and full of warmth, in the thick of Osaka.
-7294 | Licca: Mysterious Magical Ring | 9792 | Fantasy, Adventure, Comedy
+7294 | Licca: Mysterious Magical Ring | 9792 | Fantasy, Adventure, Comedy | The girl Licca has new adventures in a land full of magic, this time to do with a ring. Two episodes about the famous Japanese doll.
 8919 | Licca-chan no Nichiyoubi | 9792 | Slice of Life
 4395 | Private 2nd Class Norakuro:The Drill | 5871 | Adventure, Comedy, Action
 4394 | Corporal Norakuro | 5871 | Adventure, Comedy, Drama
-48810 | Battle Spirits: Mirage | 41137 | Action, Fantasy, Sci-Fi, Adventure
-5922 | Tenjouhen: Utsunomiko | 5921 | Fantasy, Adventure
+48810 | Battle Spirits: Mirage | 41137 | Action, Fantasy, Sci-Fi, Adventure | Galette's story goes on: four more episodes about card battles and about the question of how three very different peoples can live together.
+5922 | Tenjouhen: Utsunomiko | 5921 | Fantasy, Adventure | Utsunomiko travels to heaven with his friends and finds wild, proud gods there. When he speaks up for one they've cast out, they lock him up, and one of his friends is carried off. The second film.
 35219 | DC Super Heroes vs Taka no Tsumedan | 4737 | Comedy, Action | The Joker is in Japan and after the Eagle Talon Society's secret weapons, and so the Justice League comes too. But something's wrong with Batman. A film full of jokes about its own tiny budget, which shrinks with every scene.
-9243 | Nine 2: Koibito Sengen | 9242 | Sports, Romance, Drama
-9244 | Nine: Kanketsu-hen | 9242 | Sports, Romance, Drama
+9243 | Nine 2: Koibito Sengen | 9242 | Sports, Romance, Drama | A year later a new boy joins the team, and he's the brother of their strongest opponent. That opponent is fond of Yuri, and so is Niimi, who's got an admirer himself. The second of three television films.
+9244 | Nine: Kanketsu-hen | 9242 | Sports, Romance, Drama | The time at school is coming to an end, and with it the last chance of the great baseball tournament. Niimi and Yuri still haven't said everything to each other. The last of three television films.
 12005 | What's Michael? | 12039 | Comedy, Slice of Life | Michael, the ginger tabby whom everybody seems to own, stars in a string of short comic scenes about cats and the people who live with them. The first film version of Makoto Kobayashi's manga.
 4420 | Vampiyan Kids: Pilot | 3290 | Comedy, Action, Supernatural
 53984 | Shimajirou to Otsuki-sama no Himitsu | 9768 | Adventure, Comedy
