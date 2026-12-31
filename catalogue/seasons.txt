@@ -601,7 +601,7 @@ Bakumatsu | 37584 | 38860
 The King of Braves GaoGaiGar | 890 | 1382
 Pretty Rhythm: Aurora Dream | 10257 | 12863 | 17249
 PriPara | 23135 x3 | 34787
-Duel Masters | 1685 | 4443 | 4444 | 10526 | 10527 | 10528 | 10524 | 21997 | 21999 | 23409 | 29687 | 32582
+Duel Masters | 1685 | 4443 | 10525 | 4444 | 10526 | 10527 | 10528 | 10524 | 21997 | 21999 | 23409 | 29687 | 32582
 A Will Eternal | 41923 | 49574 | 56215 | 62248
 Rising Impact | 57487 | 59497
 With Vengeance, Sincerely, Your Broken Saintess | 59961 | 64180
@@ -624,7 +624,7 @@ KamiErabi GOD.app | 54798 | 56967
 Shoshimin: How to Become Ordinary | 57810 | 59828
 Ranma ½ (2024) | 59145 | 60564
 Mahjong Soul Pong | 50789 | 57753
-Pucca | 6609 | 10810
+Pucca | 6609 | 10810 | 48235
 Pui Pui Molcar | 44235 | 51986
 Kizuna no Allele | 51139 | 55775
 Pokémon Concierge | 54633 + 58953
@@ -821,6 +821,7 @@ Lord of the Universe | 39191 | 41210 | 48480
 The Great Ruler | 55151 | 61556
 Star of the Giants | 5834 | 15875 | 16486
 Maple Town | 2223 | 5203
+Zombie Brother | 30412 | 33357
 Yin Yang Shi: Ping An Wu Yu | 37641 | 40568 | 51183
 Tomb of Fallen Gods | 51861 | 59434 | 61921
 Battle Spirits: Sword Eyes | 14913 | 19877
@@ -880,5 +881,47 @@ I Am A Great God | 44513 | 48369 | 60171
 On The Edge | 48759 | 57468 | 62444
 Shen Bing Xiaojiang | 44689 | 44692
 I Upset Millions of Cultivators | 49952 | 60374
+Shin Kabukichou Story Hana no Asukagumi! | 17221 | 17223
+Duel Masters (2017) | 34905 | 37484 | 39039 | 41529 | 46652 | 51037 | 52460 | 54762
+Supreme Lord of Galaxy | 49170 | 51520
+Yao-Chinese Folktales | 53919 | 60569
+Knights on Debris | 44410 + 51196
+The Young Brewmaster's Adventure | 48867 | 59246
+Cat's Tea | 49380 | 54949
+Mistin | 27721 | 27723 | 2738
+My Heroic Husband | 54875 | 59178
+Gun God | 39231 | 42149 | 42151
+Kakko Kawaii Sengen! | 9627 | 10908
+Funny Pets | 2232 | 22345
+Chief Soul Master | 42268 | 48543
+A Useless Onmyoji Family | 39678 | 42319 | 50841
+Puso Ni Comi | 38837 | 41634
+The Black Troop | 37643 | 44570 | 52019
+Wu Ying Three Thousand Paths | 51457 | 56439
+Pikaia! | 30386 | 34852
+Semi wa Magic Cube | 43684 | 43729
+Supreme Sword God | 50633 | 59087
+Sugar Bunnies | 3885 | 6482 | 6481
+Double life-Drawing Jiang Hu | 37938 | 48866
+Q Transformers: Kaette Kita Convoy no Nazo | 28401 | 30851
+UFO Warrior Dai Apolon | 3361 | 10815
+Turning Mecard | 35541 | 35542
+Kamen Rider Den-O: Imagin Anime | 3923 | 6297 | 10202
+MonHun Nikki Girigiri Airou Mura: Airou Kiki Ippatsu | 8960 | 10802
+Super Heroic Spirit | 58711 | 64388
+Bottom Biting Bug | 15545 | 19755 | 27687 | 31747
+Glorious Revenge of Ye Feng | 56716 | 58057
+Ape Escape | 1872 | 8900
+Surviving Science! | 58137 | 60983
+Don Chuck Stories | 2575 | 23393
+Nanami-chan | 749 | 4314 | 4316 | 40406 | 40407 | 40408
+Inko Colors the Animation | 38520 | 50090
+Eagle Talon | 4737 | 7175 | 13431 | 18241 | 22821 | 30470 | 42657
+Proud Swordsman | 50378 | 60436
+Balala the Fairies: Ocean Magic | 40249 | 56129
+Lord of Planet | 50588 | 59927
+Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita | 42855 | 50290 | 52355 | 55278 | 55279 | 57489 | 60328 | 60653 | 62060 | 63277
+Chibi Godzilla Raids Again | 54644 | 58351 | 61765
+Hatsumei Boy Kanipan | 3689 | 3690
 BuBu ChaCha | 4054 | 4586
 Manga Nippon Mukashibanashi | 10282 | 6277

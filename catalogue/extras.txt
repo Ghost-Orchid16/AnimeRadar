@@ -926,6 +926,7 @@
 17249 | Pretty Rhythm: Rainbow Live
 34787 | Idol Time PriPara
 4443 | Duel Masters Charge
+10525 | Shinseiki Duel Masters Flash
 4444 | Zero Duel Masters
 10526 | Duel Masters Zero
 10527 | Duel Masters Cross
@@ -968,6 +969,7 @@
 59828 | Shoshimin: How to Become Ordinary Season 2
 60564 | Ranma1/2 (2024) Season 2
 10810 | Pucca (TV) 2nd Season
+48235 | Pucca: Love Recipe
 51986 | Pui Pui Molcar: Driving School
 55775 | Kizuna no Allele Season 2
 58953 | Pokémon Concierge Part 2
@@ -1297,6 +1299,7 @@
 5203 | Palm Town
 15875 | Shin Kyojin no Hoshi
 16486 | Shin Kyojin no Hoshi II
+33357 | Wo Jiao Bai Xiaofei
 40568 | Yin Yang Shi: Ping An Wu Yu 2nd Season
 51183 | Yin Yang Shi: Ping An Wu Yu 3rd Season
 59434 | Tomb of Fallen Gods 2nd Season
@@ -1395,6 +1398,80 @@
 62444 | On The Edge 3rd Season
 44692 | Shen Bing Xiaojiang 2
 60374 | I Annoyed Millions of Cultivators Season 2
+17223 | Hana no Asukagumi! 2: Lonely Cats Battle Royale
+37484 | Duel Masters! (2018)
+39039 | Duel Masters!! (2019)
+41529 | Duel Masters King
+46652 | Duel Masters King! (2021)
+51037 | Duel Masters King Max
+52460 | Duel Masters Win
+54762 | Duel Masters Win: Duel Wars-hen
+51520 | Supreme Lord of Galaxy 2
+60569 | Yao-Chinese Folktales 2
+51196 | Knights on Debris Part 2
+59246 | The Young Brewmaster's Adventure 2
+54949 | Cat's Tea 2nd Season
+27723 | Kasumin 2nd Season
+2738 | Kasumin 3rd Season
+59178 | My Heroic Husband 2nd Season
+10908 | Kakko Kawaii Sengen! Season 2
+42149 | Gun God Season 2
+42151 | Gun God Season 3
+22345 | Funny Pets 2nd Season
+48543 | Shouxi Yu Ling Shi Season 2
+41634 | Puso Ni Comi: Okawari
+42319 | Mei Chuxi de Yinyangshi Yijia 2
+50841 | Mei Chuxi De Yinyangshi Yijia 3
+44570 | The Black Troop 2nd Season
+52019 | Xiong Bing Lian 3: Leiting Wan Jun
+56439 | Wu Ying Three Thousand Paths 2nd Season
+34852 | Pikaia!! (2017)
+43729 | Semi wa Magic Cube Season 2
+59087 | Supreme Sword God 2nd Season
+6482 | Sugar Bunnies Season 2
+6481 | Sugar Bunnies Season 3
+48866 | Double Life-Drawing Jiang Hu 2
+30851 | Q Transformers: Saranaru Ninki Mono e no Michi
+10815 | UFO Senshi Dai Apolon 2
+6297 | Kamen Rider Den-O: Imagin Anime 2
+10202 | Kamen Rider Den-O: Imagin Anime 3
+35542 | Turning Mecard W
+10802 | Monster Hunter Diary: Felyne Village on the Edge G
+64388 | Super Heroic Spirit Season 2
+19755 | Bottom Biting Bug 2
+27687 | Bottom Biting Bug 3
+31747 | Bottom Biting Bug 4
+58057 | Glorious Revenge of Ye Feng Season 2
+8900 | Ape Escape Season 2
+23393 | Shin Don Chuck Monogatari
+60983 | Surviving Science! Season 2
+4314 | Nanami-chan 2nd Series
+4316 | Nanami-chan 3rd Series
+40406 | Nanami-chan 4th Series
+40407 | Nanami-chan 5th Series
+40408 | Nanami-chan 6th Series
+50090 | Inko Colors the Animation 2
+7175 | Eagle Talon Season 2
+13431 | Eagle Talon Season 3
+18241 | Eagle Talon Season 4
+22821 | Eagle Talon Season 5
+30470 | Eagle Talon Season 6
+42657 | Eagle Talon: Golden Spell
+60436 | Proud Swordsman 2nd Season
+56129 | Balala the Fairies: Ocean Magic Season 2
+59927 | Lord of Planet Season 2
+50290 | Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita 2nd Season
+52355 | Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita 3rd Season
+55278 | Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita 4th Season
+55279 | Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita 5th Season
+57489 | Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita 6th Season
+60328 | Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita 7th Season
+60653 | Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita 8th Season
+62060 | Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita 9th Season
+63277 | Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita 10th Season
+58351 | Chibi Godzilla Raids Again Season 2
+61765 | Chibi Godzilla Raids Again Season 3
+3690 | Chou Hatsumei Boy Kanipan
 4586 | I love BuBu ChaCha
 6277 | Manga Nippon Mukashibanashi Season 2
 
@@ -2033,6 +2110,7 @@
 1894 | Yu-Gi-Oh!: The Movie | 481 | Fantasy, Comedy, Adventure
 6951 | Yu-Gi-Oh! 3D: Bonds Beyond Time | 481 | Action, Adventure, Fantasy
 11359 | Dragon Ball Z Kai: Bring Peace to the Future! Goku's Spirit is Eternal | 6033 | Action, Sci-Fi, Comedy
+46084 | Id:Indeed | 40046 | Comedy
 1335 | Ghost in the Shell: Stand Alone Complex: Tachikomatic Days | 467 | Sci-Fi, Comedy
 3485 | Ghost in the Shell: Stand Alone Complex 2nd GIG - Tachikomatic Days | 467 | Comedy, Sci-Fi
 2449 | Ghost in the Shell: Stand Alone Complex - The Laughing Man | 467 | Sci-Fi, Mystery, Action
@@ -2537,6 +2615,8 @@
 34238 | Osomatsu-san: An Anecdote with Horses | 31174 | Comedy, Sports
 36890 | dMatsu-san | 31174 | Comedy
 38201 | Mr. Osomatsu the Movie | 31174 | Comedy
+46735 | Chocomatsu-san: Valentine's Day-hen | 31174 | Comedy
+48409 | Chocomatsu-san: White Day-hen | 31174 | Comedy
 49119 | Osomatsu-san: Hipipo-Zoku to Kagayaku Kajitsu | 31174 | Comedy
 49120 | Osomatsu-san: Tamashii no Takoyaki Party to Densetsu no Otomarikai | 31174 | Comedy
 64381 | Mr. Osomatsu 4th Season: The Matsuno Ten | 31174 | Comedy, Music
@@ -2762,7 +2842,10 @@
 31530 | Classroom☆Crisis: Tabi no Haji wa Uwanuri | 30383 | Sci-Fi, Drama, Slice of Life
 34197 | Trickster: Edogawa Ranpo "Shounen Tanteidan" yori OVA | 33377 | Mystery
 2971 | Kyou kara Maou! R | 251 | Fantasy, Comedy, Adventure
+45585 | 2.43 Mini Anime: Volleyball Kouza | 40679 | Sports
 46000 | 2.43: Seiin Koukou Danshi Volley-bu Mini Anime | 40679 | Sports, Slice of Life
+46003 | 2.43 Mini Anime: Fukui-ben Kouza | 40679 | Comedy, Slice of Life
+46004 | 2.43 Mini Anime: Inside Story | 40679 | Comedy, Slice of Life
 19973 | Ashita no Joe Pilots | 2402 | Sports, Drama
 2920 | Tomorrow's Joe The Movie | 2402 | Sports, Drama
 2922 | Tomorrow's Joe 2 The Movie | 2402 | Sports, Drama
@@ -3055,6 +3138,7 @@
 3381 | Nadia: Secret of Blue Water Specials | 1251 | Adventure, Sci-Fi
 32174 | THE IDOLM@STER CINDERELLA GIRLS: Anytime, Anywhere with Cinderella. | 23587 | Music, Comedy, Drama, Slice of Life
 41299 | Cinderella Girls Gekijou: Extra Stage | 23587 | Comedy, Music, Slice of Life
+51234 | Eternity Memories | 23587 | Music, Fantasy | All 190 idols appear in this special for the tenth anniversary of the Cinderella Girls. A long birthday present with music for everybody who has followed them over the years.
 34257 | THE IDOLM@STER CINDERELLA GIRLS Theater | 23587 | Music, Comedy, Slice of Life
 35346 | THE IDOLM@STER CINDERELLA GIRLS Theater (Web) | 23587 | Comedy, Music, Slice of Life
 38211 | Cinderella Girls Gekijou 3rd Season Specials | 23587 | Music, Comedy, Slice of Life
@@ -3095,6 +3179,7 @@
 42129 | Bem Movie: Become Human | 39221 | Action, Horror, Supernatural
 59186 | Fuuto PI: The Portrait of Kamen Rider Skull | 48649 | Action, Mystery, Supernatural
 36963 | IDOLiSH7 Vibrato | 33899 | Music, Drama | How the rival group Trigger came to be: Ryu leaves his island because of his father's debts, and a proud pop manager's son picks him up by mistake. Eight short episodes.
+49134 | RabbiTube: Creator ni Challenge! | 33899 | Comedy | The singers of IDOLiSH7 and the other groups try their luck as video creators, each with a clip for his own birthday. Short computer-animated comedies for fans who already know them all.
 54118 | IDOLiSH7 Movie: LIVE 4bit - BEYOND THE PERiOD | 33899 | Music, Comedy
 60831 | IDOLiSH7: First Beat | 33899 | Music, Drama
 64519 | Bananya 10th Anniversary Special | 32664 | Slice of Life, Fantasy, Comedy
@@ -3654,6 +3739,7 @@
 8042 | Taishou Yakyuu Musume. Specials | 5141 | Sports, Comedy
 6959 | GA: Geijutsuka Art Design Class - Aozora ga Kakitai | 5670 | Slice of Life, Comedy
 9395 | Miyanishi Tatsuya Gekijou: Omae Umasou da na | 9204 | Adventure
+29863 | Anata wo Zutto Aishiteru | 9204 | Adventure, Fantasy, Drama | A young Tyrannosaurus is left without his parents and finds two friends: one eats meat, the other only plants. When a greedy rival threatens the plain, he remembers what his father taught him. Another film from the world of Tatsuya Miyanishi's picture books.
 31485 | Aikatsu Stars! Movie | 32717 | Music, Slice of Life
 33820 | Aooni the Movie | 33814 | Horror, Mystery
 35686 | Doraemon (2005) Specials | 8687 | Comedy
@@ -3952,6 +4038,7 @@
 2600 | Juusenki L-Gaim II: Farewell My Lovely + Pentagona Dolls | 2598 | Sci-Fi, Drama, Adventure, Action
 2601 | Juusenki L-Gaim III: Full Metal Soldier | 2598 | Sci-Fi, Action, Drama
 45558 | Fanren Xiu Xian Zhuan: Yan Jia Bao Dazhan | 41219 | Fantasy, Action, Adventure, Historical
+54444 | Fanren Xiu Xian Zhuan: Chongzhi Ban | 41219 | Fantasy, Action, Adventure, Historical | The first season about Han Li, the ordinary village boy on the long road to immortality, once more in a revised version with reworked pictures.
 55993 | A Record Of Mortal's Journey To Immortality: Speeding in the Sea of Stars Prologue | 41219 | Fantasy, Action, Adventure
 1001 | Tide-Line Blue: Kyoudai | 473 | Adventure, Drama, Sci-Fi, Action
 37886 | I'm Joybo OVA | 36775 | Romance, Drama
@@ -3979,6 +4066,7 @@
 1071 | Memories Off #5 Togireta Film The Animation | 361 | Romance, Drama
 4389 | Amada Anime Series: Super Mario Brothers | 3886 | Fantasy, Adventure
 32521 | Super Mario World: Mario to Yoshi no Bouken Land | 3886 | Comedy, Fantasy
+5303 | Xabungle Graffiti | 2254 | Sci-Fi, Action, Comedy | The story of Combat Mecha Xabungle in a single film, put together from the television series. Jiron Amos hunts for his father's murderer across the rough planet Zora and turns against those who rule there.
 8963 | Stitch vs. Penny | 5027 | Adventure, Comedy
 10701 | Ulysses 31 Pilot | 2331 | Sci-Fi, Adventure, Action
 10005 | Tetsujin 28-gou: Hakuchuu no Zangetsu | 2337 | Sci-Fi, Adventure, Action
@@ -4044,7 +4132,6 @@
 3762 | Sonic Soldier Borgman: Last Battle | 3035 | Action, Sci-Fi, Fantasy
 3763 | Sonic Soldier Borgman: Lovers Rain | 3035 | Action, Sci-Fi, Fantasy
 3764 | Sonic Soldier Borgman 2: New Century 2058 | 3035 | Action, Sci-Fi, Fantasy
-11101 | Honoo no Alpenrose | 3807 | Romance, Drama, Historical
 5002 | Bari Bari Densetsu | 12745 | Sports, Action, Drama
 8961 | Tono to Issho: Ippunkan Gekijou | 7591 | Comedy, Historical
 10324 | Tono to Issho: Gantai no Yabou | 7591 | Comedy, Historical
@@ -4070,7 +4157,6 @@
 54705 | Mirage Queen Vacances Élégantes | 49423 | Fantasy, Adventure, Mystery
 15577 | Hello Kitty in Alice in Wonderland | 4023 | Fantasy, Comedy, Adventure
 22443 | Hello Kitty in Heidi | 4023 | Comedy
-22497 | Hello Kitty no Kaguya-hime | 4023 | Fantasy, Comedy, Slice of Life
 215 | Pia Carrot e Youkoso!! 2 DX | 216 | Romance, Comedy
 4371 | Space Warrior Baldios: The Movie | 1737 | Sci-Fi, Drama, Action
 7985 | The Laws of the Sun | 30850 | Sci-Fi, Fantasy, Adventure, Historical
@@ -4105,5 +4191,16 @@
 30278 | Ghost Messenger Movie | 10882 | Action, Supernatural, Sci-Fi
 56059 | Penetrate Blue | 53598 | Sci-Fi, Action
 989 | Shinshaku Sengoku Eiyuu Densetsu: Sanada Juu Yuushi | 988 | Historical, Action, Drama
+19773 | Akuma Tou no Prince: Mitsume ga Tooru | 5249 | Comedy, Adventure, Supernatural
+4534 | Locke the Superman: New World Command | 4014 | Sci-Fi, Action
+4967 | Locke the Superman: Mirror Ring | 4014 | Sci-Fi, Action
+4991 | Little Women (1980) | 4132 | Slice of Life, Drama, Historical
+3946 | Chie the Brat | 3947 | Drama, Comedy, Slice of Life | Chie's ten and runs her father's little restaurant, because he'd rather drink, gamble and fight. She secretly meets her mother, who has moved out. Isao Takahata made a film of it that's funny and full of warmth, in the thick of Osaka.
+7294 | Licca: Mysterious Magical Ring | 9792 | Fantasy, Adventure, Comedy
+8919 | Licca-chan no Nichiyoubi | 9792 | Slice of Life
 4395 | Private 2nd Class Norakuro:The Drill | 5871 | Adventure, Comedy, Action
 4394 | Corporal Norakuro | 5871 | Adventure, Comedy, Drama
+48810 | Battle Spirits: Mirage | 41137 | Action, Fantasy, Sci-Fi, Adventure
+5922 | Tenjouhen: Utsunomiko | 5921 | Fantasy, Adventure
+35219 | DC Super Heroes vs Taka no Tsumedan | 4737 | Comedy, Action | The Joker is in Japan and after the Eagle Talon Society's secret weapons, and so the Justice League comes too. But something's wrong with Batman. A film full of jokes about its own tiny budget, which shrinks with every scene.
+12005 | What's Michael? | 12039 | Comedy, Slice of Life | Michael, the ginger tabby whom everybody seems to own, stars in a string of short comic scenes about cats and the people who live with them. The first film version of Makoto Kobayashi's manga.
