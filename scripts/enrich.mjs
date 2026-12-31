@@ -397,6 +397,14 @@ await writeFile(
     holds,
   }),
 )
+/** The site puts the parts of a season in order by year and id. Where that isn't the order of seasons.txt, this says which comes when. */
+const turns = {}
+for (const { entries } of runs) {
+  for (const parts of Map.groupBy(entries.slice(1), (e) => e.season).values()) {
+    const sorted = parts.toSorted((a, b) => (byId.get(a.id).year ?? 0) - (byId.get(b.id).year ?? 0) || a.id - b.id)
+    if (sorted.some((e, i) => e !== parts[i])) parts.forEach((e, i) => (turns[e.id] = i + 1))
+  }
+}
 await writeFile(
   path.join(DATA, 'extras.json'),
   written({
@@ -405,6 +413,7 @@ await writeFile(
     originals: column(extras, 'romaji'),
     of: column(extras, 'of'),
     season: extras.map((e) => e.season ?? 0),
+    turns,
     genres: extras.map((e) => (e.season ? 0 : genres.code(e))), // a season has those of the show
     bare: extras.filter((e) => !e.pitch).map((e) => e.id),
   }),
