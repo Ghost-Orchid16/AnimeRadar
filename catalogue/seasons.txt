@@ -686,9 +686,9 @@ Memory of Chang'an | 41223 | 48537
 Fist of the Blue Sky: Regenesis | 36655 | 37388
 The Unparalleled Black & White | 33562 | 36544 | 49208
 God Troubles Me | 39676 | 42956 | 50401 | 53449
-Fireball | 4362 | 10348 | 36166
 Haitai Nanafa | 15043 | 17727
 Gatchaman | 2389 | 6374 | 6375
+Fireball | 4362 | 10348 | 36166 | 43350
 Ketsuekigata-kun! | 17731 | 28207 | 31566 | 32274
 LBX: Little Battlers eXperience | 7081 | 12651 | 17917
 Spellbound! Magical Princess Lilpri | 8206 | 31068
@@ -844,3 +844,41 @@ JX Online 3: The Adventure of Shen Jianxin | 39419 | 44078 | 44079 + 53206
 Purple River | 44389 | 62117
 Garugaku.: Sei Girls Square Gakuin | 41381 | 50495
 Legend of Xianwu | 52522 | 56717
+The Westward | 38490 | 41215 | 49098 | 51791 | 56157
+YAT Anshin! Uchuu Ryokou | 1891 | 1892
+Against the Gods | 55745 | 61557
+Superbook | 2882 | 3936
+Scary High School Rumors | 6472 | 9345
+Watanuki-san Chi no | 39668 | 41426
+The Fate of Arad | 38413 | 38416
+Immemorial Love For You | 40876 | 47795
+Fabulous Beasts | 54974 | 55821 | 58555 | 59385 | 62955 | 64461
+Dino Girl Gauko | 39849 | 41421
+The Success Of Empyrean Xuan Emperor | 49873 | 51735 | 53476 | 55192 | 57226
+Chubby Girlfriend and Pity Boyfriend | 59049 | 60357
+The Land of Miracles | 48965 | 53367 | 55740
+The First Order | 55733 | 62945
+Ten Tokyo Warriors | 1052 + 25591
+Gon | 7867 | 30410
+KochinPa! | 32400 | 34503
+World Fool News | 18205 | 35332
+Jochum | 58944 | 62231
+The Degenerate-Drawing Jianghu | 33396 | 33925 | 39141 | 49274 | 50271 | 51897 | 60828
+The Ravages of Time | 41220 | 60558
+Martial God Asura | 49742 | 62280
+Wacky TV Na Na Na | 38549 | 39581 | 41401
+King Arthur and the Knights of the Round Table | 4199 | 4614
+Word of Honor | 50433 | 53205
+Osiris no Tenbin | 31362 | 33154
+Return of Topo Gigio | 4584 | 4616
+The Legend of Sword Domain | 50501 | 54124 | 56930
+Hentatsu | 37948 | 40995
+Nine Songs of the Moving Heavens | 36732 | 39823
+The Dining Room of Link Lee | 48845 | 54014
+Monkey Turn | 2740 | 2741
+I Am A Great God | 44513 | 48369 | 60171
+On The Edge | 48759 | 57468 | 62444
+Shen Bing Xiaojiang | 44689 | 44692
+I Upset Millions of Cultivators | 49952 | 60374
+BuBu ChaCha | 4054 | 4586
+Manga Nippon Mukashibanashi | 10282 | 6277
