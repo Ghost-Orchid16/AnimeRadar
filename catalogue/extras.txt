@@ -1471,9 +1471,63 @@
 63277 | Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita 10th Season
 58351 | Chibi Godzilla Raids Again Season 2
 61765 | Chibi Godzilla Raids Again Season 3
+22439 | Hello Kitty: The Mystery of The Apple Forest
+22441 | Hello Kitty: Apple Forest and Parallel Town
+5089 | Noramimi 2
+36425 | Infinity Nado 2
+36427 | Infinity Nado 3
+42468 | Infinity Nado 5
 3690 | Chou Hatsumei Boy Kanipan
+3769 | Play Ball 2nd
+9522 | Zero Tester: Chikyuu wo Mamore!
+50280 | The Mirror: Twin Cities
+44441 | Dou Long Zhanshi 2: Xing Long Sheng Yu
+44444 | Dou Long Zhanshi Season 3
+44445 | Dou Long Zhanshi 4: Shuanglong He
+44446 | Dou Long Zhanshi 5
+47058 | Zhonghua Dizi Gui 2nd Season
+36345 | AOTU World Season 2
+39410 | AOTU Shijie 3
+52368 | AOTU World Season 4
+37152 | The Young Imperial Guards 2nd Season
+49991 | Delinquent Hamsters Season 2
+55564 | Delinquent Hamsters Season 3
+56622 | Delinquent Hamsters Season 4
+27451 | Pororo the Little Penguin 2
+27455 | Pororo the Little Penguin 3
+27457 | Pororo the Little Penguin 4
+27459 | Pororo the Little Penguin 5
+36530 | Pororo the Little Penguin 6
+48245 | Pororo the Little Penguin 7
+56909 | Porong Porong Pororo 8
+59765 | The Lone Sword Overlord 2nd Season
 4586 | I love BuBu ChaCha
+33271 | NANOCORE Season 2
+36571 | Nanocore 3rd Season
+45780 | Splendid China - Hunting Treasures Season 2
+53437 | The Totem Warrior 2
+34669 | Balala the Faries: Over the Rainbow Season 2
+53320 | Chickip Dancers Season 2
+56504 | Chickip Dancers Season 3
+59098 | Hundred Refining Soaring Record 2nd Season
+59998 | Legend of Sho 2nd seeason
+51155 | Cap Revolution Bottleman DX
+47235 | Hen Xi You 2nd Season
 6277 | Manga Nippon Mukashibanashi Season 2
+58506 | Harimaware! Koinu 2nd Season
+56040 | Is This Honor of Kings? Season 2
+59225 | Shi Wangzhe A? 3rd Season
+60902 | Is This Honor of Kings? Season 4
+63173 | Is This Honor of Kings? Season 5
+64509 | Is This Honor of Kings? Season 6
+33603 | Armored Adventure 2nd Season
+33604 | Armored Adventure 3rd Season
+44622 | Mo Jing Lieren 4th Season
+44623 | Armored Adventure 5th Season
+44135 | Xiong Chumo: Xiongxiong Leyuan 2
+44137 | Xiong Chumo: Xiongxiong Leyuan 3
+58377 | Xiong Chumo: Xiongxiong Leyuan 4
+44292 | Chao Shou Wuzhuang: Yongzhe Wu Ju
 
 # Films, OVAs, specials and other extras
 2994 | Death Note: Relight | 1535 | Suspense, Mystery, Supernatural
@@ -1940,6 +1994,7 @@
 42174 | Pokemon no Heisei-shi: Kayou Kara Mokuyou, Soshite Nichiyou e | 527 | Action, Fantasy
 51865 | Great March of Pokémon | 527 | Fantasy, Music, Comedy
 51870 | Learn and Play With Pokémon | 527 | Comedy, Fantasy
+52576 | Pokemon x ASMR | 527 | Slice of Life | Videos for winding down: you watch Pokemon by a fire or out in the forest and listen to the soft sounds around them. Nothing else happens, and that's just the idea. Good for falling asleep.
 49730 | Pokémon Evolutions | 527 | Adventure, Fantasy
 51145 | Pokémon: Hisuian Snow | 527 | Adventure, Fantasy, Action
 987 | Dragon Ball GT: A Hero's Legacy | 225 | Action, Adventure, Comedy
@@ -2639,6 +2694,7 @@
 39316 | Busou Renkin: Mahiro no Busou Renkin Kouza | 1536 | Comedy, Slice of Life
 22057 | Inari Kon Kon OVA | 20457 | Comedy, Romance, Supernatural, Fantasy
 39708 | Fairy Ngoo | 39063 | Comedy, Music, Fantasy
+61891 | Oni and Momo Too | 58811 | Comedy, Fantasy | In the main series the descendants of demons and those of the hero Momotaro fight to the death. Here they're tiny and round and have nothing but nonsense in their heads. Short episodes for a laugh in between.
 8197 | Sound of the Sky Specials | 6802 | Slice of Life, Music, Sci-Fi, Comedy
 91 | Mobile Suit Gundam Wing: Endless Waltz (1997) | 90 | Sci-Fi, Action, Drama
 1859 | Grappler Baki | 287 | Action, Sports
@@ -2736,6 +2792,7 @@
 24371 | Mobile Suit Gundam Unicorn: Episode EX - 100 Years of Solitude | 80 | Sci-Fi, Action, Drama
 24835 | Mobile Suit Gundam-san | 80 | Comedy, Sci-Fi, Action
 33225 | Mobile Suit Gundam-san (web series) | 80 | Comedy, Sci-Fi, Action
+33226 | Kotowaza Gundam-san | 80 | Comedy, Sci-Fi, Action
 49827 | Mobile Suit Gundam: Cucuruz Doan's Island | 80 | Sci-Fi, Action, Drama
 61295 | Mobile Suit Gundam GQuuuuuuX -Beginning- | 80 | Sci-Fi, Drama, Action
 1917 | Mobile Suit Gundam MS IGLOO: The Hidden One Year War | 80 | Sci-Fi, Action, Drama
@@ -2785,7 +2842,9 @@
 39538 | Hoozuki no Reitetsu 2nd Season OVA | 20431 | Comedy, Fantasy
 38383 | Dropkick On My Devil! Episode 12 | 36906 | Comedy, Supernatural, Fantasy
 40661 | Dropkick on My Devil!! Dash Episode 12 – Chapter Chitose | 36906 | Comedy, Supernatural
+52006 | Jashin-chan Mame Anime | 36906 | Comedy
 55237 | Dropkick on My Devil!! Apocalypse Day | 36906 | Comedy, Supernatural
+43413 | Chiyuki no Fashion Check | 40392 | Comedy
 844 | Zatch Bell! 101st Devil | 250 | Action, Adventure, Comedy, Supernatural
 911 | Zatch Bell! Attack of Mechavulcan | 250 | Action, Adventure, Comedy, Supernatural
 10732 | Konjiki no Gash Bell!!: Hashire Gash!! Ubawareta Umagon | 250 | Comedy, Adventure, Supernatural
@@ -2868,6 +2927,7 @@
 32084 | Watashitachi, Luck Logic-bu! | 32083 | Comedy, Slice of Life
 33776 | Watashitachi, Luck Logic-bu! 2 | 32083 | Comedy
 49283 | Backflip!! Movie | 43756 | Sports, Drama, Comedy
+53958 | Kobayashi-san no Tsundere Kouza | 50652 | Comedy, Romance, Fantasy
 61049 | From Bureaucrat to Villainess: Dad's Been Reincarnated! Mini | 57719 | Comedy
 57961 | Rakuen Tsuihou: Kokoro no Resonance | 13391 | Sci-Fi, Action
 9917 | Pokémon the Movie: White - Victini and Zekrom | 9107 | Adventure, Fantasy
@@ -3203,6 +3263,7 @@
 2629 | Doraemon and Itchy the Stray | 2471 | Comedy, Sci-Fi
 2657 | Doraemon the Movie: Nobita and the Knights on Dinosaurs | 2471 | Comedy, Adventure, Fantasy
 2658 | Doraemon the Movie: The Record of Nobita's Parallel Visit to the West | 2471 | Comedy, Adventure, Fantasy, Sci-Fi
+2647 | Dorami-chan: Mini-Dora SOS!!! | 2471 | Fantasy | In the future Nobita and his friends are grown up and have children of their own. One day a tiny Doraemon is delivered to them by mistake, and the children play with all the gadgets from his pocket. When Dorami comes to fetch him back, they run away.
 2666 | Doraemon the Movie: Nobita and the Birth of Japan | 2471 | Comedy, Adventure, Fantasy
 2677 | Doraemon the Movie: Nobita and the Animal Planet | 2471 | Comedy, Adventure, Sci-Fi
 2670 | Doraemon the Movie: Nobita's Dorabian Nights | 2471 | Comedy, Adventure, Fantasy
@@ -3801,6 +3862,7 @@
 993 | Dual! Parallel Runrun Monogatari Special | 992 | Sci-Fi, Comedy, Romance, Drama
 3898 | Mazinger Z vs. Devilman | 2253 | Sci-Fi, Action, Supernatural, Adventure
 4406 | Mazinger Z tai Ankoku Daishougun | 2253 | Sci-Fi, Action
+18365 | Mazinger ZIP! | 2253 | Comedy, Action | More than two hundred tiny sketches from a morning programme on Japanese television, with the characters of the old robot series. Nobody takes the fights seriously here, and now and then the heroes of Gatchaman drop in.
 34820 | Mazinger Z Movie: Infinity | 2253 | Sci-Fi, Action, Comedy
 34961 | Yume Oukoku to Nemureru 100-nin no Oujisama: Short Stories | 33966 | Fantasy
 40394 | Zenonzard The Animation Episode 0 | 40940 | Action, Sci-Fi, Fantasy
@@ -4014,6 +4076,7 @@
 3481 | Grendizer: Getter Robo G - Great Mazinger Kessen! Daikaijuu | 3579 | Sci-Fi, Action
 62079 | Cyborg 009: Nemesis | 8394 | Sci-Fi, Action, Adventure
 63903 | Star Detective Precure! The Movie: The Mysterious Garden and a Secret Pair | 63042 | Mystery, Fantasy, Action
+38998 | Virtual-san Looking (special) | 38851 | Comedy, Music, Slice of Life
 55709 | Me & Roboco: The Movie | 51940 | Comedy, Sci-Fi
 2289 | Cyber Team in Akihabara: 2011 Summer Vacations | 2288 | Sci-Fi, Comedy, Adventure, Action
 1503 | Magical Project S Specials | 1502 | Comedy, Fantasy, Adventure
@@ -4032,6 +4095,7 @@
 402 | Otogi Juushi Akazukin OVA | 607 | Fantasy, Adventure, Comedy
 1544 | Super Robot Wars Original Generation: The Animation | 1603 | Sci-Fi, Action
 4075 | Super Robot Wars Original Generation: Divine Wars Special | 1603 | Sci-Fi, Comedy, Action
+40395 | Bakugan: Beyond the Brawl | 39622 | Fantasy, Comedy, Action
 59162 | Kinnikuman: Perfect Origin Arc Episode 0 | 54730 | Sports, Comedy, Action
 36197 | Infini-T Force: Farewell, Friend | 33027 | Action, Sci-Fi
 2599 | Juusenki L-Gaim I: Pentagona Window + Lady Gavlet | 2598 | Sci-Fi, Drama, Adventure, Action
@@ -4043,6 +4107,7 @@
 1001 | Tide-Line Blue: Kyoudai | 473 | Adventure, Drama, Sci-Fi, Action
 37886 | I'm Joybo OVA | 36775 | Romance, Drama
 34032 | King of Prism: Pride the Hero | 39699 | Sports, Music, Comedy
+40543 | King of Prism All Stars: Prism Show☆Best Ten | 39699 | Music, Drama
 41360 | ARP Backstage Pass: Celebrate Good Time - Short Stories | 40137 | Music, Comedy, Slice of Life
 41568 | ARP Backstage Pass: Paradise | 40137 | Music, Drama
 2258 | Choro Q Dougram | 2257 | Sci-Fi, Comedy, Action
@@ -4088,6 +4153,7 @@
 5629 | Super Bestial Machine God Dancougar: Blazing Epilogue | 2255 | Sci-Fi, Action
 9528 | Transformers Energon: Distribution | 927 | Sci-Fi, Adventure, Action
 8848 | Oishinbo: Kyuukyoku tai Shikou, Chouju Ryouri Taiketsu!! | 1093 | Drama, Slice of Life
+8842 | Oishinbo: The Japan-America Rice War | 1093 | Drama, Slice of Life | An American senator wants to sell his country's rice in Japan, and a Japanese politician won't hear of it. The food experts from the newspaper get caught in the middle, and pesticides become a subject as well. A long television film about food and politics.
 1552 | Sunny Ryoko! You Were There in a Dream | 729 | Romance, Drama, Comedy
 51334 | New Gods: Yang Jian | 44061 | Fantasy, Adventure, Action
 8156 | Spooky Kitaro: The Obake Nighter | 5688 | Sports, Supernatural, Fantasy
@@ -4132,6 +4198,7 @@
 3762 | Sonic Soldier Borgman: Last Battle | 3035 | Action, Sci-Fi, Fantasy
 3763 | Sonic Soldier Borgman: Lovers Rain | 3035 | Action, Sci-Fi, Fantasy
 3764 | Sonic Soldier Borgman 2: New Century 2058 | 3035 | Action, Sci-Fi, Fantasy
+11101 | Honoo no Alpenrose | 3807 | Romance, Drama, Historical
 5002 | Bari Bari Densetsu | 12745 | Sports, Action, Drama
 8961 | Tono to Issho: Ippunkan Gekijou | 7591 | Comedy, Historical
 10324 | Tono to Issho: Gantai no Yabou | 7591 | Comedy, Historical
@@ -4157,6 +4224,7 @@
 54705 | Mirage Queen Vacances Élégantes | 49423 | Fantasy, Adventure, Mystery
 15577 | Hello Kitty in Alice in Wonderland | 4023 | Fantasy, Comedy, Adventure
 22443 | Hello Kitty in Heidi | 4023 | Comedy
+22497 | Hello Kitty no Kaguya-hime | 4023 | Fantasy, Comedy, Slice of Life
 215 | Pia Carrot e Youkoso!! 2 DX | 216 | Romance, Comedy
 4371 | Space Warrior Baldios: The Movie | 1737 | Sci-Fi, Drama, Action
 7985 | The Laws of the Sun | 30850 | Sci-Fi, Fantasy, Adventure, Historical
@@ -4179,6 +4247,7 @@
 6557 | Fortune Quest: Yonimo Shiawase na Boukensha-tachi | 3185 | Fantasy, Comedy, Adventure
 42209 | The Westward: Good Bye, Monkey King | 38490 | Fantasy, Action, Adventure, Historical
 60639 | Xi Xing Ji: Qianyuan Pian | 38490 | Adventure
+6577 | Leina-Stol in Wolf Sword Legend | 3676 | Action, Fantasy | After the end of the series Rom and his sister Leina are separated on their way into another world. Leina is suddenly a human being, goes to school in Japan and hardly remembers who she was. Then she comes across her old companions.
 3596 | Lightning Trap: Leina & Laika | 3676 | Action, Sci-Fi
 35465 | Monster Sonic!: A Rhapsody Called Lucy -The Very First Song- | 35635 | Music, Fantasy
 24417 | Maido! Urayasu Tekkin Kazoku | 2716 | Comedy
@@ -4203,4 +4272,9 @@
 48810 | Battle Spirits: Mirage | 41137 | Action, Fantasy, Sci-Fi, Adventure
 5922 | Tenjouhen: Utsunomiko | 5921 | Fantasy, Adventure
 35219 | DC Super Heroes vs Taka no Tsumedan | 4737 | Comedy, Action | The Joker is in Japan and after the Eagle Talon Society's secret weapons, and so the Justice League comes too. But something's wrong with Batman. A film full of jokes about its own tiny budget, which shrinks with every scene.
+9243 | Nine 2: Koibito Sengen | 9242 | Sports, Romance, Drama
+9244 | Nine: Kanketsu-hen | 9242 | Sports, Romance, Drama
 12005 | What's Michael? | 12039 | Comedy, Slice of Life | Michael, the ginger tabby whom everybody seems to own, stars in a string of short comic scenes about cats and the people who live with them. The first film version of Makoto Kobayashi's manga.
+4420 | Vampiyan Kids: Pilot | 3290 | Comedy, Action, Supernatural
+53984 | Shimajirou to Otsuki-sama no Himitsu | 9768 | Adventure, Comedy
+53987 | Shimajirou to Nagareboshi no Negaigoto | 9768 | Comedy, Adventure, Drama
