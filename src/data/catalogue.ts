@@ -151,8 +151,8 @@ export const moodColour = (name: string) => MOODS.find((m) => m.name === name)?.
 /** "mind-bending" to "Mind-bending" */
 export const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
-/** The number of letters in the longest word. Where there's little room, a title with a very long one is set smaller instead of breaking it. */
-export const longestWord = (title: string) => Math.max(...title.split(/[\s-]/).map((w) => w.length))
+/** The number of letters in the longest word, a ☆ being as wide as three. Where there's little room, a title with a very long one is set smaller instead of breaking it. */
+export const longestWord = (title: string) => Math.max(...title.split(/[\s-]/).map((w) => w.replace(/[☆★♡♥♪∞]/g, 'mmm').length))
 
 /** "a, b and c" */
 export const listOf = (items: string[]) =>

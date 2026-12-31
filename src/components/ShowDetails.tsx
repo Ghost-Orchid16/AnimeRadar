@@ -1,5 +1,5 @@
 import { memo, useEffect, useState, type CSSProperties } from 'react'
-import { cap, isFilm, largePoster, listOf, showById, smallPoster, type Card, type Show } from '../data/catalogue'
+import { cap, isFilm, largePoster, listOf, longestWord, showById, smallPoster, type Card, type Show } from '../data/catalogue'
 import { entryById, namedSeasons, useExtras, type Extra } from '../data/extras'
 import { usePitch } from '../data/pitches'
 import { surpriseMe, turnTo } from '../lib/panels'
@@ -112,7 +112,11 @@ export function ShowDetails({ card, surprise }: { card: Card; surprise?: boolean
         </div>
         <div className="details__main">
           <div className="details__head">
-            <h2 className="details__title" tabIndex={-1} style={{ '--fit': Math.min(1, Math.sqrt(32 / card.title.length)) } as CSSProperties}>
+            <h2
+              className="details__title"
+              tabIndex={-1}
+              style={{ '--fit': Math.min(1, Math.sqrt(32 / card.title.length)), '--word': longestWord(card.title) } as CSSProperties}
+            >
               {card.title}
             </h2>
             {entry?.romaji && <p className="details__romaji">{entry.romaji}</p>}

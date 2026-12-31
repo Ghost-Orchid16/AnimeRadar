@@ -181,7 +181,12 @@ export function Neighbours() {
           <ul aria-labelledby="starters-label">
             {starters.map((s) => (
               <li key={s.id}>
-                <button className="starter glass" type="button" onClick={(e) => openShow(s, e.currentTarget)}>
+                <button
+                  className="starter glass"
+                  type="button"
+                  style={{ '--word': longestWord(s.title) } as CSSProperties}
+                  onClick={(e) => openShow(s, e.currentTarget)}
+                >
                   <img src={smallPoster(s.poster)} alt="" width={225} height={327} loading="lazy" />
                   {s.title.replace(/: Beyond.*/, '')}
                 </button>

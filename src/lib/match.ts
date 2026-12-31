@@ -1,7 +1,7 @@
 import { allEpisodes, cap, duration, episodeCount, isFilm, listOf, seasonCount, shows, totalMinutes, type Mood, type Show } from '../data/catalogue'
 import { currentLists, type Lists } from './lists'
 import { draw, remember, wasShown } from './luck'
-import { likeness } from './similar'
+import { likenessTo } from './similar'
 
 /*
   Mood Match. Every answered question gives each show a score from 0 to 1, and the
@@ -95,16 +95,18 @@ export const FIRST = 11
 const LOVED = 0.15
 const LUCK = 0.16
 const LUCK_IF_BLANK = 0.3
-const SHOWN = 0.08
+const SHOWN = 0.14
 
-/** From 0 for shows with nothing in common to 1. */
-const closeness = (a: Show, b: Show) => Math.min(1, likeness(a, b) / 6)
+/** How close a show comes to the closest of some others, from 0 for nothing in common to 1. */
+const closenessTo = (others: Show[]) => {
+  const likeness = others.map(likenessTo)
+  return (s: Show) => Math.min(1, Math.max(0, ...likeness.map((to) => to(s))) / 6)
+}
 
 export function findMatches(answers: Answers, lists: Lists, limit = 12): Match[] {
   const blank = isBlank(answers)
-  const liked = shows.filter((s) => ['saved', 'seen'].includes(lists[s.id]?.mark ?? ''))
-  const disliked = shows.filter((s) => lists[s.id]?.mark === 'no')
-  const closest = (s: Show, to: Show[]) => Math.max(0, ...to.map((t) => closeness(s, t)))
+  const liked = closenessTo(shows.filter((s) => ['saved', 'seen'].includes(lists[s.id]?.mark ?? '')))
+  const disliked = closenessTo(shows.filter((s) => lists[s.id]?.mark === 'no'))
   const best = (a: { rank: number }, b: { rank: number }) => b.rank - a.rank
 
   const ranked = fresh(lists)
@@ -122,7 +124,7 @@ export function findMatches(answers: Answers, lists: Lists, limit = 12): Match[]
     .sort(best)
     .slice(0, 400)
   // Between those that come out nearly equal, the ones closer to the visitor's own taste.
-  for (const c of ranked) c.rank += closest(c.show, liked) * 0.03 - closest(c.show, disliked) * 0.05
+  for (const c of ranked) c.rank += liked(c.show) * 0.03 - disliked(c.show) * 0.05
 
   // Keep the list varied: a show much like one already picked waits its turn.
   const pool = ranked.sort(best).slice(0, 150)
@@ -131,7 +133,8 @@ export function findMatches(answers: Answers, lists: Lists, limit = 12): Match[]
     const next = pool.reduce((a, b) => (b.rank - b.near * 0.07 > a.rank - a.near * 0.07 ? b : a))
     pool.splice(pool.indexOf(next), 1)
     picked.push(next)
-    for (const c of pool) c.near = Math.max(c.near, closeness(c.show, next.show))
+    const near = closenessTo([next.show])
+    for (const c of pool) c.near = Math.max(c.near, near(c.show))
   }
   // Which ones come first was partly luck, but among those the best fit is on top.
   const byFit = (some: typeof picked) => (blank ? some : some.sort((a, b) => b.percent - a.percent || b.rank - a.rank))

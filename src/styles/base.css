@@ -2676,7 +2676,13 @@ img {
   }
 
   .details .details__title {
-    font-size: max(1.4rem, calc(var(--fit) * clamp(1.6rem, 8vw, 2rem)));
+    font-size: min(max(1.4rem, var(--fit) * clamp(1.6rem, 8vw, 2rem)), (100vw - 194px) * 2.2 / var(--word)); /* the width of its line, and at least 2.2 letters fit into an em */
+  }
+
+  /* Below the close button, with its whole line to itself. */
+  .details__romaji {
+    clear: right;
+    overflow-wrap: anywhere;
   }
 
   /* Whatever is next to the close button steps aside for it. */
@@ -2892,7 +2898,7 @@ img {
   }
 
   .match__title {
-    font-size: min(2rem, (88vw - 177px) * 2.2 / var(--word)); /* the width of its line, and at least 2.2 letters fit into an em */
+    font-size: min(2rem, (88vw - 177px) * 2.2 / var(--word)); /* the same here */
   }
 
   .match__pitch,
@@ -3000,7 +3006,7 @@ img {
   }
 
   .starter {
-    font-size: min(1.15rem, 6.9vw - 7.7px); /* room for “Reincarnated” on the narrowest phones */
+    font-size: min(1.15rem, 6.9vw - 7.7px, (30vw - 31px) * 2.5 / var(--word)); /* the same here */
     gap: 9px;
   }
 
